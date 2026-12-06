@@ -1,0 +1,53 @@
+{
+  "site_url": "https://djoe555.github.io/taman/",
+  "repo": "djoe555/taman",
+  "langs": ["ary", "fr", "ar", "en", "es"],
+  "feeds": [
+    {"src": "Hespress FR", "url": "https://fr.hespress.com/feed", "cat": "maroc"},
+    {"src": "Médias24", "url": "https://medias24.com/feed/", "cat": "maroc"},
+    {"src": "H24info", "url": "https://www.h24info.ma/feed/", "cat": "maroc"},
+    {"src": "Google Actualités", "url": "https://news.google.com/rss?hl=fr&gl=MA&ceid=MA:fr", "cat": "maroc", "google": true},
+    {"src": "Google Actualités", "url": "https://news.google.com/rss/search?q=Maroc+%C3%A9conomie&hl=fr&gl=MA&ceid=MA:fr", "cat": "eco", "google": true},
+    {"src": "Google Actualités", "url": "https://news.google.com/rss/search?q=Botola+OR+%22Lions+de+l%27Atlas%22+OR+Raja+OR+Wydad+OR+FRMF&hl=fr&gl=MA&ceid=MA:fr", "cat": "sport", "google": true}
+  ],
+  "cities": [
+    {"name": "Casablanca", "ar": "الدار البيضاء", "lat": 33.57, "lon": -7.59},
+    {"name": "Rabat", "ar": "الرباط", "lat": 34.02, "lon": -6.83},
+    {"name": "Marrakech", "ar": "مراكش", "lat": 31.63, "lon": -8.01},
+    {"name": "Fès", "ar": "فاس", "lat": 34.03, "lon": -5.0},
+    {"name": "Tanger", "ar": "طنجة", "lat": 35.76, "lon": -5.83},
+    {"name": "Agadir", "ar": "أكادير", "lat": 30.42, "lon": -9.6},
+    {"name": "Oujda", "ar": "وجدة", "lat": 34.68, "lon": -1.91},
+    {"name": "Errachidia", "ar": "الرشيدية", "lat": 31.93, "lon": -4.42},
+    {"name": "Laâyoune", "ar": "العيون", "lat": 27.15, "lon": -13.2}
+  ],
+  "prayer_method": 21,
+  "voices": {
+    "ary": {"eleven": "A9ATTqUUQ6GHu0coCz8t", "eleven_name": "Hamid", "edge": "ar-MA-JamalNeural", "edge_name": "Jamal"},
+    "ar":  {"eleven": "OfGMGmhShO8iL9jCkXy8", "eleven_name": "Ghizlane", "edge": "ar-MA-MounaNeural", "edge_name": "Mouna"},
+    "fr":  {"eleven": "JBFqnCBsd6RMkjVDRZzb", "eleven_name": "George", "edge": "fr-FR-HenriNeural", "edge_name": "Henri"},
+    "en":  {"eleven": "onwK4e9ZLuTAKqWW03F9", "eleven_name": "Daniel", "edge": "en-GB-RyanNeural", "edge_name": "Ryan"},
+    "es":  {"eleven": "IKne3meq5aSn9XLyUdCD", "eleven_name": "Charlie", "edge": "es-ES-AlvaroNeural", "edge_name": "Álvaro"}
+  },
+  "eleven_model": "eleven_multilingual_v2",
+  "claude_model": "claude-sonnet-5-5",
+  "max_tts_chars": 4500,
+  "podcast": {
+    "author": "Taman",
+    "category": "News",
+    "titles": {
+      "ary": "ثمن — أخبار المغرب بالدارجة",
+      "fr": "Taman — le journal du Maroc",
+      "ar": "ثمن — نشرة أخبار المغرب",
+      "en": "Taman — Morocco daily",
+      "es": "Taman — el diario de Marruecos"
+    },
+    "descriptions": {
+      "ary": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+      "fr": "Chaque matin : l'actualité du Maroc, le sport, les prix et la météo en quelques minutes.",
+      "ar": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+      "en": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+      "es": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos."
+    }
+  }
+}

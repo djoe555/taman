@@ -3,131 +3,169 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Taman — prix du jour</title>
+<title>Taman — le journal du Maroc</title>
+<meta name="description" content="Taman : l'actualité du Maroc, le sport, les prix et la météo, à lire et à écouter en darija, français, arabe, anglais et espagnol.">
+<link rel="alternate" type="application/rss+xml" title="Taman (podcast)" href="podcast/fr.xml">
+<link rel="apple-touch-icon" href="podcast/cover.jpg">
+<meta name="theme-color" content="#101214">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&family=Noto+Kufi+Arabic:wght@400;600;800&display=swap" rel="stylesheet">
 <style>
-/* VOICE: un bulletin d'information calme et précis, comme une radio du matin
-   IDEA: l'afficheur d'une station-service et le tableau des cours d'un bureau de change
-   PICTURE: le lecteur audio avec sa transcription qui s'allume phrase par phrase
+/* VOICE: un quotidien d'information sérieux, rapide, et une radio du matin
+   IDEA: la une d'un journal posée à côté d'un poste de radio
+   PICTURE: le lecteur de l'édition, noir et rouge, en tête de page
    COLOUR/TYPE: blanc, encre, rouge marocain, or ; Archivo large + Noto Kufi Arabic
-   LAYOUT: une colonne sur mobile, bandes pleine largeur, chiffres énormes alignés à gauche */
+   LAYOUT: une colonne sur mobile, grille de journal au-delà de 900px, filets épais entre rubriques */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e0f11);--ink:light-dark(#101214,#f1f1ee);--muted:light-dark(#5d6168,#a3a7ad);--line:light-dark(#e4e5e7,#25282c);--soft:light-dark(#f4f4f2,#16181b);--red:light-dark(#c8102e,#ff5a6b);--down:light-dark(#0b6e4f,#4cd39a);--gold:light-dark(#9a6b00,#e3b54b)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.55 Archivo,"Noto Kufi Arabic",system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
-[dir=rtl] body{font-family:"Noto Kufi Arabic",Archivo,system-ui,sans-serif;line-height:1.75}
-h1,h2,h3{margin:0;line-height:1.05;text-wrap:balance;font-stretch:112%;font-weight:800}
-[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.35}
-p{margin:0}button,input,select{font:inherit;font-size:16px;color:inherit}
-.wrap{max-width:1100px;margin:0 auto;padding-inline:max(5vw,18px)}
-.band{padding-block:clamp(36px,6vw,72px);border-top:3px solid var(--ink)}
+[dir=rtl] body{font-family:"Noto Kufi Arabic",Archivo,system-ui,sans-serif;line-height:1.8}
+[hidden]{display:none!important}
+h1,h2,h3{margin:0;line-height:1.08;text-wrap:balance;font-stretch:112%;font-weight:800}
+[dir=rtl] h1,[dir=rtl] h2,[dir=rtl] h3{line-height:1.4}
+p{margin:0}button,input,select{font:inherit;font-size:16px;color:inherit}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding-inline:max(5vw,18px)}
+.band{padding-block:clamp(36px,6vw,64px);border-top:3px solid var(--ink)}
 .num{direction:ltr;unicode-bidi:isolate;font-variant-numeric:tabular-nums;white-space:nowrap;font-stretch:112%}
 .muted{color:var(--muted)}.small{font-size:14px}
-button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+h2{font-size:clamp(30px,6vw,44px);margin-bottom:26px}h3{font-size:21px;margin-bottom:10px}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 
 <style>
-.top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10;background:var(--bg)}
+.top{border-bottom:1px solid var(--line);position:sticky;top:0;z-index:20;background:var(--bg)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:64px}
-.logo{display:flex;align-items:baseline;gap:10px}
-.logo b{font-size:26px;font-stretch:125%;font-weight:800;letter-spacing:-.01em}
+.logo{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.logo b{font-size:27px;font-stretch:125%;font-weight:800;letter-spacing:-.01em}
 .logo span{font-family:"Noto Kufi Arabic",sans-serif;font-weight:800;color:var(--red);font-size:22px}
 .date{font-size:14px;color:var(--muted);text-align:end}
 .langs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:12px 0}
 .langs button{flex:none;min-height:44px;padding:0 16px;border:1px solid var(--line);background:var(--bg);border-radius:999px;cursor:pointer;font-size:15px}
 .langs button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink);font-weight:700}
+.nav{display:flex;gap:22px;overflow-x:auto;scrollbar-width:none;border-top:1px solid var(--line);padding:10px 0;font-size:15px;font-weight:600}
+.nav a{flex:none;text-decoration:none;color:var(--muted)}.nav a:hover{color:var(--ink)}
+.flag{display:inline-block;font-size:12.5px;border:1px solid var(--line);padding:3px 10px;color:var(--muted);margin:14px 0 0}
 </style>
-<header class="top"><div class="wrap"><div class="logo"><b>Taman</b><span>ثمن</span></div><div class="date" id="date"></div></div></header>
-<div class="wrap"><nav class="langs" id="langs" aria-label="Langue"></nav></div>
+<header class="top"><div class="wrap"><a class="logo" href="#"><b>Taman</b><span>ثمن</span></a><div class="date" id="date"></div></div></header>
+<div class="wrap"><nav class="langs" id="langs" aria-label="Langue"></nav><nav class="nav" id="nav" aria-label="Rubriques"></nav><span class="flag" id="sample" hidden></span></div>
 
 <style>
-.player{background:var(--ink);color:var(--bg);padding:clamp(22px,4vw,40px);margin-bottom:8px}
+.player{background:#101214;color:#f1f1ee;padding:clamp(22px,4vw,40px);margin-top:18px}
 .player .hd{display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
-.play{width:76px;height:76px;border-radius:50%;border:0;background:var(--red);color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
-.play svg{width:30px;height:30px}
-.player h1{font-size:clamp(26px,5vw,40px);color:var(--bg)}
-.player .sub{color:light-dark(#b9bcc1,#5d6168);font-size:14px;margin-top:6px}
-.wave{display:flex;gap:4px;align-items:center;height:34px;margin:22px 0 8px}
-.wave i{flex:1;max-width:6px;height:20%;background:light-dark(#4a4e55,#c7c9cc);border-radius:3px}
-.speaking .wave i{background:var(--red);animation:w 1s ease-in-out infinite}
-@keyframes w{0%,100%{height:20%}50%{height:100%}}
+.play{width:80px;height:80px;border-radius:50%;border:0;background:#c8102e;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center;flex:none}
+.play svg{width:32px;height:32px}
+.player h1{font-size:clamp(26px,5vw,42px);color:#fff}
+.player .meta{color:#a3a7ad;font-size:14px;margin-top:6px}
+.seek{direction:ltr;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:12px;align-items:center;margin:24px 0 6px;font-size:13px;color:#a3a7ad}
+.seek input{width:100%;accent-color:#c8102e;min-height:30px}
 .ctl{display:flex;gap:10px;flex-wrap:wrap;margin-top:12px}
-.ctl button{min-height:44px;padding:0 16px;border:1px solid light-dark(#3a3e44,#c7c9cc);background:transparent;color:var(--bg);cursor:pointer;font-size:14px}
-.ctl button[disabled]{opacity:.35;cursor:default}
-.tr{list-style:none;padding:0;margin:20px 0 0;border-top:1px solid light-dark(#2c3036,#d5d7da)}
-.tr li{padding:12px 0;border-bottom:1px solid light-dark(#2c3036,#d5d7da);color:light-dark(#9a9ea4,#6b6f75);cursor:pointer;transition:color .3s}
-.tr li.on{color:var(--bg);font-weight:600}
-.note{font-size:13px;color:light-dark(#b9bcc1,#5d6168);margin-top:14px}
-.warn{background:light-dark(#3b1016,#ffe3e6);color:light-dark(#ffd0d6,#7a0f1d);padding:10px 14px;font-size:14px;margin-top:14px}
-.flag{display:inline-block;font-size:12.5px;border:1px solid var(--line);padding:3px 10px;color:var(--muted);margin:10px 0 18px}
+.ctl button,.ctl a{min-height:44px;padding:0 16px;border:1px solid #3a3e44;background:transparent;color:#f1f1ee;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;text-decoration:none}
+.ctl .on{background:#f1f1ee;color:#101214}
+details.tx{margin-top:18px;border-top:1px solid #2c3036;padding-top:12px}
+details.tx summary{cursor:pointer;color:#a3a7ad;font-size:14px;min-height:36px;display:flex;align-items:center}
+details.tx p{color:#d5d7da;margin-top:12px;white-space:pre-line}
+.pod{margin-top:18px;border-top:1px solid #2c3036;padding-top:16px;font-size:14px;color:#a3a7ad}
+.pod .ctl{margin-top:10px}
+.note{font-size:13px;color:#a3a7ad;margin-top:10px}
 </style>
-<main>
+<main id="top">
 <div class="wrap">
-  <span class="flag" id="t-sample"></span>
-  <section class="player" id="player" aria-labelledby="t-bulletin">
-    <div class="hd"><button class="play" id="play" aria-label=""></button><div><h1 id="t-bulletin"></h1><p class="sub" id="t-voice"></p></div></div>
-    <div class="wave" aria-hidden="true" id="wave"></div>
-    <div class="ctl"><button id="stop" disabled></button><button id="rate"></button></div>
-    <ol class="tr" id="tr"></ol>
-    <p class="note" id="t-vnote"></p>
-    <div class="warn" id="warn" hidden></div>
+  <section class="player" aria-labelledby="ptitle">
+    <div class="hd"><button class="play" id="play" aria-label=""></button><div><h1 id="ptitle"></h1><p class="meta" id="pmeta"></p></div></div>
+    <div class="seek"><span class="num" id="tcur">0:00</span><input type="range" id="pos" min="0" max="100" value="0" step="0.1" aria-label=""><span class="num" id="tdur">0:00</span></div>
+    <div class="ctl"><button id="b15" class="num">−15 s</button><button id="f15" class="num">+15 s</button><button id="rate"></button></div>
+    <details class="tx"><summary id="t-transcript"></summary><p id="script"></p></details>
+    <div class="pod"><span id="t-podcast"></span><div class="ctl"><a id="podopen" href="#"></a><button id="podcopy"></button></div><p class="note" id="t-podhelp"></p></div>
+    <audio id="au" preload="metadata"></audio>
   </section>
 </div>
+
+<style>
+.news{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:clamp(22px,4vw,56px)}
+@media(max-width:860px){.news{grid-template-columns:1fr}}
+.lead h3{font-size:clamp(28px,4.6vw,40px);margin:8px 0 14px}
+.lead p{font-size:18px}
+.item{padding:18px 0;border-bottom:1px solid var(--line)}.item:first-child{padding-top:0}
+.item h3{font-size:19px;margin:6px 0 6px}
+.cat{font-size:12.5px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:.04em}
+[dir=rtl] .cat{letter-spacing:0}
+.src{font-size:13.5px;color:var(--muted);margin-top:8px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--ink);font-weight:600}
+.empty{color:var(--muted);border:1px dashed var(--line);padding:22px}
+.ai{font-size:13px;color:var(--muted);margin-top:20px}
+</style>
+<section class="band" id="une" aria-labelledby="t-une"><div class="wrap">
+  <h2 id="t-une"></h2>
+  <div class="news" id="unebox"></div>
+  <p class="ai" id="t-ai"></p>
+</div></section>
 
 <style>
 .grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,4vw,48px)}
 @media(max-width:640px){.grid2{grid-template-columns:1fr}}
 .kpi .lb{font-size:15px;color:var(--muted);font-weight:600}
-.kpi .v{font-size:clamp(52px,12vw,88px);font-weight:800;line-height:1;letter-spacing:-.02em;margin:6px 0}
+.kpi .v{font-size:clamp(50px,11vw,84px);font-weight:800;line-height:1;letter-spacing:-.02em;margin:6px 0}
 .kpi .v small{font-size:16px;font-weight:600;color:var(--muted);letter-spacing:0;margin-inline-start:6px}
 .chg{font-weight:700;font-size:15px}.chg.dn{color:var(--down)}.chg.up{color:var(--red)}
-h2{font-size:clamp(30px,6vw,46px);margin-bottom:26px}
-h3{font-size:22px;margin-bottom:12px}
-.fc{background:var(--soft);padding:clamp(20px,3vw,30px);margin-top:34px}
+.fc{background:var(--soft);padding:clamp(20px,3vw,30px);margin-top:30px}
 .fc .row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--line)}
 .fc .big{font-size:30px;font-weight:800}
 .bar{height:8px;background:var(--line);margin-top:8px;position:relative}.bar i{position:absolute;inset-block:0;inset-inline-start:0;background:var(--down)}
-.fig{position:relative;height:240px;margin-top:30px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.fig{position:relative;height:230px;margin-top:24px}.fig svg{position:absolute;inset:0;width:100%;height:100%}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.cards>div{background:var(--bg);padding:16px 14px}
+.cards .v{font-size:clamp(24px,5vw,34px);font-weight:800;display:block;margin-top:4px}
+@media(max-width:520px){.cards{grid-template-columns:1fr 1fr}}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:20px}
+.calc label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
+.calc input,.calc select{min-height:50px;border:1px solid var(--line);background:var(--bg);padding:0 14px;border-radius:0}
+.res{font-size:clamp(30px,7vw,48px);font-weight:800;margin-top:14px;line-height:1.1;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
+.gold .v{color:var(--gold)}
+.sub3{margin-top:44px}
 </style>
-<section class="band" aria-labelledby="t-fuel"><div class="wrap">
-  <h2 id="t-fuel"></h2>
+<section class="band" id="eco" aria-labelledby="t-eco"><div class="wrap">
+  <h2 id="t-eco"></h2>
+  <h3 id="t-fuel"></h3>
   <div class="grid2" id="fuel"></div>
-  <div class="fc"><h3 id="t-fc"></h3><div id="fc"></div><p class="small muted" id="t-method" style="margin-top:14px"></p></div>
-  <h3 id="t-hist" style="margin-top:40px"></h3>
+  <div class="fc"><h3 id="t-fc"></h3><div id="fcbox"></div><p class="small muted" id="t-method" style="margin-top:14px"></p></div>
+  <h3 id="t-hist" style="margin-top:32px"></h3>
   <div class="fig" id="fig"><svg id="chart" role="img"></svg></div>
+  <div class="grid2 sub3">
+    <div class="gold"><h3 id="t-gold"></h3><div class="cards" id="goldc" style="grid-template-columns:repeat(3,minmax(0,1fr))"></div><p class="small muted" id="t-gnote" style="margin-top:10px"></p>
+      <div class="calc"><label><span id="t-grams"></span><input id="gq" type="number" inputmode="decimal" min="0" step="0.1" value="20"></label><label><span id="t-carat"></span><select id="gk"><option value="18">18 K</option><option value="21">21 K</option><option value="24">24 K</option></select></label></div>
+      <p class="res" id="gres" aria-live="polite"></p></div>
+    <div><h3 id="t-fx"></h3><div class="cards" id="fxc" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
+      <div class="calc"><label><span id="t-amount"></span><input id="fa" type="number" inputmode="decimal" min="0" value="1000"></label><label><span id="t-cur"></span><select id="fsel"></select></label></div>
+      <p class="res" id="fres" aria-live="polite"></p><p class="small muted" id="fres2"></p></div>
+  </div>
+</div></section>
+
+<section class="band" id="sport" aria-labelledby="t-sport"><div class="wrap">
+  <h2 id="t-sport"></h2>
+  <div id="sportbox"></div>
 </div></section>
 
 <style>
-.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
-.cards div{background:var(--bg);padding:18px 14px}
-.cards .v{font-size:clamp(24px,5vw,36px);font-weight:800;display:block;margin-top:4px}
-@media(max-width:520px){.cards{grid-template-columns:1fr}}
-.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;margin-top:26px}
-.calc label{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:600;color:var(--muted)}
-.calc input,.calc select{min-height:50px;border:1px solid var(--line);background:var(--bg);padding:0 14px;border-radius:0}
-.res{font-variant-numeric:tabular-nums;font-stretch:112%;overflow-wrap:anywhere;font-size:clamp(34px,8vw,56px);font-weight:800;margin-top:18px;line-height:1.1}
-.gold .v{color:var(--gold)}
+.wx{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));border-top:1px solid var(--line);border-inline-start:1px solid var(--line)}
+.wx>div{padding:16px 14px;border-bottom:1px solid var(--line);border-inline-end:1px solid var(--line)}
+.wx svg{width:34px;height:34px;color:var(--gold);display:block;margin:8px 0}
+.wx .t{font-size:28px;font-weight:800}.wx .t small{font-size:16px;color:var(--muted);font-weight:600}
+.pr{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:14px}
+.pr>div{background:var(--bg);padding:14px 8px;text-align:center}
+.pr b{display:block;font-size:22px;font-weight:800}.pr .on{background:var(--ink);color:var(--bg)}
+@media(max-width:600px){.pr{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.sel{min-height:48px;border:1px solid var(--line);background:var(--bg);padding:0 14px;min-width:200px}
 </style>
-<section class="band" aria-labelledby="t-gold"><div class="wrap gold">
-  <h2 id="t-gold"></h2>
-  <div class="cards" id="goldc"></div>
-  <p class="small muted" id="t-gnote" style="margin-top:12px"></p>
-  <h3 id="t-gcalc" style="margin-top:36px"></h3>
-  <div class="calc"><label><span id="t-grams"></span><input id="gq" type="number" inputmode="decimal" min="0" step="0.1" value="20"></label><label><span id="t-carat"></span><select id="gk"><option value="18">18 K</option><option value="21">21 K</option><option value="24">24 K</option></select></label></div>
-  <p class="res" id="gres" aria-live="polite"></p>
-</div></section>
-
-<section class="band" aria-labelledby="t-fx"><div class="wrap">
-  <h2 id="t-fx"></h2>
-  <div class="cards" id="fxc" style="grid-template-columns:repeat(2,minmax(0,1fr))"></div>
-  <h3 id="t-conv" style="margin-top:36px"></h3>
-  <div class="calc"><label><span id="t-amount"></span><input id="fa" type="number" inputmode="decimal" min="0" value="1000"></label><label><span id="t-cur"></span><select id="fc2"></select></label></div>
-  <p class="res" id="fres" aria-live="polite"></p>
-  <p class="small muted" id="fres2"></p>
+<section class="band" id="meteo" aria-labelledby="t-meteo"><div class="wrap">
+  <h2 id="t-meteo"></h2>
+  <div class="wx" id="wx"></div>
+  <h3 id="t-prayer" style="margin-top:44px"></h3>
+  <select class="sel" id="pcity" aria-labelledby="t-prayer"></select>
+  <div class="pr" id="pr"></div>
 </div></section>
 </main>
 
@@ -135,154 +173,164 @@ h3{font-size:22px;margin-bottom:12px}
 footer{border-top:3px solid var(--ink);padding:34px 0 calc(40px + env(safe-area-inset-bottom));font-size:14px;color:var(--muted)}
 footer p+p{margin-top:10px}
 </style>
-<footer><div class="wrap"><p id="t-src"></p><p id="t-foot"></p></div></footer>
+<footer><div class="wrap"><p id="t-src"></p><p id="t-foot"></p><p id="t-upd"></p></div></footer>
 
 <script>
 {
-let MAN=null;const au=new Audio();au.preload="auto";
-try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
-const D={date:"2026-12-06",fuel:{gasoil:{p:14.52,d:-1.00},essence:{p:14.13,d:-0.50}},
- fc:{date:"2026-12-16",gasoil:{d:-0.15,lo:-0.40,hi:0.10,pr:68},essence:{d:-0.10,lo:-0.30,hi:0.10,pr:61}},
- hist:[["2026-08-16",14.62],["2026-09-01",14.95],["2026-09-16",15.29],["2026-10-01",15.81],["2026-10-16",15.95],["2026-11-01",15.72],["2026-11-16",15.52],["2026-12-01",14.52]],
- gold:{24:1176,21:1029,18:882,d:-6},fx:[["EUR",10.74,.02],["USD",9.28,-.03],["GBP",12.25,.01],["SAR",2.47,-.01]]};
+const SAMPLE={sample:true,date:"2026-12-06",generated_at:"",
+ prices:{sample:true,fuel:{gasoil:{p:14.52,d:-1},essence:{p:14.13,d:-.5}},fc:{date:"2026-12-16",gasoil:{d:-.15,lo:-.4,hi:.1,pr:68},essence:{d:-.1,lo:-.3,hi:.1,pr:61}},
+  hist:[["2026-08-16",14.62],["2026-09-01",14.95],["2026-09-16",15.29],["2026-10-01",15.81],["2026-10-16",15.95],["2026-11-01",15.72],["2026-11-16",15.52],["2026-12-01",14.52]],
+  gold:{"24":1176,"21":1029,"18":882,d:-6},fx:[["EUR",10.74,.02],["USD",9.28,-.03],["GBP",12.25,.01],["SAR",2.47,-.01]]},
+ weather:[{city:"Casablanca",ar:"الدار البيضاء",days:[{code:3,tmax:19,tmin:11,rain:20},{code:61,tmax:17,tmin:10,rain:70}]},{city:"Marrakech",ar:"مراكش",days:[{code:0,tmax:22,tmin:7,rain:0},{code:1,tmax:21,tmin:6,rain:5}]},{city:"Errachidia",ar:"الرشيدية",days:[{code:0,tmax:17,tmin:2,rain:0},{code:2,tmax:16,tmin:1,rain:0}]}],
+ prayer:{Casablanca:{Fajr:"06:40",Sunrise:"08:07",Dhuhr:"13:20",Asr:"15:58",Maghrib:"18:22",Isha:"19:44"}},news:{},scripts:{},audio:{}};
 const L={
- fr:{name:"Français",vai:"Voix neuronale générée automatiquement chaque matin.",loc:"fr-MA",tts:"fr",dir:"ltr",
-  sample:"Prototype · chiffres d'exemple",bulletin:"Le bulletin du jour",listen:"Écouter le bulletin",pause:"Mettre en pause",resume:"Reprendre",stop:"Arrêter",speed:"Vitesse",voice:"Voix",noVoice:"Aucune voix française sur cet appareil. Ajoutez-en une dans Réglages › Accessibilité › Contenu énoncé › Voix.",noTTS:"La lecture vocale n'est pas disponible dans ce navigateur.",
-  vnote:"Lecture par la voix de votre téléphone. Pas de son ? Désactivez le mode silencieux de l'iPhone.",fuel:"Carburant",gasoil:"Gasoil",essence:"Essence",perL:"DH / L",since:"depuis la dernière révision",fc:"Prévision pour le",proba:"probabilité de baisse",range:"fourchette",
-  method:"Modèle d'exemple : cours internationaux du gasoil et de l'essence, et taux dollar/dirham des deux dernières semaines. Prix indicatifs, variables selon le distributeur.",hist:"Prix du gasoil à chaque révision",fcShort:"prévision",
-  gold:"Or",gram:"le gramme",gnote:"Cours théorique calculé à partir du cours mondial et du change. Le prix en bijouterie ajoute la façon.",gcalc:"Combien vaut mon or ?",grams:"Grammes",carat:"Carats",approx:"environ",
-  fx:"Change",fxl:{EUR:"Euro",USD:"Dollar",GBP:"Livre sterling",SAR:"Riyal saoudien"},conv:"Convertisseur",amount:"Montant",cur:"Devise",gives:"donne",
-  vs:"vs hier",src:"Sources prévues : distributeurs et presse pour la pompe, Bank Al-Maghrib pour le change, cours mondial de l'or.",foot:"Taman · prototype. Les chiffres affichés sont des exemples réalistes, pas les cours du jour.",
-  say:(d,t)=>[`Bonjour, voici les prix du ${d}.`,`Carburant : le gasoil est à ${t.dh(D.fuel.gasoil.p)} le litre, l'essence à ${t.dh(D.fuel.essence.p)}.`,`Notre prévision pour le ${t.dt(D.fc.date,1)} : le gasoil devrait baisser d'environ ${t.ct(D.fc.gasoil.d)}, avec une probabilité de ${D.fc.gasoil.pr} pour cent.`,`Or : le gramme de 18 carats vaut environ ${D.gold[18]} dirhams.`,`Change : un euro vaut ${t.dh(D.fx[0][1])}, un dollar ${t.dh(D.fx[1][1])}.`,`Bonne journée, et à demain sur Taman.`],
-  dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
- ary:{name:"الدارجة",vai:"صوت مغربي بالذكاء الاصطناعي، كيتسجل أوتوماتيكيا كل صباح.",loc:"ar-MA",tts:"ar",dir:"rtl",
-  sample:"نموذج أولي · أرقام للتجربة",bulletin:"نشرة اليوم",listen:"سمع النشرة",pause:"وقف شوية",resume:"كمل",stop:"حبس",speed:"السرعة",voice:"الصوت",noVoice:"ما كاينش صوت عربي فهاد التيليفون. زيدو من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة بالصوت ما خدامةش فهاد المتصفح.",
-  vnote:"دابا كيقرا بالصوت العربي ديال التيليفون. النسخة النهائية غادي تكون بصوت مغربي مسجل. ما كتسمع والو؟ حيد الوضع الصامت.",fuel:"المحروقات",gasoil:"المازوط",essence:"ليصانص",perL:"درهم / لتر",since:"من آخر تغيير",fc:"التوقعات ديال",proba:"احتمال النقصان",range:"بين",
-  method:"نموذج للتجربة: الأسعار العالمية ديال المازوط و ليصانص، و الدولار مقابل الدرهم فآخر جوج سيمانات. الأثمنة تقريبية و كتختالف من محطة لمحطة.",hist:"ثمن المازوط فكل تغيير",fcShort:"توقع",
-  gold:"الذهب",gram:"الغرام",gnote:"ثمن نظري محسوب من السعر العالمي و الصرف. عند الصايغ كتزاد الصنعة.",gcalc:"شحال كيسوى الذهب ديالي؟",grams:"الغرامات",carat:"القيراط",approx:"تقريبا",
-  fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه الإسترليني",SAR:"الريال السعودي"},conv:"حول الفلوس",amount:"المبلغ",cur:"العملة",gives:"كيعطي",
-  vs:"مقارنة مع البارح",src:"المصادر: الموزعين و الصحافة للمحروقات، بنك المغرب للصرف، السعر العالمي للذهب.",foot:"ثمن · نموذج أولي. الأرقام هنا أمثلة، ماشي الأسعار ديال اليوم.",
-  say:(d,t)=>[`صباح الخير، هادي هي الأسعار ديال ${d}.`,`المحروقات: المازوط ب${t.dh(D.fuel.gasoil.p)} للتر، و ليصانص ب${t.dh(D.fuel.essence.p)}.`,`التوقعات ديالنا ل${t.dt(D.fc.date,1)}: المازوط غادي ينقص بشي ${t.ct(D.fc.gasoil.d)}، و الاحتمال ${D.fc.gasoil.pr} فالمية.`,`الذهب: الغرام ديال 18 قيراط داير بشي ${D.gold[18]} درهم.`,`الصرف: الأورو ب${t.dh(D.fx[0][1])}، و الدولار ب${t.dh(D.fx[1][1])}.`,`نهاركم مبروك، و نتلاقاو غدا مع ثمن.`],
-  dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و ${+c} سنتيم`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيم`},
- ar:{name:"العربية",vai:"صوت مغربي بالذكاء الاصطناعي، يُحدَّث تلقائيا كل صباح.",loc:"ar-MA",tts:"ar",dir:"rtl",
-  sample:"نموذج أولي · أرقام توضيحية",bulletin:"نشرة اليوم",listen:"استمع إلى النشرة",pause:"إيقاف مؤقت",resume:"متابعة",stop:"إيقاف",speed:"السرعة",voice:"الصوت",noVoice:"لا يوجد صوت عربي على هذا الجهاز. أضفه من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة الصوتية غير متاحة في هذا المتصفح.",
-  vnote:"القراءة بصوت هاتفك. لا تسمع شيئا؟ ألغ الوضع الصامت.",fuel:"المحروقات",gasoil:"الغازوال",essence:"البنزين",perL:"درهم / لتر",since:"منذ آخر مراجعة",fc:"توقعات يوم",proba:"احتمال الانخفاض",range:"المجال",
-  method:"نموذج توضيحي: الأسعار الدولية للغازوال والبنزين وسعر صرف الدولار مقابل الدرهم خلال الأسبوعين الأخيرين. الأسعار تقريبية وتختلف حسب الموزع.",hist:"سعر الغازوال عند كل مراجعة",fcShort:"توقع",
-  gold:"الذهب",gram:"الغرام",gnote:"سعر نظري محسوب من السعر العالمي وسعر الصرف. يضاف إليه ثمن الصنعة عند الصائغ.",gcalc:"كم يساوي ذهبي؟",grams:"الغرامات",carat:"العيار",approx:"حوالي",
-  fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه الإسترليني",SAR:"الريال السعودي"},conv:"محول العملات",amount:"المبلغ",cur:"العملة",gives:"يساوي",
-  vs:"مقارنة بالأمس",src:"المصادر المرتقبة: الموزعون والصحافة للمحروقات، بنك المغرب للصرف، السعر العالمي للذهب.",foot:"ثمن · نموذج أولي. الأرقام المعروضة أمثلة واقعية وليست أسعار اليوم.",
-  say:(d,t)=>[`صباح الخير، إليكم أسعار يوم ${d}.`,`المحروقات: سعر لتر الغازوال ${t.dh(D.fuel.gasoil.p)}، والبنزين ${t.dh(D.fuel.essence.p)}.`,`توقعاتنا ليوم ${t.dt(D.fc.date,1)}: يرتقب أن ينخفض الغازوال بحوالي ${t.ct(D.fc.gasoil.d)}، باحتمال ${D.fc.gasoil.pr} في المئة.`,`الذهب: يبلغ سعر غرام عيار 18 حوالي ${D.gold[18]} درهم.`,`الصرف: الأورو يساوي ${t.dh(D.fx[0][1])}، والدولار ${t.dh(D.fx[1][1])}.`,`يوما سعيدا، وإلى الغد مع ثمن.`],
-  dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و${+c} سنتيما`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيما`},
- en:{name:"English",vai:"AI voice, generated automatically every morning.",loc:"en-GB",tts:"en",dir:"ltr",
-  sample:"Prototype · sample figures",bulletin:"Today's bulletin",listen:"Play the bulletin",pause:"Pause",resume:"Resume",stop:"Stop",speed:"Speed",voice:"Voice",noVoice:"No English voice on this device. Add one in Settings › Accessibility › Spoken Content › Voices.",noTTS:"Speech is not available in this browser.",
-  vnote:"Read aloud by your phone's voice. No sound? Turn off the iPhone's silent mode.",fuel:"Fuel",gasoil:"Diesel",essence:"Petrol",perL:"MAD / L",since:"since the last revision",fc:"Forecast for",proba:"chance of a drop",range:"range",
-  method:"Sample model: international diesel and petrol prices and the dollar/dirham rate over the last two weeks. Indicative prices; they vary by distributor.",hist:"Diesel price at each revision",fcShort:"forecast",
-  gold:"Gold",gram:"per gram",gnote:"Theoretical price from the world gold price and the exchange rate. Jewellers add a making charge.",gcalc:"What is my gold worth?",grams:"Grams",carat:"Carat",approx:"about",
-  fx:"Exchange",fxl:{EUR:"Euro",USD:"US dollar",GBP:"Pound sterling",SAR:"Saudi riyal"},conv:"Converter",amount:"Amount",cur:"Currency",gives:"gives",
-  vs:"vs yesterday",src:"Planned sources: distributors and press for pump prices, Bank Al-Maghrib for exchange rates, world gold price.",foot:"Taman · prototype. Figures shown are realistic samples, not today's rates.",
-  say:(d,t)=>[`Good morning, here are the prices for ${d}.`,`Fuel: diesel costs ${t.dh(D.fuel.gasoil.p)} a litre, and petrol ${t.dh(D.fuel.essence.p)}.`,`Our forecast for ${t.dt(D.fc.date,1)}: diesel should fall by about ${t.ct(D.fc.gasoil.d)}, with a ${D.fc.gasoil.pr} percent probability.`,`Gold: one gram of 18 carat is worth about ${D.gold[18]} dirhams.`,`Exchange: one euro is worth ${t.dh(D.fx[0][1])}, one dollar ${t.dh(D.fx[1][1])}.`,`Have a good day, see you tomorrow on Taman.`],
-  dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
- es:{name:"Español",vai:"Voz neuronal generada automáticamente cada mañana.",loc:"es-ES",tts:"es",dir:"ltr",
-  sample:"Prototipo · cifras de ejemplo",bulletin:"El boletín del día",listen:"Escuchar el boletín",pause:"Pausa",resume:"Reanudar",stop:"Detener",speed:"Velocidad",voice:"Voz",noVoice:"No hay voz en español en este dispositivo. Añádela en Ajustes › Accesibilidad › Contenido leído › Voces.",noTTS:"La lectura en voz alta no está disponible en este navegador.",
-  vnote:"Leído con la voz de tu teléfono. ¿Sin sonido? Desactiva el modo silencio del iPhone.",fuel:"Carburante",gasoil:"Gasóleo",essence:"Gasolina",perL:"DH / L",since:"desde la última revisión",fc:"Previsión para el",proba:"probabilidad de bajada",range:"horquilla",
-  method:"Modelo de ejemplo: cotizaciones internacionales del gasóleo y la gasolina y tipo dólar/dírham de las dos últimas semanas. Precios orientativos según el distribuidor.",hist:"Precio del gasóleo en cada revisión",fcShort:"previsión",
-  gold:"Oro",gram:"el gramo",gnote:"Precio teórico calculado con la cotización mundial y el cambio. En joyería se añade la hechura.",gcalc:"¿Cuánto vale mi oro?",grams:"Gramos",carat:"Quilates",approx:"unos",
-  fx:"Cambio",fxl:{EUR:"Euro",USD:"Dólar",GBP:"Libra esterlina",SAR:"Riyal saudí"},conv:"Conversor",amount:"Importe",cur:"Divisa",gives:"son",
-  vs:"vs ayer",src:"Fuentes previstas: distribuidores y prensa para el surtidor, Bank Al-Maghrib para el cambio, cotización mundial del oro.",foot:"Taman · prototipo. Las cifras son ejemplos realistas, no las cotizaciones del día.",
-  say:(d,t)=>[`Buenos días, estos son los precios del ${d}.`,`Carburante: el gasóleo está a ${t.dh(D.fuel.gasoil.p)} el litro, y la gasolina a ${t.dh(D.fuel.essence.p)}.`,`Nuestra previsión para el ${t.dt(D.fc.date,1)}: el gasóleo debería bajar unos ${t.ct(D.fc.gasoil.d)}, con una probabilidad del ${D.fc.gasoil.pr} por ciento.`,`Oro: el gramo de 18 quilates vale unos ${D.gold[18]} dírhams.`,`Cambio: un euro vale ${t.dh(D.fx[0][1])}, un dólar ${t.dh(D.fx[1][1])}.`,`Que tengas un buen día, hasta mañana en Taman.`],
-  dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dírhams`:`${i} dírhams con ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} céntimos`}};
-const $=s=>document.getElementById(s);
+ fr:{name:"Français",loc:"fr-MA",dir:"ltr",tag:"Le journal du Maroc",ed:d=>`Le journal du ${d}`,listen:"Écouter l'édition",pause:"Pause",speed:"Vitesse",pos:"Position dans l'édition",transcript:"Lire la transcription",voice:"Voix",min:"min",
+  noAudio:"L'audio de cette édition arrive avec la prochaine génération, chaque matin vers 6 h 40.",podcast:"En voiture comme à la radio : abonnez-vous au podcast, chaque édition arrive toute seule dans CarPlay.",open:"Ouvrir dans Podcasts",copy:"Copier le lien du podcast",copied:"Lien copié",podhelp:"Sinon : app Podcasts › Bibliothèque › ⋯ › Suivre un podcast par URL, puis collez le lien.",
+  sample:"Aperçu · données d'exemple en attendant la première édition",une:"À la une",eco:"Économie et prix",sport:"Sport",meteo:"Météo",prayer:"Horaires de prière",readOn:"Lire sur",noNews:"Les titres du jour arrivent avec la prochaine édition, chaque matin.",frOnly:"Titres en français : la traduction arrive avec la rédaction par IA.",
+  ai:"Les titres et résumés sont rédigés par une IA à partir des articles des médias cités. Lisez l'article original pour le détail.",cats:{maroc:"Maroc",eco:"Économie",sport:"Sport"},ago:"il y a",
+  fuel:"Carburant",gasoil:"Gasoil",essence:"Essence",perL:"DH / L",since:"depuis la dernière révision",fc:"Prévision pour le",proba:"probabilité de baisse",range:"fourchette",method:"Prix du carburant indicatifs, variables selon le distributeur. Prévision établie à partir des cours internationaux et du taux dollar/dirham.",hist:"Prix du gasoil à chaque révision",
+  gold:"Or",gram:"le gramme",gnote:"Cours théorique ; le bijoutier ajoute la façon.",grams:"Grammes",carat:"Carats",fx:"Change",fxl:{EUR:"Euro",USD:"Dollar",GBP:"Livre",SAR:"Riyal saoudien"},amount:"Montant",cur:"Devise",gives:"donne",vs:"vs hier",
+  today:"Aujourd'hui",tomorrow:"Demain",rain:"pluie",pr:{Fajr:"Fajr",Sunrise:"Chourouk",Dhuhr:"Dhohr",Asr:"Asr",Maghrib:"Maghrib",Isha:"Icha"},wx:["Ensoleillé","Peu nuageux","Couvert","Brouillard","Bruine","Pluie","Neige","Averses","Orages"],
+  src:"Sources : médias marocains cités sur chaque titre, Open-Meteo (météo), AlAdhan (prières), open.er-api.com (change).",foot:"Taman. Contenus générés automatiquement chaque matin ; vérifiez les informations importantes auprès de la source.",upd:"Mise à jour"},
+ ary:{name:"الدارجة",loc:"ar-MA",dir:"rtl",tag:"جريدة المغرب",ed:d=>`أخبار ${d}`,listen:"سمع النشرة",pause:"وقف",speed:"السرعة",pos:"فين وصلتي فالنشرة",transcript:"قرا النص",voice:"الصوت",min:"دقايق",
+  noAudio:"الصوت ديال هاد النشرة غادي يوصل مع النشرة الجاية، كل صباح مع الستة و ربعين دقيقة.",podcast:"فالطوموبيل بحال الراديو: تابع البودكاست، و كل نشرة كتوصلك بوحدها فالكاربلاي.",open:"حل فتطبيق البودكاست",copy:"نسخ رابط البودكاست",copied:"تنسخ الرابط",podhelp:"ولا: تطبيق Podcasts › المكتبة › ⋯ › تابع بودكاست بالرابط، و لصق الرابط.",
+  sample:"معاينة · أرقام للتجربة حتى توصل النشرة الأولى",une:"الأخبار الكبيرة",eco:"الاقتصاد و الأسعار",sport:"الرياضة",meteo:"الطقس",prayer:"أوقات الصلاة",readOn:"قرا ف",noNews:"العناوين ديال اليوم غادي يوصلو مع النشرة الجاية، كل صباح.",frOnly:"العناوين بالفرنسية: الترجمة غادي توصل مع الكتابة بالذكاء الاصطناعي.",
+  ai:"العناوين و الملخصات كيكتبهم الذكاء الاصطناعي من المقالات ديال الجرائد المذكورة. قرا المقال الأصلي باش تعرف التفاصيل.",cats:{maroc:"المغرب",eco:"الاقتصاد",sport:"الرياضة"},ago:"هادي",
+  fuel:"المحروقات",gasoil:"المازوط",essence:"ليصانص",perL:"درهم / لتر",since:"من آخر تغيير",fc:"التوقعات ديال",proba:"احتمال النقصان",range:"بين",method:"أثمنة المحروقات تقريبية و كتختالف من محطة لمحطة. التوقعات محسوبة من الأسعار العالمية و الدولار مقابل الدرهم.",hist:"ثمن المازوط فكل تغيير",
+  gold:"الذهب",gram:"الغرام",gnote:"ثمن نظري؛ عند الصايغ كتزاد الصنعة.",grams:"الغرامات",carat:"القيراط",fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه",SAR:"الريال السعودي"},amount:"المبلغ",cur:"العملة",gives:"كيعطي",vs:"مقارنة مع البارح",
+  today:"اليوم",tomorrow:"غدا",rain:"شتا",pr:{Fajr:"الفجر",Sunrise:"الشروق",Dhuhr:"الظهر",Asr:"العصر",Maghrib:"المغرب",Isha:"العشاء"},wx:["مشمس","شوية د السحاب","مغيم","الضباب","رشاش","الشتا","الثلج","زخات","العواصف"],
+  src:"المصادر: الجرائد المغربية المذكورة مع كل عنوان، Open-Meteo للطقس، AlAdhan للصلاة، open.er-api.com للصرف.",foot:"ثمن. المحتوى كيتصاوب أوتوماتيكيا كل صباح؛ تأكد من المعلومات المهمة عند المصدر.",upd:"آخر تحديث"},
+ ar:{name:"العربية",loc:"ar-MA",dir:"rtl",tag:"جريدة المغرب",ed:d=>`نشرة ${d}`,listen:"استمع إلى النشرة",pause:"إيقاف مؤقت",speed:"السرعة",pos:"موضع التشغيل",transcript:"قراءة النص",voice:"الصوت",min:"دقائق",
+  noAudio:"سيتوفر صوت هذه النشرة مع النشرة المقبلة، كل صباح حوالي السادسة وأربعين دقيقة.",podcast:"في السيارة كما في الإذاعة: اشترك في البودكاست لتصلك كل نشرة تلقائيا عبر كاربلاي.",open:"فتح في تطبيق البودكاست",copy:"نسخ رابط البودكاست",copied:"تم النسخ",podhelp:"أو: تطبيق Podcasts › المكتبة › ⋯ › متابعة بودكاست عبر رابط، ثم الصق الرابط.",
+  sample:"معاينة · أرقام توضيحية في انتظار النشرة الأولى",une:"أبرز الأخبار",eco:"الاقتصاد والأسعار",sport:"الرياضة",meteo:"الطقس",prayer:"مواقيت الصلاة",readOn:"اقرأ في",noNews:"عناوين اليوم تصل مع النشرة المقبلة، كل صباح.",frOnly:"العناوين بالفرنسية: الترجمة تصل مع التحرير بالذكاء الاصطناعي.",
+  ai:"العناوين والملخصات من تحرير الذكاء الاصطناعي انطلاقا من مقالات وسائل الإعلام المذكورة. اقرأ المقال الأصلي للتفاصيل.",cats:{maroc:"المغرب",eco:"الاقتصاد",sport:"الرياضة"},ago:"منذ",
+  fuel:"المحروقات",gasoil:"الغازوال",essence:"البنزين",perL:"درهم / لتر",since:"منذ آخر مراجعة",fc:"توقعات يوم",proba:"احتمال الانخفاض",range:"المجال",method:"أسعار المحروقات تقريبية وتختلف حسب الموزع. التوقعات مبنية على الأسعار الدولية وسعر صرف الدولار مقابل الدرهم.",hist:"سعر الغازوال عند كل مراجعة",
+  gold:"الذهب",gram:"الغرام",gnote:"سعر نظري؛ يضيف الصائغ ثمن الصنعة.",grams:"الغرامات",carat:"العيار",fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه",SAR:"الريال السعودي"},amount:"المبلغ",cur:"العملة",gives:"يساوي",vs:"مقارنة بالأمس",
+  today:"اليوم",tomorrow:"غدا",rain:"أمطار",pr:{Fajr:"الفجر",Sunrise:"الشروق",Dhuhr:"الظهر",Asr:"العصر",Maghrib:"المغرب",Isha:"العشاء"},wx:["مشمس","غائم جزئيا","غائم","ضباب","رذاذ","أمطار","ثلوج","زخات","عواصف رعدية"],
+  src:"المصادر: وسائل الإعلام المغربية المذكورة مع كل عنوان، Open-Meteo للطقس، AlAdhan للصلاة، open.er-api.com للصرف.",foot:"ثمن. محتوى يُنتج تلقائيا كل صباح؛ تحقق من المعلومات المهمة لدى مصدرها.",upd:"آخر تحديث"},
+ en:{name:"English",loc:"en-GB",dir:"ltr",tag:"Morocco daily",ed:d=>`The news for ${d}`,listen:"Play the edition",pause:"Pause",speed:"Speed",pos:"Position in the edition",transcript:"Read the transcript",voice:"Voice",min:"min",
+  noAudio:"Audio for this edition arrives with the next run, every morning around 6:40.",podcast:"In the car, like radio: subscribe to the podcast and each edition lands in CarPlay by itself.",open:"Open in Podcasts",copy:"Copy podcast link",copied:"Link copied",podhelp:"Or: Podcasts app › Library › ⋯ › Follow a Show by URL, then paste the link.",
+  sample:"Preview · sample data until the first edition",une:"Top stories",eco:"Economy and prices",sport:"Sport",meteo:"Weather",prayer:"Prayer times",readOn:"Read on",noNews:"Today's headlines arrive with the next edition, every morning.",frOnly:"Headlines in French: translation comes with AI writing.",
+  ai:"Headlines and summaries are written by AI from the articles of the outlets cited. Read the original article for details.",cats:{maroc:"Morocco",eco:"Economy",sport:"Sport"},ago:"",
+  fuel:"Fuel",gasoil:"Diesel",essence:"Petrol",perL:"MAD / L",since:"since the last revision",fc:"Forecast for",proba:"chance of a drop",range:"range",method:"Indicative pump prices; they vary by distributor. Forecast based on international prices and the dollar/dirham rate.",hist:"Diesel price at each revision",
+  gold:"Gold",gram:"per gram",gnote:"Theoretical price; jewellers add a making charge.",grams:"Grams",carat:"Carat",fx:"Exchange",fxl:{EUR:"Euro",USD:"Dollar",GBP:"Pound",SAR:"Saudi riyal"},amount:"Amount",cur:"Currency",gives:"gives",vs:"vs yesterday",
+  today:"Today",tomorrow:"Tomorrow",rain:"rain",pr:{Fajr:"Fajr",Sunrise:"Sunrise",Dhuhr:"Dhuhr",Asr:"Asr",Maghrib:"Maghrib",Isha:"Isha"},wx:["Sunny","Partly cloudy","Overcast","Fog","Drizzle","Rain","Snow","Showers","Storms"],
+  src:"Sources: Moroccan outlets cited on each headline, Open-Meteo (weather), AlAdhan (prayer), open.er-api.com (exchange).",foot:"Taman. Content generated automatically every morning; check important information with the source.",upd:"Updated"},
+ es:{name:"Español",loc:"es-ES",dir:"ltr",tag:"El diario de Marruecos",ed:d=>`Las noticias del ${d}`,listen:"Escuchar la edición",pause:"Pausa",speed:"Velocidad",pos:"Posición en la edición",transcript:"Leer la transcripción",voice:"Voz",min:"min",
+  noAudio:"El audio de esta edición llega con la próxima, cada mañana hacia las 6:40.",podcast:"En el coche, como la radio: suscríbete al podcast y cada edición llega sola a CarPlay.",open:"Abrir en Podcasts",copy:"Copiar enlace del podcast",copied:"Enlace copiado",podhelp:"O bien: app Podcasts › Biblioteca › ⋯ › Seguir un programa por URL y pega el enlace.",
+  sample:"Vista previa · datos de ejemplo hasta la primera edición",une:"Portada",eco:"Economía y precios",sport:"Deporte",meteo:"El tiempo",prayer:"Horarios de oración",readOn:"Leer en",noNews:"Los titulares del día llegan con la próxima edición, cada mañana.",frOnly:"Titulares en francés: la traducción llega con la redacción por IA.",
+  ai:"Los titulares y resúmenes los redacta una IA a partir de los artículos de los medios citados. Lee el artículo original para el detalle.",cats:{maroc:"Marruecos",eco:"Economía",sport:"Deporte"},ago:"hace",
+  fuel:"Carburante",gasoil:"Gasóleo",essence:"Gasolina",perL:"DH / L",since:"desde la última revisión",fc:"Previsión para el",proba:"probabilidad de bajada",range:"horquilla",method:"Precios orientativos según el distribuidor. Previsión basada en las cotizaciones internacionales y el tipo dólar/dírham.",hist:"Precio del gasóleo en cada revisión",
+  gold:"Oro",gram:"el gramo",gnote:"Precio teórico; el joyero añade la hechura.",grams:"Gramos",carat:"Quilates",fx:"Cambio",fxl:{EUR:"Euro",USD:"Dólar",GBP:"Libra",SAR:"Riyal saudí"},amount:"Importe",cur:"Divisa",gives:"son",vs:"vs ayer",
+  today:"Hoy",tomorrow:"Mañana",rain:"lluvia",pr:{Fajr:"Fajr",Sunrise:"Amanecer",Dhuhr:"Dhuhr",Asr:"Asr",Maghrib:"Magrib",Isha:"Isha"},wx:["Soleado","Poco nuboso","Cubierto","Niebla","Llovizna","Lluvia","Nieve","Chubascos","Tormentas"],
+  src:"Fuentes: medios marroquíes citados en cada titular, Open-Meteo (tiempo), AlAdhan (oración), open.er-api.com (cambio).",foot:"Taman. Contenido generado automáticamente cada mañana; comprueba la información importante en la fuente.",upd:"Actualizado"}};
+const $=s=>document.getElementById(s),au=$("au");
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||"")?u:"#";
 const ICON={play:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>',pause:'<svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z"/></svg>'};
-let lang="fr",rate=1,sess=0,cur=-1,state="idle",voices=[];
-try{const s=localStorage.getItem("taman-lang");if(s&&L[s])lang=s}catch(e){}
+const WX=[[[0],0,'<circle cx="12" cy="12" r="4.5"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/>'],[[1,2],1,'<circle cx="8.5" cy="8.5" r="3.5"/><path d="M8 19h9a4 4 0 0 0 0-8 5 5 0 0 0-9.6 1.6A3.2 3.2 0 0 0 8 19z"/>'],[[3],2,'<path d="M6.5 19h11a4.5 4.5 0 0 0 0-9 6 6 0 0 0-11.5 2A3.5 3.5 0 0 0 6.5 19z"/>'],[[45,48],3,'<path d="M3 9h18M3 13h18M5 17h14"/>'],[[51,53,55,56,57],4,'<path d="M6.5 15h11a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.6 1.8A3.1 3.1 0 0 0 6.5 15z"/><path d="M9 18v1M13 18v1M17 18v1"/>'],[[61,63,65,66,67],5,'<path d="M6.5 14h11a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.6 1.8A3.1 3.1 0 0 0 6.5 14z"/><path d="M8 17l-1 3M12 17l-1 3M16 17l-1 3"/>'],[[71,73,75,77],6,'<path d="M12 3v18M4.2 7.5l15.6 9M4.2 16.5l15.6-9"/>'],[[80,81,82],7,'<circle cx="8" cy="7" r="3"/><path d="M7 15h10a3.5 3.5 0 0 0 0-7 5 5 0 0 0-9.5 1.5A2.8 2.8 0 0 0 7 15z"/><path d="M9 18l-1 3M13 18l-1 3"/>'],[[95,96,99],8,'<path d="M6.5 14h11a4 4 0 0 0 0-8 5.5 5.5 0 0 0-10.6 1.8A3.1 3.1 0 0 0 6.5 14z"/><path d="M12 15l-2 4h3l-2 4"/>']];
+let E=SAMPLE,lang="fr",rate=1,pcity="Casablanca";
+try{const s=localStorage.getItem("taman-lang");if(s&&L[s])lang=s;pcity=localStorage.getItem("taman-city")||pcity}catch(e){}
 const t=()=>L[lang];
-const nf=(v,d=2)=>v.toLocaleString(t().loc,{minimumFractionDigits:d,maximumFractionDigits:d,numberingSystem:"latn"}).replace(/ | /g," ");
-const dt=(iso,noYear)=>new Date(iso+"T12:00:00").toLocaleDateString(t().loc,Object.assign({day:"numeric",month:"long",numberingSystem:"latn"},noYear?{}:{year:"numeric"}));
+const nf=(v,d=2)=>Number(v).toLocaleString(t().loc,{minimumFractionDigits:d,maximumFractionDigits:d,numberingSystem:"latn"}).replace(/ | /g," ");
+const dt=(iso,o={day:"numeric",month:"long",year:"numeric"})=>new Date(iso+"T12:00:00").toLocaleDateString(t().loc,{...o,numberingSystem:"latn"});
 const sg=v=>(v>0?"+":v<0?"−":"")+nf(Math.abs(v));
 const cls=v=>v<0?"dn":v>0?"up":"";
-const rl=()=>`${t().speed} ×${rate===1?"1":nf(rate,2).replace(/0$/,"")}`;
-const am=()=>{const a=MAN&&MAN.date===D.date&&MAN.langs&&MAN.langs[lang];return a&&a.files&&a.files.length?a:null};
-const lines=()=>am()?am().lines:t().say(dt(D.date),{dh:t().dh,ct:t().ct,dt});
-function pickVoice(){const code=t().tts;const vs=voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(code));
- const pref={fr:["fr-fr","fr-ca"],ar:["ar-ma","ar-sa","ar-001"],en:["en-gb","en-us"],es:["es-es","es-mx"]}[code]||[];
- for(const p of pref){const v=vs.find(x=>x.lang.toLowerCase().replace("_","-")===p);if(v)return v}return vs[0]||null}
-function loadVoices(){if(!("speechSynthesis" in window))return;voices=speechSynthesis.getVoices();ui()}
-function ui(){
- const T=t();$("play").innerHTML=state==="playing"?ICON.pause:ICON.play;
- $("play").setAttribute("aria-label",state==="playing"?T.pause:state==="paused"?T.resume:T.listen);
- $("player").classList.toggle("speaking",state==="playing");$("stop").disabled=state==="idle";
- $("tr").querySelectorAll("li").forEach((li,i)=>li.classList.toggle("on",i===cur));
- const v=pickVoice(),w=$("warn"),A=am();
- $("t-vnote").textContent=A?T.vai:T.vnote;
- if(A)w.hidden=true;
- else if(!("speechSynthesis" in window)){w.hidden=false;w.textContent=T.noTTS}
- else if(voices.length&&!v){w.hidden=false;w.textContent=T.noVoice}else w.hidden=true;
- $("t-voice").textContent=`${T.voice} : ${A?A.voice:v?v.name:"—"}`;
-}
-function playAt(i){const A=am();if(!A||i>=A.files.length){state="idle";cur=-1;return ui()}
- cur=i;state="playing";au.src=A.files[i];au.playbackRate=rate;ui();
- const p=au.play();if(p&&p.catch)p.catch(()=>{if(cur===i){state="idle";ui()}})}
-au.onended=()=>{if(state==="playing")playAt(cur+1)};
-au.onerror=()=>{if(state!=="playing")return;const i=cur;MAN=null;speak(Math.max(i,0))};
-function speak(from){
- if(am()){sess++;return playAt(from)}
- if(!("speechSynthesis" in window))return ui();
- const my=++sess,ls=lines(),v=pickVoice();if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();speechSynthesis.resume();
- ls.slice(from).forEach((txt,k)=>{const u=new SpeechSynthesisUtterance(txt);u.lang=v?v.lang:t().tts;if(v)u.voice=v;u.rate=rate;
-  u.onstart=()=>{if(my===sess){cur=from+k;ui()}};
-  u.onend=()=>{if(my===sess&&from+k===ls.length-1){state="idle";cur=-1;ui()}};
-  u.onerror=()=>{if(my===sess&&from+k===ls.length-1){state="idle";ui()}};
-  speechSynthesis.speak(u)});
- state="playing";cur=from;ui()}
-function stop(){sess++;try{au.pause();au.removeAttribute("src");au.load()}catch(e){}try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}state="idle";cur=-1;ui()}
-$("play").onclick=()=>{
- if(state==="playing"){if(am())au.pause();else try{speechSynthesis.pause()}catch(e){}state="paused";return ui()}
- if(state==="paused"){if(am())au.play().catch(()=>{});else try{speechSynthesis.resume()}catch(e){}state="playing";return ui()}
- speak(0)};
-$("stop").onclick=stop;
-$("rate").onclick=()=>{rate=rate===1?1.2:rate===1.2?.85:1;$("rate").textContent=rl();if(am())au.playbackRate=rate;else if(state!=="idle")speak(Math.max(cur,0))};
-$("tr").onclick=e=>{const li=e.target.closest("li");if(li)speak(+li.dataset.i)};
-$("wave").innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${(i*.07)%1}s"></i>`).join("");
+const mmss=s=>!isFinite(s)?"0:00":`${Math.floor(s/60)}:${String(Math.floor(s%60)).padStart(2,"0")}`;
+const city=c=>lang==="ar"||lang==="ary"?(c.ar||c.city):c.city;
+const wxi=code=>WX.find(w=>w[0].includes(code))||WX[2];
+const site=new URL(".",location.href).href;
+const feed=()=>new URL(`podcast/${lang}.xml`,site).href;
+function ago(iso){const m=(Date.now()-new Date(iso))/6e4;if(!isFinite(m))return"";const rf=new Intl.RelativeTimeFormat(t().loc,{numeric:"auto"});return m<60?rf.format(-Math.max(1,Math.round(m)),"minute"):m<1440?rf.format(-Math.round(m/60),"hour"):rf.format(-Math.round(m/1440),"day")}
+function newsFor(cat){const n=E.news||{};let list=(n[lang]||[]),fr=false;if(!list.length&&lang!=="fr"&&(n.fr||[]).length){list=n.fr;fr=true}return{list:list.filter(x=>cat?x.cat===cat:x.cat!=="sport"),fr}}
+const art=(x,lead)=>`<article class="${lead?"lead":"item"}"><span class="cat">${esc(t().cats[x.cat]||"")}</span><h3>${esc(x.title)}</h3>${x.summary?`<p${lead?"":' class="muted"'}>${esc(x.summary)}</p>`:""}<div class="src"><span>${esc(x.src)}${x.time?" · "+esc(ago(x.time)):""}</span>${safeUrl(x.url)!=="#"?`<a href="${esc(safeUrl(x.url))}" target="_blank" rel="noopener">${esc(t().readOn)} ${esc(x.src)} ↗</a>`:""}</div></article>`;
+function renderNews(){
+ const T=t(),{list,fr}=newsFor(null),note=fr?`<p class="small muted" style="margin-bottom:14px">${esc(T.frOnly)}</p>`:"";
+ $("unebox").innerHTML=list.length?`<div>${note}${art(list[0],true)}</div><div>${list.slice(1,9).map(x=>art(x)).join("")}</div>`:`<p class="empty">${esc(T.noNews)}</p>`;
+ const s=newsFor("sport");
+ $("sportbox").innerHTML=s.list.length?`<div class="news"><div>${art(s.list[0],true)}</div><div>${s.list.slice(1,6).map(x=>art(x)).join("")}</div></div>`:`<p class="empty">${esc(T.noNews)}</p>`}
+function renderEco(){
+ const T=t(),P=E.prices;
+ $("fuel").innerHTML=["gasoil","essence"].map(k=>{const f=P.fuel[k];return`<div class="kpi"><div class="lb">${T[k]}</div><div class="v num">${nf(f.p)}<small>${T.perL}</small></div><div class="chg ${cls(f.d)}"><span class="num">${sg(f.d)}</span> ${T.since}</div></div>`}).join("");
+ $("t-fc").textContent=`${T.fc} ${dt(P.fc.date,{day:"numeric",month:"long"})}`;
+ $("fcbox").innerHTML=["gasoil","essence"].map(k=>{const f=P.fc[k];return`<div class="row"><div><b>${T[k]}</b><div class="small muted">${T.range} <span class="num">${sg(f.lo)} / ${sg(f.hi)}</span></div><div class="bar" aria-hidden="true"><i style="width:${f.pr}%"></i></div><div class="small muted" style="margin-top:6px">${f.pr} % ${T.proba}</div></div><div class="big num chg ${cls(f.d)}">${sg(f.d)}</div></div>`}).join("");
+ $("goldc").innerHTML=["24","21","18"].map(k=>`<div><span class="small muted">${k} K · ${T.gram}</span><span class="v num">${nf(P.gold[k],0)} DH</span></div>`).join("");
+ $("fxc").innerHTML=P.fx.map(([c,v,d])=>`<div><span class="small muted">1 ${c} · ${T.fxl[c]||c}</span><span class="v num">${nf(v)} DH</span><span class="chg ${cls(-d)} small"><span class="num">${sg(d)}</span> ${T.vs}</span></div>`).join("");
+ const sel=$("fsel").value||"EUR";$("fsel").innerHTML=P.fx.map(([c])=>`<option value="${c}" ${c===sel?"selected":""}>${c} · ${T.fxl[c]||c}</option>`).join("");
+ calc();chart()}
+function calc(){const T=t(),P=E.prices,g=parseFloat($("gq").value)||0;$("gres").textContent=`≈ ${nf(g*P.gold[$("gk").value],0)} DH`;
+ const a=parseFloat($("fa").value)||0,c=P.fx.find(x=>x[0]===$("fsel").value)||P.fx[0];
+ $("fres").textContent=`${nf(a,0)} ${c[0]} ${T.gives} ${nf(a*c[1])} DH`;$("fres2").textContent=`${nf(a,0)} DH ${T.gives} ${nf(a/c[1])} ${c[0]}`}
 function chart(){
- const s=$("chart"),W=s.clientWidth,H=s.clientHeight;if(!W)return;
- const pts=D.hist.map(([d,v])=>({d,v})),f={d:D.fc.date,v:pts.at(-1).v+D.fc.gasoil.d,lo:pts.at(-1).v+D.fc.gasoil.lo,hi:pts.at(-1).v+D.fc.gasoil.hi};
+ const s=$("chart"),W=s.clientWidth,H=s.clientHeight,P=E.prices;if(!W||!P.hist||!P.hist.length)return;
+ const pts=P.hist.map(([d,v])=>({d,v})),last=pts.at(-1).v,f={d:P.fc.date,v:last+P.fc.gasoil.d,lo:last+P.fc.gasoil.lo,hi:last+P.fc.gasoil.hi};
  const all=[...pts.map(p=>p.v),f.lo,f.hi],mn=Math.floor(Math.min(...all)*2)/2-.25,mx=Math.ceil(Math.max(...all)*2)/2;
- const n=pts.length,rtl=t().dir==="rtl",pl=30,pr=30,pt=26,pb=34,iw=W-pl-pr,ih=H-pt-pb;
- const X=i=>{const x=pl+iw*i/n;return rtl?W-x:x},Y=v=>pt+ih*(1-(v-mn)/(mx-mn));
- const ink=getComputedStyle(document.body).color,step=W<520?2:1;
+ const n=pts.length,rtl=t().dir==="rtl",pad=32,pt=26,pb=34,iw=W-2*pad,ih=H-pt-pb,step=W<520?2:1;
+ const X=i=>{const x=pad+iw*i/n;return rtl?W-x:x},Y=v=>pt+ih*(1-(v-mn)/(mx-mn));
  let g=`<path d="M${X(0)} ${Y(pts[0].v)}${pts.map((p,i)=>`L${X(i)} ${Y(p.v)}`).join("")}" fill="none" stroke="currentColor" stroke-width="2.5"/>`;
- g+=`<path d="M${X(n-1)} ${Y(pts.at(-1).v)}L${X(n)} ${Y(f.hi)}L${X(n)} ${Y(f.lo)}Z" fill="var(--down)" opacity=".18"/><path d="M${X(n-1)} ${Y(pts.at(-1).v)}L${X(n)} ${Y(f.v)}" stroke="var(--down)" stroke-width="2.5" stroke-dasharray="5 5"/>`;
+ g+=`<path d="M${X(n-1)} ${Y(last)}L${X(n)} ${Y(f.hi)}L${X(n)} ${Y(f.lo)}Z" fill="var(--down)" opacity=".18"/><path d="M${X(n-1)} ${Y(last)}L${X(n)} ${Y(f.v)}" stroke="var(--down)" stroke-width="2.5" stroke-dasharray="5 5"/>`;
  g+=pts.map((p,i)=>`<circle cx="${X(i)}" cy="${Y(p.v)}" r="4" fill="var(--bg)" stroke="currentColor" stroke-width="2"/>`).join("")+`<circle cx="${X(n)}" cy="${Y(f.v)}" r="5" fill="var(--down)"/>`;
  const lab=(i,v,c)=>`<text x="${X(i)}" y="${Y(v)-12}" text-anchor="middle" font-size="13" font-weight="700" fill="${c}">${nf(v)}</text>`;
- const mxI=pts.reduce((a,p,i)=>p.v>pts[a].v?i:a,0);g+=lab(mxI,pts[mxI].v,"currentColor")+lab(n-1,pts.at(-1).v,"currentColor")+lab(n,f.v,"var(--down)");
- g+=[...pts,{d:f.d}].map((p,i)=>i%step&&i!==n?"":`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="var(--muted)">${new Date(p.d+"T12:00:00").toLocaleDateString(t().loc,{day:"numeric",month:"numeric",numberingSystem:"latn"})}</text>`).join("");
- s.innerHTML=g;s.setAttribute("aria-label",t().hist);s.style.color=ink}
+ const mxI=pts.reduce((a,p,i)=>p.v>pts[a].v?i:a,0);g+=lab(mxI,pts[mxI].v,"currentColor")+lab(n-1,last,"currentColor")+lab(n,f.v,"var(--down)");
+ g+=[...pts,{d:f.d}].map((p,i)=>i%step&&i!==n?"":`<text x="${X(i)}" y="${H-10}" text-anchor="middle" font-size="12" fill="var(--muted)">${dt(p.d,{day:"numeric",month:"numeric"})}</text>`).join("");
+ s.innerHTML=g;s.setAttribute("aria-label",t().hist);s.style.color=getComputedStyle(document.body).color}
 const ro=new ResizeObserver(chart);ro.observe($("fig"));
-function calc(){const T=t(),g=parseFloat($("gq").value)||0,k=$("gk").value;$("gres").textContent=`≈ ${nf(g*D.gold[k],0)} DH`;
- const a=parseFloat($("fa").value)||0,c=D.fx.find(x=>x[0]===$("fc2").value);
- $("fres").textContent=`${nf(a,0)} ${c[0]} ${T.gives} ${nf(a*c[1])} DH`;$("fres2").textContent=`${nf(a,0)} DH ${T.gives} ${nf(a/c[1])} ${c[0]}`}
-$("gq").oninput=$("gk").onchange=$("fa").oninput=$("fc2").onchange=calc;
+function renderWx(){
+ const T=t(),W=E.weather||[];
+ $("wx").innerHTML=W.map(c=>{const d0=c.days[0],d1=c.days[1],w=wxi(d0.code);return`<div><b>${esc(city(c))}</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true">${w[2]}</svg><div class="small muted">${T.wx[w[1]]}</div><div class="t num">${d0.tmax}°<small> / ${d0.tmin}°</small></div><div class="small muted">${d0.rain?`${T.rain} ${d0.rain} %`:"&nbsp;"}</div>${d1?`<div class="small muted" style="margin-top:6px">${T.tomorrow} <span class="num">${d1.tmax}° / ${d1.tmin}°</span></div>`:""}</div>`}).join("");
+ const cities=Object.keys(E.prayer||{});if(!cities.includes(pcity))pcity=cities[0]||"";
+ $("pcity").innerHTML=cities.map(c=>{const w=W.find(x=>x.city===c);return`<option value="${esc(c)}" ${c===pcity?"selected":""}>${esc(w?city(w):c)}</option>`}).join("");
+ const p=(E.prayer||{})[pcity]||{},now=new Date(),hm=`${String(now.getHours()).padStart(2,"0")}:${String(now.getMinutes()).padStart(2,"0")}`;
+ const keys=["Fajr","Sunrise","Dhuhr","Asr","Maghrib","Isha"],next=keys.find(k=>p[k]&&p[k]>hm&&k!=="Sunrise");
+ $("pr").innerHTML=keys.map(k=>`<div class="${k===next?"on":""}"><span class="small">${T.pr[k]}</span><b class="num">${esc(p[k]||"—")}</b></div>`).join("")}
+// ---------- lecteur
+const A=()=>(E.audio||{})[lang];
+let speaking=false;
+function setPlay(){const on=!au.paused||speaking;$("play").innerHTML=on?ICON.pause:ICON.play;$("play").setAttribute("aria-label",on?t().pause:t().listen)}
+function renderPlayer(){
+ const T=t(),a=A();
+ $("ptitle").textContent=T.ed(dt(E.date,{day:"numeric",month:"long"}));
+ $("pmeta").textContent=a?`${Math.max(1,Math.round(a.secs/60))} ${T.min} · ${T.voice} : ${a.voice}`:T.noAudio;
+ const src=a?new URL(a.file,site).href:"";
+ if(au.dataset.src!==src){au.pause();au.dataset.src=src;if(src)au.src=src;else au.removeAttribute("src");$("pos").value=0;$("tcur").textContent="0:00";$("tdur").textContent=a?mmss(a.secs):"0:00"}
+ $("script").textContent=(E.scripts||{})[lang]||"";$("t-transcript").textContent=T.transcript;
+ $("rate").textContent=`${T.speed} ×${rate===1?"1":nf(rate,2).replace(/0$/,"")}`;$("pos").setAttribute("aria-label",T.pos);
+ $("t-podcast").textContent=T.podcast;$("podopen").textContent=T.open;$("podopen").href=feed().replace(/^https?:/,"podcast:");
+ $("podcopy").textContent=T.copy;$("t-podhelp").textContent=T.podhelp;setPlay();
+ if("mediaSession" in navigator&&a)navigator.mediaSession.metadata=new MediaMetadata({title:T.ed(dt(E.date,{day:"numeric",month:"long"})),artist:"Taman",album:T.tag,artwork:[{src:new URL("podcast/cover.jpg",site).href,sizes:"3000x3000",type:"image/jpeg"}]})}
+function speakScript(){const txt=(E.scripts||{})[lang];if(!txt||!("speechSynthesis" in window))return;
+ if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();
+ const parts=txt.split(/\n+/).filter(Boolean);speaking=true;
+ parts.forEach((p,i)=>{const u=new SpeechSynthesisUtterance(p);u.lang=t().loc;u.rate=rate;if(i===parts.length-1)u.onend=u.onerror=()=>{speaking=false;setPlay()};speechSynthesis.speak(u)});setPlay()}
+$("play").onclick=()=>{
+ if(speaking){speechSynthesis.cancel();speaking=false;return setPlay()}
+ if(!A())return speakScript();
+ if(au.paused){au.playbackRate=rate;au.play().catch(()=>{})}else au.pause()};
+au.onplay=au.onpause=au.onended=setPlay;
+au.onloadedmetadata=()=>{$("tdur").textContent=mmss(au.duration)};
+au.ontimeupdate=()=>{if(au.duration){$("pos").value=au.currentTime/au.duration*100;$("tcur").textContent=mmss(au.currentTime)}};
+$("pos").oninput=()=>{if(au.duration)au.currentTime=$("pos").value/100*au.duration};
+const skip=s=>{if(au.duration)au.currentTime=Math.min(au.duration,Math.max(0,au.currentTime+s))};
+$("b15").onclick=()=>skip(-15);$("f15").onclick=()=>skip(15);
+$("rate").onclick=()=>{rate=rate===1?1.2:rate===1.2?.85:1;au.playbackRate=rate;renderPlayer()};
+$("podcopy").onclick=()=>{const b=$("podcopy");(navigator.clipboard?navigator.clipboard.writeText(feed()):Promise.reject()).then(()=>{b.textContent=t().copied},()=>{b.textContent=feed()})};
+if("mediaSession" in navigator){const ms=navigator.mediaSession;try{ms.setActionHandler("play",()=>au.play());ms.setActionHandler("pause",()=>au.pause());ms.setActionHandler("seekbackward",()=>skip(-15));ms.setActionHandler("seekforward",()=>skip(15))}catch(e){}}
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
+// ---------- rendu
 function render(){
  const T=t(),h=document.documentElement;h.lang=lang==="ary"?"ar-MA":lang;h.dir=T.dir;
  $("langs").innerHTML=Object.entries(L).map(([k,v])=>`<button lang="${k==="ary"?"ar-MA":k}" aria-pressed="${k===lang}" data-l="${k}">${v.name}</button>`).join("");
- $("date").textContent=dt(D.date);
- for(const k of["sample","bulletin","vnote","fuel","method","hist","gold","gnote","gcalc","grams","carat","fx","conv","amount","cur","src","foot"]){const e=$("t-"+k);if(e)e.textContent=T[k]}
- $("t-fc").textContent=`${T.fc} ${dt(D.fc.date,1)}`;$("stop").textContent=T.stop;$("rate").textContent=rl();
- $("tr").innerHTML=lines().map((s,i)=>`<li data-i="${i}">${s}</li>`).join("");
- $("fuel").innerHTML=["gasoil","essence"].map(k=>{const f=D.fuel[k];return`<div class="kpi"><div class="lb">${T[k]}</div><div class="v num">${nf(f.p)}<small>${T.perL}</small></div><div class="chg ${cls(f.d)}"><span class="num">${sg(f.d)}</span> ${T.since}</div></div>`}).join("");
- $("fc").innerHTML=["gasoil","essence"].map(k=>{const f=D.fc[k];return`<div class="row"><div><b>${T[k]}</b><div class="small muted">${T.range} <span class="num">${sg(f.lo)} / ${sg(f.hi)}</span></div><div class="bar" aria-hidden="true"><i style="width:${f.pr}%"></i></div><div class="small muted" style="margin-top:6px">${f.pr} % ${T.proba}</div></div><div class="big num chg ${cls(f.d)}">${sg(f.d)}</div></div>`}).join("");
- $("goldc").innerHTML=[24,21,18].map(k=>`<div><span class="small muted">${k} K · ${T.gram}</span><span class="v num">${nf(D.gold[k],0)} DH</span>${k===18?`<span class="chg ${cls(D.gold.d)} small"><span class="num">${sg(D.gold.d).replace(/,00$/,"")}</span> DH ${T.vs}</span>`:""}</div>`).join("");
- $("fxc").innerHTML=D.fx.map(([c,v,d])=>`<div><span class="small muted">1 ${c} · ${T.fxl[c]}</span><span class="v num">${nf(v)} DH</span><span class="chg ${cls(-d)} small"><span class="num">${sg(d)}</span> ${T.vs}</span></div>`).join("");
- const sel=$("fc2").value||"EUR";$("fc2").innerHTML=D.fx.map(([c])=>`<option value="${c}" ${c===sel?"selected":""}>${c} · ${T.fxl[c]}</option>`).join("");
- calc();chart();ui()}
-$("langs").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;stop();lang=b.dataset.l;try{localStorage.setItem("taman-lang",lang)}catch(e){}render()};
-if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
+ $("nav").innerHTML=[["une",T.une],["eco",T.eco],["sport",T.sport],["meteo",T.meteo]].map(([id,l])=>`<a href="#${id}">${esc(l)}</a>`).join("");
+ $("date").textContent=dt(E.date);
+ for(const k of["une","eco","sport","meteo","prayer","fuel","method","hist","gold","gnote","grams","carat","fx","amount","cur","ai","src","foot"]){const e=$("t-"+k);if(e)e.textContent=T[k]}
+ $("sample").hidden=!E.sample;$("sample").textContent=T.sample;
+ $("t-upd").textContent=E.generated_at?`${T.upd} : ${new Date(E.generated_at).toLocaleString(T.loc,{dateStyle:"medium",timeStyle:"short",numberingSystem:"latn"})}`:"";
+ renderPlayer();renderNews();renderEco();renderWx()}
+$("langs").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;if(speaking){speechSynthesis.cancel();speaking=false}lang=b.dataset.l;try{localStorage.setItem("taman-lang",lang)}catch(e){}render()};
+$("pcity").onchange=()=>{pcity=$("pcity").value;try{localStorage.setItem("taman-city",pcity)}catch(e){}renderWx()};
+$("gq").oninput=$("gk").onchange=$("fa").oninput=$("fsel").onchange=calc;
 render();
-const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
-Promise.all([getJSON("data/prix.json"),getJSON("audio/manifest.json")]).then(([d,m])=>{
- if(d&&d.date&&d.fuel)Object.assign(D,d);
- if(m&&m.langs)MAN=m;
- if(d||m){if(state==="idle")render();else ui()}});
+fetch("data/edition.json",{cache:"no-cache"}).then(r=>r.ok?r.json():null).then(d=>{if(d&&d.date&&d.prices){E=d;render()}}).catch(()=>{});
 }
 </script>
 </body>

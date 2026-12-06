@@ -1,0 +1,107 @@
+name: Édition Taman
+
+on:
+  schedule:
+    - cron: "37 5 * * *"     # chaque matin vers 6 h 37, heure du Maroc
+  workflow_dispatch:
+    inputs:
+      generate:
+        description: "Générer une nouvelle édition (sinon : redéployer le site seulement)"
+        type: boolean
+        default: true
+  push:
+    branches: [main]
+    paths-ignore:
+      - "data/edition.json"
+      - "data/episodes.json"
+      - "podcast/*.xml"
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: taman
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GENERATE: ${{ github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.generate) }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Installer ffmpeg
+        if: env.GENERATE == 'true'
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+
+      - uses: actions/setup-python@v5
+        if: env.GENERATE == 'true'
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Générer l'édition (collecte, rédaction, voix, podcast)
+        if: env.GENERATE == 'true'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+          PODCAST_EMAIL: ${{ secrets.PODCAST_EMAIL }}
+        run: |
+          pip install -q -r requirements.txt
+          python scripts/edition.py
+
+      - name: Publier les épisodes (release GitHub)
+        if: env.GENERATE == 'true'
+        run: |
+          DATE=$(python -c "import json;print(json.load(open('data/edition.json'))['date'])")
+          TAG="edition-$DATE"
+          ls build/audio/*.mp3 >/dev/null 2>&1 || { echo "Pas d'audio aujourd'hui."; exit 0; }
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" build/audio/*.mp3 --clobber
+          else
+            gh release create "$TAG" build/audio/*.mp3 --title "Édition du $DATE" --notes "Édition audio Taman du $DATE (5 langues)."
+          fi
+
+      - name: Enregistrer l'édition dans le dépôt
+        if: env.GENERATE == 'true'
+        run: |
+          git config user.name "taman-bot"
+          git config user.email "taman-bot@users.noreply.github.com"
+          git add data/edition.json data/episodes.json podcast/*.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Édition du $(date -u +%F)"
+            git pull --rebase origin main
+            git push origin main
+          fi
+
+      - name: Assembler le site
+        run: |
+          mkdir -p _site/audio
+          cp index.html _site/
+          cp -r data podcast _site/
+          if ls build/audio/*.mp3 >/dev/null 2>&1; then
+            cp build/audio/*.mp3 _site/audio/
+          else
+            gh release download --pattern "*.mp3" --dir _site/audio || echo "Aucune édition audio publiée pour l'instant."
+          fi
+          touch _site/.nojekyll
+          ls -R _site | head -40
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
