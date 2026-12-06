@@ -1,0 +1,52 @@
+[
+ {
+  "date": "2026-12-06",
+  "lang": "ary",
+  "pub": "2026-12-06T19:47:10+00:00",
+  "title": "نشرة 6 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-06/ary.mp3",
+  "bytes": 417898,
+  "secs": 34.8
+ },
+ {
+  "date": "2026-12-06",
+  "lang": "fr",
+  "pub": "2026-12-06T19:47:10+00:00",
+  "title": "Édition du 6 décembre 2026",
+  "desc": "Raja Beni Mellal: décès de l’Ivoirien Sindou d’un arrêt cardiaque en plein match · Israël: Eisenkot annonce être en mesure de former un gouvernement · EN DIRECT. Israël : les dernières heures du mandat d’Eisenkot, Netanyahu toujours en poste",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-06/fr.mp3",
+  "bytes": 709738,
+  "secs": 59.1
+ },
+ {
+  "date": "2026-12-06",
+  "lang": "ar",
+  "pub": "2026-12-06T19:47:10+00:00",
+  "title": "نشرة 6 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-06/ar.mp3",
+  "bytes": 436706,
+  "secs": 36.3
+ },
+ {
+  "date": "2026-12-06",
+  "lang": "en",
+  "pub": "2026-12-06T19:47:10+00:00",
+  "title": "Edition of 6 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-06/en.mp3",
+  "bytes": 342666,
+  "secs": 28.5
+ },
+ {
+  "date": "2026-12-06",
+  "lang": "es",
+  "pub": "2026-12-06T19:47:10+00:00",
+  "title": "Edición del 6 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-06/es.mp3",
+  "bytes": 338590,
+  "secs": 28.2
+ }
+]

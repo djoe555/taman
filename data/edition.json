@@ -1,0 +1,585 @@
+{
+ "date": "2026-12-06",
+ "generated_at": "2026-12-06T19:47:10+00:00",
+ "prices": {
+  "sample": true,
+  "date": "2026-12-06",
+  "fuel": {
+   "gasoil": {
+    "p": 14.52,
+    "d": -1.0
+   },
+   "essence": {
+    "p": 14.13,
+    "d": -0.5
+   }
+  },
+  "fc": {
+   "date": "2026-12-16",
+   "gasoil": {
+    "d": -0.15,
+    "lo": -0.4,
+    "hi": 0.1,
+    "pr": 68
+   },
+   "essence": {
+    "d": -0.1,
+    "lo": -0.3,
+    "hi": 0.1,
+    "pr": 61
+   }
+  },
+  "hist": [
+   [
+    "2026-08-16",
+    14.62
+   ],
+   [
+    "2026-09-01",
+    14.95
+   ],
+   [
+    "2026-09-16",
+    15.29
+   ],
+   [
+    "2026-10-01",
+    15.81
+   ],
+   [
+    "2026-10-16",
+    15.95
+   ],
+   [
+    "2026-11-01",
+    15.72
+   ],
+   [
+    "2026-11-16",
+    15.52
+   ],
+   [
+    "2026-12-01",
+    14.52
+   ]
+  ],
+  "gold": {
+   "24": 1176,
+   "21": 1029,
+   "18": 882,
+   "d": -6
+  },
+  "fx": [
+   [
+    "EUR",
+    11.01,
+    0.0
+   ],
+   [
+    "USD",
+    10.16,
+    0.0
+   ],
+   [
+    "GBP",
+    13.2,
+    0.0
+   ],
+   [
+    "SAR",
+    2.71,
+    0.0
+   ]
+  ]
+ },
+ "weather": [
+  {
+   "city": "Casablanca",
+   "ar": "الدار البيضاء",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 45,
+     "tmax": 20,
+     "tmin": 9,
+     "rain": 15
+    },
+    {
+     "date": "2026-12-07",
+     "code": 45,
+     "tmax": 19,
+     "tmin": 11,
+     "rain": 28
+    },
+    {
+     "date": "2026-12-08",
+     "code": 0,
+     "tmax": 19,
+     "tmin": 10,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Rabat",
+   "ar": "الرباط",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 45,
+     "tmax": 20,
+     "tmin": 10,
+     "rain": 15
+    },
+    {
+     "date": "2026-12-07",
+     "code": 45,
+     "tmax": 18,
+     "tmin": 11,
+     "rain": 18
+    },
+    {
+     "date": "2026-12-08",
+     "code": 0,
+     "tmax": 22,
+     "tmin": 10,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Marrakech",
+   "ar": "مراكش",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 1,
+     "tmax": 22,
+     "tmin": 4,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-07",
+     "code": 45,
+     "tmax": 19,
+     "tmin": 5,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-08",
+     "code": 1,
+     "tmax": 20,
+     "tmin": 6,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Fès",
+   "ar": "فاس",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 2,
+     "tmax": 20,
+     "tmin": 5,
+     "rain": 3
+    },
+    {
+     "date": "2026-12-07",
+     "code": 80,
+     "tmax": 15,
+     "tmin": 9,
+     "rain": 58
+    },
+    {
+     "date": "2026-12-08",
+     "code": 3,
+     "tmax": 18,
+     "tmin": 8,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Tanger",
+   "ar": "طنجة",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 3,
+     "tmax": 20,
+     "tmin": 12,
+     "rain": 10
+    },
+    {
+     "date": "2026-12-07",
+     "code": 61,
+     "tmax": 17,
+     "tmin": 13,
+     "rain": 23
+    },
+    {
+     "date": "2026-12-08",
+     "code": 1,
+     "tmax": 18,
+     "tmin": 14,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Agadir",
+   "ar": "أكادير",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 2,
+     "tmax": 21,
+     "tmin": 11,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-07",
+     "code": 1,
+     "tmax": 20,
+     "tmin": 11,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-08",
+     "code": 3,
+     "tmax": 23,
+     "tmin": 11,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Oujda",
+   "ar": "وجدة",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 45,
+     "tmax": 17,
+     "tmin": 3,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-07",
+     "code": 3,
+     "tmax": 18,
+     "tmin": 5,
+     "rain": 3
+    },
+    {
+     "date": "2026-12-08",
+     "code": 2,
+     "tmax": 16,
+     "tmin": 2,
+     "rain": 0
+    }
+   ]
+  },
+  {
+   "city": "Errachidia",
+   "ar": "الرشيدية",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 0,
+     "tmax": 14,
+     "tmin": 4,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-07",
+     "code": 2,
+     "tmax": 12,
+     "tmin": 3,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-08",
+     "code": 3,
+     "tmax": 11,
+     "tmin": 5,
+     "rain": 3
+    }
+   ]
+  },
+  {
+   "city": "Laâyoune",
+   "ar": "العيون",
+   "days": [
+    {
+     "date": "2026-12-06",
+     "code": 1,
+     "tmax": 24,
+     "tmin": 13,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-07",
+     "code": 3,
+     "tmax": 24,
+     "tmin": 14,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-08",
+     "code": 3,
+     "tmax": 23,
+     "tmin": 14,
+     "rain": 0
+    }
+   ]
+  }
+ ],
+ "prayer": {
+  "Casablanca": {
+   "Fajr": "05:47",
+   "Sunrise": "07:21",
+   "Dhuhr": "12:26",
+   "Asr": "15:04",
+   "Maghrib": "17:27",
+   "Isha": "18:46"
+  },
+  "Rabat": {
+   "Fajr": "05:45",
+   "Sunrise": "07:19",
+   "Dhuhr": "12:23",
+   "Asr": "15:00",
+   "Maghrib": "17:23",
+   "Isha": "18:42"
+  },
+  "Marrakech": {
+   "Fajr": "05:46",
+   "Sunrise": "07:18",
+   "Dhuhr": "12:28",
+   "Asr": "15:10",
+   "Maghrib": "17:33",
+   "Isha": "18:50"
+  },
+  "Fès": {
+   "Fajr": "05:37",
+   "Sunrise": "07:11",
+   "Dhuhr": "12:16",
+   "Asr": "14:52",
+   "Maghrib": "17:15",
+   "Isha": "18:34"
+  },
+  "Tanger": {
+   "Fajr": "05:43",
+   "Sunrise": "07:19",
+   "Dhuhr": "12:19",
+   "Asr": "14:51",
+   "Maghrib": "17:14",
+   "Isha": "18:35"
+  },
+  "Agadir": {
+   "Fajr": "05:51",
+   "Sunrise": "07:21",
+   "Dhuhr": "12:34",
+   "Asr": "15:19",
+   "Maghrib": "17:42",
+   "Isha": "18:58"
+  },
+  "Oujda": {
+   "Fajr": "05:26",
+   "Sunrise": "07:01",
+   "Dhuhr": "12:04",
+   "Asr": "14:39",
+   "Maghrib": "17:02",
+   "Isha": "18:21"
+  },
+  "Errachidia": {
+   "Fajr": "05:32",
+   "Sunrise": "07:04",
+   "Dhuhr": "12:14",
+   "Asr": "14:55",
+   "Maghrib": "17:18",
+   "Isha": "18:35"
+  },
+  "Laâyoune": {
+   "Fajr": "05:47",
+   "Sunrise": "07:18",
+   "Dhuhr": "12:28",
+   "Asr": "15:10",
+   "Maghrib": "17:33",
+   "Isha": "18:50"
+  }
+ },
+ "news": {
+  "ary": [],
+  "fr": [
+   {
+    "title": "Raja Beni Mellal: décès de l’Ivoirien Sindou d’un arrêt cardiaque en plein match",
+    "summary": "",
+    "src": "H24info",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4Y1U5SFRla2IzdHNOTjdDOFY3VVp1VzZ0Vk5kaXZyay1hSHZVMjBiZV85OExNaDQwQ1loeW00TGtfVTgyRHFYYzFDcldVM0s4TkpDRDdjblVRc0FvU3JTT0s1d0Y2blJ2ZVlXNnhJVzJ1Zw?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T19:18:25+00:00"
+   },
+   {
+    "title": "Israël: Eisenkot annonce être en mesure de former un gouvernement",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/499351-israel-eisenkot-annonce-etre-en-mesure-de-former-un-gouvernement.html",
+    "cat": "maroc",
+    "time": "2026-12-06T19:12:10+00:00"
+   },
+   {
+    "title": "EN DIRECT. Israël : les dernières heures du mandat d’Eisenkot, Netanyahu toujours en poste",
+    "summary": "",
+    "src": "Libnanews",
+    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdi0tRk5IS1RhTU1vYVNJOGdTdTdhSnVKanBfOE01MDhKLUxfbU85UWFNVnhqQl9BWDNHbFU0d2VNeUhLcFl6dVhsbDcteVVrZkxRTURkNmx1SUc0TlVUU0txaEVMLWdiT1RrQl9QTnQ3MjNIYWFFVHRzYjJMWHMtaWhYemgxcTZpQ21RZGtjUTQ0SkF1SUZLQmRXZ1BSYjZ5R1ZKNUFIdVgxTUpnUWg2ZFI3dw?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-06T19:09:24+00:00"
+   },
+   {
+    "title": "Le milieu du Raja de Béni Mellal Sindou Yéo est décédé après un malaise en plein match",
+    "summary": "",
+    "src": "Maroc Hebdo",
+    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkJqZlM0VnplMktqanZDbVlHdmRNbEZVcGNaa0JOTmtsd3pXZXJISnJycC1yQi1TWEFFZ3hWdHVoX0c1LUtvaEZnRndDVExOTGJma0I4SHlzZ1FOZHBBeGxRM2N1MUU0ZWRSZlFMZjNscFFJMkNDUXN2ZmZJYnVXaTZSWng3cm9ldzFLXzdmUVVvN1JTUHJLRFFpOE9wd1ItZjUyM21RaWVZdHIxNHl6NFRkcnlVV0FzQ01ZS3J5VQ?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T19:09:00+00:00"
+   },
+   {
+    "title": "Botola Pro : le Wydad s’impose face au RCAZ et grimpe sur le podium",
+    "summary": "",
+    "src": "RADIOMARS",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE96NHpMTVkzbkQ1WTdzaHhLWmM4RXNUMGdGTkgxOVZTTi1IWlM5MnZqT25YeXJUMTYtb3h3M1djZTgwc0hfWVE?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T19:02:11+00:00"
+   },
+   {
+    "title": "Deux cartons rouges : le Wydad enfonce la Renaissance de Zemamra et grimpe à la troisième place",
+    "summary": "",
+    "src": "شبكة تواصل الإخبارية",
+    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qRVdmRDlMUnl2MzhUeG5nekp1T0ZvRHdHTGI5QlljeVlnalBLRlpNMzF0TzlYenJPYkFTTlhnOUxpUTRkR0pBN1VaR3hyVkF2T2tF?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T18:52:02+00:00"
+   },
+   {
+    "title": "Maroc : face à la flambée des prix du bois de chauffage, des appels à soutenir les populations des régions montagneuses",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/499317-maroc-face-a-la-flambee-des-prix-du-bois-de-chauffage-des-appels-a-soutenir-les-populations-des-regions-montagneuses.html",
+    "cat": "maroc",
+    "time": "2026-12-06T18:37:00+00:00"
+   },
+   {
+    "title": "Botola : Le Wydad de Casablanca s'impose face à la Renaissance de Zemamra",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/499344-botola-le-wydad-de-casablanca-simpose-face-a-la-renaissance-de-zemamra.html",
+    "cat": "maroc",
+    "time": "2026-12-06T18:26:48+00:00"
+   },
+   {
+    "title": "Deuxième victoire consécutive pour Pyramids qui conforte sa place de leader dans le groupe du Maghreb Fès",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkLVVLc251SVljTkJ0d0VIdzJfYXFCd2lMeUlvX3lQUU12UVZjWG9YUWJtaFBKM1dvclRNVDA0YWVySmgwVTdhTGREMW9EWkhZWG96MHJQcHlLZTZWY01vWHNDY0dvbldQUDU1ek9B?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T18:24:48+00:00"
+   },
+   {
+    "title": "Botola Pro / Le Wydad renoue avec la victoire en s'imposant face à un Renaissance Zemamra « en crise » (1-3)",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1aak9yMUs3U1pxRUZHMThUeHpXaUlFNm5Kekhnd19lek4zOUtqY09iTHZ4NHJtVVhGOFZoREpXMlU0eFUyX0dXWC15ai1ZMkJpZzNLR3g3SGRkX2xjbWNRMTBaQ241ZC1IT3AzTm1n?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T18:24:41+00:00"
+   },
+   {
+    "title": "Décès de Tenibon Sindou Yéo, joueur du Raja de Béni Mellal : de nombreuses questions sur le suivi médical",
+    "summary": "",
+    "src": "RADIOMARS",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBobWNoYjBuZDdzQ0Z0V2hfUlAzQkZGdGF3NW5NSEQyMXZVTzV0VTZJQnQwSWo3T3o2cWphT2JFNVBLVlA4VkE?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T18:06:00+00:00"
+   },
+   {
+    "title": "Nordin Amrabat s'exprime sur le fait d'affronter son frère Sofyan pour la première fois lors du match Utrecht - Ajax",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80NkFrdTJDeF90UmM1ajlxbDMxR3owOG9iRThnMEdPY3hqREF0Wno3NEhSdExvdWFFUlBLR2pLNV9SRExCRGdfcjd0Q1kzWE11RWVWS2k3cktyLVplME55SjlTU2hENzY0QjQ4cW13?oc=5",
+    "cat": "sport",
+    "time": "2026-12-06T17:59:22+00:00"
+   },
+   {
+    "title": "Finale - CAN Beach-soccer: la composition du Maroc face au Sénégal",
+    "summary": "",
+    "src": "الجامعة الملكية المغربية لكرة القدم",
+    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQbU45M3dZWlJiQ05OckpmRXFjbmEzRTBfeWI1b09xZ3VYVlhkZVRPTmszLUhmRUR5QzdvYXBDLU5RdUV2dU5yUVVMN2pPRnFyM2w5R2xGMWhXY1k3QjRJUW5mSjZRWVd1MXMxSUl1NXM3VGl2R1VLdDFQUTNFUW9SYlNkN0JKM0dwMmNJN2FySExRYkNmS2c?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-06T17:38:08+00:00"
+   },
+   {
+    "title": "La merveille de la nature créée par l'impact d'une météorite géante au Canada",
+    "summary": "",
+    "src": "BBC",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KSU56c2VmaEdqUmtOTDVJaHZOdGxJbG1JQU05S0hmVTA1VTRtZlliZi1sbFpUMXphNVprRmQtZllxRzRzdVdqaU1VSi04dWRya2hScWthTjZlTFV6aHg40gFkQVVfeXFMTkI4NUYyczd1WXVmeGNUYi16cm9LNTh0eEp0THdaeXBGNG5HRzM1cTBpQXZ4akNRNzczZS1IRHFuOTE2OWFuU3d5S1VVWF9BYjRwclE2dHBtb2tWWTdOX0NZTEJPUw?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-06T17:03:45+00:00"
+   }
+  ],
+  "ar": [],
+  "en": [],
+  "es": []
+ },
+ "scripts": {
+  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 6 دجنبر 2026.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 11 درهم و 1 سنتيم.\n\nالطقس: 20 درجة فالدار البيضاء، و 22 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:27.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
+  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 6 décembre 2026.\n\nSelon Hespress FR : Israël: Eisenkot annonce être en mesure de former un gouvernement.\n\nSelon Libnanews : EN DIRECT. Israël : les dernières heures du mandat d’Eisenkot, Netanyahu toujours en poste.\n\nSelon Hespress FR : Maroc : face à la flambée des prix du bois de chauffage, des appels à soutenir les populations des régions montagneuses.\n\nSelon Hespress FR : Botola : Le Wydad de Casablanca s'impose face à la Renaissance de Zemamra.\n\nSelon الجامعة الملكية المغربية لكرة القدم : Finale - CAN Beach-soccer: la composition du Maroc face au Sénégal.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 11 dirhams 1.\n\nMétéo : 20 degrés à Casablanca, 22 à Marrakech.\n\nLe maghreb est à 17:27 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
+  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 6 دجنبر 2026.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 11 درهم و1 سنتيما.\n\nالطقس: 20 درجة في الدار البيضاء، و22 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:27.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
+  "en": "Good morning and welcome to Taman. It is 6 December 2026.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 11 dirhams 1.\n\nWeather: 20 degrees in Casablanca, 22 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:27.\n\nHave a good day, see you tomorrow on Taman.",
+  "es": "Buenos días y bienvenidos a Taman. Hoy es 6 de diciembre de 2026.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 11 dírhams con 1.\n\nEl tiempo: 20 grados en Casablanca, 22 en Marrakech.\n\nEl magrib en Casablanca es a las 17:27.\n\nQue tengas un buen día, hasta mañana en Taman."
+ },
+ "audio": {
+  "ary": {
+   "file": "audio/ary.mp3",
+   "secs": 34.8,
+   "bytes": 417898,
+   "engine": "edge",
+   "voice": "Jamal"
+  },
+  "fr": {
+   "file": "audio/fr.mp3",
+   "secs": 59.1,
+   "bytes": 709738,
+   "engine": "edge",
+   "voice": "Henri"
+  },
+  "ar": {
+   "file": "audio/ar.mp3",
+   "secs": 36.3,
+   "bytes": 436706,
+   "engine": "edge",
+   "voice": "Mouna"
+  },
+  "en": {
+   "file": "audio/en.mp3",
+   "secs": 28.5,
+   "bytes": 342666,
+   "engine": "edge",
+   "voice": "Ryan"
+  },
+  "es": {
+   "file": "audio/es.mp3",
+   "secs": 28.2,
+   "bytes": 338590,
+   "engine": "edge",
+   "voice": "Álvaro"
+  }
+ },
+ "writer": {
+  "ary": "template",
+  "fr": "template",
+  "ar": "template",
+  "en": "template",
+  "es": "template"
+ }
+}
