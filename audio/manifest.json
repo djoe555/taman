@@ -1,0 +1,66 @@
+{
+ "date": "2026-12-06",
+ "sample": true,
+ "langs": {
+  "ary": {
+   "voice": "Jamal (Maroc)",
+   "lines": [
+    "صباح الخير، هادي هي الأسعار ديال 6 دجنبر 2026.",
+    "المحروقات: المازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.",
+    "التوقعات ديالنا ل 16 دجنبر: المازوط غادي ينقص بشي 15 سنتيم، و الاحتمال 68 فالمية.",
+    "الذهب: الغرام ديال 18 قيراط داير بشي 882 درهم.",
+    "الصرف: الأورو ب 10 درهم و 74 سنتيم، و الدولار ب 9 درهم و 28 سنتيم.",
+    "نهاركم مبروك، و نتلاقاو غدا مع ثمن."
+   ],
+   "files": []
+  },
+  "fr": {
+   "voice": "Henri",
+   "lines": [
+    "Bonjour, voici les prix du 6 décembre 2026.",
+    "Carburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.",
+    "Notre prévision pour le 16 décembre : le gasoil devrait baisser d'environ 15 centimes, avec une probabilité de 68 pour cent.",
+    "Or : le gramme de 18 carats vaut environ 882 dirhams.",
+    "Change : un euro vaut 10 dirhams 74, un dollar 9 dirhams 28.",
+    "Bonne journée, et à demain sur Taman."
+   ],
+   "files": []
+  },
+  "ar": {
+   "voice": "Mouna (Maroc)",
+   "lines": [
+    "صباح الخير، إليكم أسعار يوم 6 دجنبر 2026.",
+    "المحروقات: سعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.",
+    "توقعاتنا ليوم 16 دجنبر: يرتقب بالنسبة للغازوال أن ينخفض بحوالي 15 سنتيما، باحتمال 68 في المئة.",
+    "الذهب: يبلغ سعر غرام عيار 18 حوالي 882 درهم.",
+    "الصرف: الأورو يساوي 10 درهم و74 سنتيما، والدولار 9 درهم و28 سنتيما.",
+    "يوما سعيدا، وإلى الغد مع ثمن."
+   ],
+   "files": []
+  },
+  "en": {
+   "voice": "Ryan",
+   "lines": [
+    "Good morning, here are the prices for 6 December 2026.",
+    "Fuel: diesel costs 14 dirhams 52 a litre, and petrol 14 dirhams 13.",
+    "Our forecast for 16 December: diesel should fall by about 15 centimes, with a 68 percent probability.",
+    "Gold: one gram of 18 carat is worth about 882 dirhams.",
+    "Exchange: one euro is worth 10 dirhams 74, one dollar 9 dirhams 28.",
+    "Have a good day, see you tomorrow on Taman."
+   ],
+   "files": []
+  },
+  "es": {
+   "voice": "Álvaro",
+   "lines": [
+    "Buenos días, estos son los precios del 6 de diciembre de 2026.",
+    "Carburante: el gasóleo está a 14 dírhams con 52 el litro, y la gasolina a 14 dírhams con 13.",
+    "Nuestra previsión para el 16 de diciembre: el gasóleo debería bajar unos 15 céntimos, con una probabilidad del 68 por ciento.",
+    "Oro: el gramo de 18 quilates vale unos 882 dírhams.",
+    "Cambio: un euro vale 10 dírhams con 74, un dólar 9 dírhams con 28.",
+    "Que tengas un buen día, hasta mañana en Taman."
+   ],
+   "files": []
+  }
+ }
+}

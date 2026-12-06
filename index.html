@@ -139,12 +139,14 @@ footer p+p{margin-top:10px}
 
 <script>
 {
+let MAN=null;const au=new Audio();au.preload="auto";
+try{if(navigator.audioSession)navigator.audioSession.type="playback"}catch(e){}
 const D={date:"2026-12-06",fuel:{gasoil:{p:14.52,d:-1.00},essence:{p:14.13,d:-0.50}},
  fc:{date:"2026-12-16",gasoil:{d:-0.15,lo:-0.40,hi:0.10,pr:68},essence:{d:-0.10,lo:-0.30,hi:0.10,pr:61}},
  hist:[["2026-08-16",14.62],["2026-09-01",14.95],["2026-09-16",15.29],["2026-10-01",15.81],["2026-10-16",15.95],["2026-11-01",15.72],["2026-11-16",15.52],["2026-12-01",14.52]],
  gold:{24:1176,21:1029,18:882,d:-6},fx:[["EUR",10.74,.02],["USD",9.28,-.03],["GBP",12.25,.01],["SAR",2.47,-.01]]};
 const L={
- fr:{name:"Français",loc:"fr-MA",tts:"fr",dir:"ltr",
+ fr:{name:"Français",vai:"Voix neuronale générée automatiquement chaque matin.",loc:"fr-MA",tts:"fr",dir:"ltr",
   sample:"Prototype · chiffres d'exemple",bulletin:"Le bulletin du jour",listen:"Écouter le bulletin",pause:"Mettre en pause",resume:"Reprendre",stop:"Arrêter",speed:"Vitesse",voice:"Voix",noVoice:"Aucune voix française sur cet appareil. Ajoutez-en une dans Réglages › Accessibilité › Contenu énoncé › Voix.",noTTS:"La lecture vocale n'est pas disponible dans ce navigateur.",
   vnote:"Lecture par la voix de votre téléphone. Pas de son ? Désactivez le mode silencieux de l'iPhone.",fuel:"Carburant",gasoil:"Gasoil",essence:"Essence",perL:"DH / L",since:"depuis la dernière révision",fc:"Prévision pour le",proba:"probabilité de baisse",range:"fourchette",
   method:"Modèle d'exemple : cours internationaux du gasoil et de l'essence, et taux dollar/dirham des deux dernières semaines. Prix indicatifs, variables selon le distributeur.",hist:"Prix du gasoil à chaque révision",fcShort:"prévision",
@@ -153,7 +155,7 @@ const L={
   vs:"vs hier",src:"Sources prévues : distributeurs et presse pour la pompe, Bank Al-Maghrib pour le change, cours mondial de l'or.",foot:"Taman · prototype. Les chiffres affichés sont des exemples réalistes, pas les cours du jour.",
   say:(d,t)=>[`Bonjour, voici les prix du ${d}.`,`Carburant : le gasoil est à ${t.dh(D.fuel.gasoil.p)} le litre, l'essence à ${t.dh(D.fuel.essence.p)}.`,`Notre prévision pour le ${t.dt(D.fc.date,1)} : le gasoil devrait baisser d'environ ${t.ct(D.fc.gasoil.d)}, avec une probabilité de ${D.fc.gasoil.pr} pour cent.`,`Or : le gramme de 18 carats vaut environ ${D.gold[18]} dirhams.`,`Change : un euro vaut ${t.dh(D.fx[0][1])}, un dollar ${t.dh(D.fx[1][1])}.`,`Bonne journée, et à demain sur Taman.`],
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
- ary:{name:"الدارجة",loc:"ar-MA",tts:"ar",dir:"rtl",
+ ary:{name:"الدارجة",vai:"صوت مغربي بالذكاء الاصطناعي، كيتسجل أوتوماتيكيا كل صباح.",loc:"ar-MA",tts:"ar",dir:"rtl",
   sample:"نموذج أولي · أرقام للتجربة",bulletin:"نشرة اليوم",listen:"سمع النشرة",pause:"وقف شوية",resume:"كمل",stop:"حبس",speed:"السرعة",voice:"الصوت",noVoice:"ما كاينش صوت عربي فهاد التيليفون. زيدو من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة بالصوت ما خدامةش فهاد المتصفح.",
   vnote:"دابا كيقرا بالصوت العربي ديال التيليفون. النسخة النهائية غادي تكون بصوت مغربي مسجل. ما كتسمع والو؟ حيد الوضع الصامت.",fuel:"المحروقات",gasoil:"المازوط",essence:"ليصانص",perL:"درهم / لتر",since:"من آخر تغيير",fc:"التوقعات ديال",proba:"احتمال النقصان",range:"بين",
   method:"نموذج للتجربة: الأسعار العالمية ديال المازوط و ليصانص، و الدولار مقابل الدرهم فآخر جوج سيمانات. الأثمنة تقريبية و كتختالف من محطة لمحطة.",hist:"ثمن المازوط فكل تغيير",fcShort:"توقع",
@@ -162,7 +164,7 @@ const L={
   vs:"مقارنة مع البارح",src:"المصادر: الموزعين و الصحافة للمحروقات، بنك المغرب للصرف، السعر العالمي للذهب.",foot:"ثمن · نموذج أولي. الأرقام هنا أمثلة، ماشي الأسعار ديال اليوم.",
   say:(d,t)=>[`صباح الخير، هادي هي الأسعار ديال ${d}.`,`المحروقات: المازوط ب${t.dh(D.fuel.gasoil.p)} للتر، و ليصانص ب${t.dh(D.fuel.essence.p)}.`,`التوقعات ديالنا ل${t.dt(D.fc.date,1)}: المازوط غادي ينقص بشي ${t.ct(D.fc.gasoil.d)}، و الاحتمال ${D.fc.gasoil.pr} فالمية.`,`الذهب: الغرام ديال 18 قيراط داير بشي ${D.gold[18]} درهم.`,`الصرف: الأورو ب${t.dh(D.fx[0][1])}، و الدولار ب${t.dh(D.fx[1][1])}.`,`نهاركم مبروك، و نتلاقاو غدا مع ثمن.`],
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و ${+c} سنتيم`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيم`},
- ar:{name:"العربية",loc:"ar-MA",tts:"ar",dir:"rtl",
+ ar:{name:"العربية",vai:"صوت مغربي بالذكاء الاصطناعي، يُحدَّث تلقائيا كل صباح.",loc:"ar-MA",tts:"ar",dir:"rtl",
   sample:"نموذج أولي · أرقام توضيحية",bulletin:"نشرة اليوم",listen:"استمع إلى النشرة",pause:"إيقاف مؤقت",resume:"متابعة",stop:"إيقاف",speed:"السرعة",voice:"الصوت",noVoice:"لا يوجد صوت عربي على هذا الجهاز. أضفه من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة الصوتية غير متاحة في هذا المتصفح.",
   vnote:"القراءة بصوت هاتفك. لا تسمع شيئا؟ ألغ الوضع الصامت.",fuel:"المحروقات",gasoil:"الغازوال",essence:"البنزين",perL:"درهم / لتر",since:"منذ آخر مراجعة",fc:"توقعات يوم",proba:"احتمال الانخفاض",range:"المجال",
   method:"نموذج توضيحي: الأسعار الدولية للغازوال والبنزين وسعر صرف الدولار مقابل الدرهم خلال الأسبوعين الأخيرين. الأسعار تقريبية وتختلف حسب الموزع.",hist:"سعر الغازوال عند كل مراجعة",fcShort:"توقع",
@@ -171,7 +173,7 @@ const L={
   vs:"مقارنة بالأمس",src:"المصادر المرتقبة: الموزعون والصحافة للمحروقات، بنك المغرب للصرف، السعر العالمي للذهب.",foot:"ثمن · نموذج أولي. الأرقام المعروضة أمثلة واقعية وليست أسعار اليوم.",
   say:(d,t)=>[`صباح الخير، إليكم أسعار يوم ${d}.`,`المحروقات: سعر لتر الغازوال ${t.dh(D.fuel.gasoil.p)}، والبنزين ${t.dh(D.fuel.essence.p)}.`,`توقعاتنا ليوم ${t.dt(D.fc.date,1)}: يرتقب أن ينخفض الغازوال بحوالي ${t.ct(D.fc.gasoil.d)}، باحتمال ${D.fc.gasoil.pr} في المئة.`,`الذهب: يبلغ سعر غرام عيار 18 حوالي ${D.gold[18]} درهم.`,`الصرف: الأورو يساوي ${t.dh(D.fx[0][1])}، والدولار ${t.dh(D.fx[1][1])}.`,`يوما سعيدا، وإلى الغد مع ثمن.`],
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و${+c} سنتيما`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيما`},
- en:{name:"English",loc:"en-GB",tts:"en",dir:"ltr",
+ en:{name:"English",vai:"AI voice, generated automatically every morning.",loc:"en-GB",tts:"en",dir:"ltr",
   sample:"Prototype · sample figures",bulletin:"Today's bulletin",listen:"Play the bulletin",pause:"Pause",resume:"Resume",stop:"Stop",speed:"Speed",voice:"Voice",noVoice:"No English voice on this device. Add one in Settings › Accessibility › Spoken Content › Voices.",noTTS:"Speech is not available in this browser.",
   vnote:"Read aloud by your phone's voice. No sound? Turn off the iPhone's silent mode.",fuel:"Fuel",gasoil:"Diesel",essence:"Petrol",perL:"MAD / L",since:"since the last revision",fc:"Forecast for",proba:"chance of a drop",range:"range",
   method:"Sample model: international diesel and petrol prices and the dollar/dirham rate over the last two weeks. Indicative prices; they vary by distributor.",hist:"Diesel price at each revision",fcShort:"forecast",
@@ -180,7 +182,7 @@ const L={
   vs:"vs yesterday",src:"Planned sources: distributors and press for pump prices, Bank Al-Maghrib for exchange rates, world gold price.",foot:"Taman · prototype. Figures shown are realistic samples, not today's rates.",
   say:(d,t)=>[`Good morning, here are the prices for ${d}.`,`Fuel: diesel costs ${t.dh(D.fuel.gasoil.p)} a litre, and petrol ${t.dh(D.fuel.essence.p)}.`,`Our forecast for ${t.dt(D.fc.date,1)}: diesel should fall by about ${t.ct(D.fc.gasoil.d)}, with a ${D.fc.gasoil.pr} percent probability.`,`Gold: one gram of 18 carat is worth about ${D.gold[18]} dirhams.`,`Exchange: one euro is worth ${t.dh(D.fx[0][1])}, one dollar ${t.dh(D.fx[1][1])}.`,`Have a good day, see you tomorrow on Taman.`],
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
- es:{name:"Español",loc:"es-ES",tts:"es",dir:"ltr",
+ es:{name:"Español",vai:"Voz neuronal generada automáticamente cada mañana.",loc:"es-ES",tts:"es",dir:"ltr",
   sample:"Prototipo · cifras de ejemplo",bulletin:"El boletín del día",listen:"Escuchar el boletín",pause:"Pausa",resume:"Reanudar",stop:"Detener",speed:"Velocidad",voice:"Voz",noVoice:"No hay voz en español en este dispositivo. Añádela en Ajustes › Accesibilidad › Contenido leído › Voces.",noTTS:"La lectura en voz alta no está disponible en este navegador.",
   vnote:"Leído con la voz de tu teléfono. ¿Sin sonido? Desactiva el modo silencio del iPhone.",fuel:"Carburante",gasoil:"Gasóleo",essence:"Gasolina",perL:"DH / L",since:"desde la última revisión",fc:"Previsión para el",proba:"probabilidad de bajada",range:"horquilla",
   method:"Modelo de ejemplo: cotizaciones internacionales del gasóleo y la gasolina y tipo dólar/dírham de las dos últimas semanas. Precios orientativos según el distribuidor.",hist:"Precio del gasóleo en cada revisión",fcShort:"previsión",
@@ -199,7 +201,8 @@ const dt=(iso,noYear)=>new Date(iso+"T12:00:00").toLocaleDateString(t().loc,Obje
 const sg=v=>(v>0?"+":v<0?"−":"")+nf(Math.abs(v));
 const cls=v=>v<0?"dn":v>0?"up":"";
 const rl=()=>`${t().speed} ×${rate===1?"1":nf(rate,2).replace(/0$/,"")}`;
-const lines=()=>t().say(dt(D.date),{dh:t().dh,ct:t().ct,dt});
+const am=()=>{const a=MAN&&MAN.date===D.date&&MAN.langs&&MAN.langs[lang];return a&&a.files&&a.files.length?a:null};
+const lines=()=>am()?am().lines:t().say(dt(D.date),{dh:t().dh,ct:t().ct,dt});
 function pickVoice(){const code=t().tts;const vs=voices.filter(v=>v.lang&&v.lang.toLowerCase().startsWith(code));
  const pref={fr:["fr-fr","fr-ca"],ar:["ar-ma","ar-sa","ar-001"],en:["en-gb","en-us"],es:["es-es","es-mx"]}[code]||[];
  for(const p of pref){const v=vs.find(x=>x.lang.toLowerCase().replace("_","-")===p);if(v)return v}return vs[0]||null}
@@ -209,12 +212,20 @@ function ui(){
  $("play").setAttribute("aria-label",state==="playing"?T.pause:state==="paused"?T.resume:T.listen);
  $("player").classList.toggle("speaking",state==="playing");$("stop").disabled=state==="idle";
  $("tr").querySelectorAll("li").forEach((li,i)=>li.classList.toggle("on",i===cur));
- const v=pickVoice(),w=$("warn");
- if(!("speechSynthesis" in window)){w.hidden=false;w.textContent=T.noTTS}
+ const v=pickVoice(),w=$("warn"),A=am();
+ $("t-vnote").textContent=A?T.vai:T.vnote;
+ if(A)w.hidden=true;
+ else if(!("speechSynthesis" in window)){w.hidden=false;w.textContent=T.noTTS}
  else if(voices.length&&!v){w.hidden=false;w.textContent=T.noVoice}else w.hidden=true;
- $("t-voice").textContent=`${T.voice} : ${v?v.name:"—"}`;
+ $("t-voice").textContent=`${T.voice} : ${A?A.voice:v?v.name:"—"}`;
 }
+function playAt(i){const A=am();if(!A||i>=A.files.length){state="idle";cur=-1;return ui()}
+ cur=i;state="playing";au.src=A.files[i];au.playbackRate=rate;ui();
+ const p=au.play();if(p&&p.catch)p.catch(()=>{if(cur===i){state="idle";ui()}})}
+au.onended=()=>{if(state==="playing")playAt(cur+1)};
+au.onerror=()=>{if(state!=="playing")return;const i=cur;MAN=null;speak(Math.max(i,0))};
 function speak(from){
+ if(am()){sess++;return playAt(from)}
  if(!("speechSynthesis" in window))return ui();
  const my=++sess,ls=lines(),v=pickVoice();if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();speechSynthesis.resume();
  ls.slice(from).forEach((txt,k)=>{const u=new SpeechSynthesisUtterance(txt);u.lang=v?v.lang:t().tts;if(v)u.voice=v;u.rate=rate;
@@ -223,13 +234,13 @@ function speak(from){
   u.onerror=()=>{if(my===sess&&from+k===ls.length-1){state="idle";ui()}};
   speechSynthesis.speak(u)});
  state="playing";cur=from;ui()}
-function stop(){sess++;try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}state="idle";cur=-1;ui()}
+function stop(){sess++;try{au.pause();au.removeAttribute("src");au.load()}catch(e){}try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}state="idle";cur=-1;ui()}
 $("play").onclick=()=>{
- if(state==="playing"){try{speechSynthesis.pause()}catch(e){}state="paused";return ui()}
- if(state==="paused"){try{speechSynthesis.resume()}catch(e){}state="playing";return ui()}
+ if(state==="playing"){if(am())au.pause();else try{speechSynthesis.pause()}catch(e){}state="paused";return ui()}
+ if(state==="paused"){if(am())au.play().catch(()=>{});else try{speechSynthesis.resume()}catch(e){}state="playing";return ui()}
  speak(0)};
 $("stop").onclick=stop;
-$("rate").onclick=()=>{rate=rate===1?1.2:rate===1.2?.85:1;$("rate").textContent=rl();if(state!=="idle")speak(Math.max(cur,0))};
+$("rate").onclick=()=>{rate=rate===1?1.2:rate===1.2?.85:1;$("rate").textContent=rl();if(am())au.playbackRate=rate;else if(state!=="idle")speak(Math.max(cur,0))};
 $("tr").onclick=e=>{const li=e.target.closest("li");if(li)speak(+li.dataset.i)};
 $("wave").innerHTML=Array.from({length:28},(_,i)=>`<i style="animation-delay:${(i*.07)%1}s"></i>`).join("");
 function chart(){
@@ -267,6 +278,11 @@ function render(){
 $("langs").onclick=e=>{const b=e.target.closest("[data-l]");if(!b||b.dataset.l===lang)return;stop();lang=b.dataset.l;try{localStorage.setItem("taman-lang",lang)}catch(e){}render()};
 if("speechSynthesis" in window){loadVoices();speechSynthesis.onvoiceschanged=loadVoices}
 render();
+const getJSON=u=>fetch(u,{cache:"no-cache"}).then(r=>r.ok?r.json():null).catch(()=>null);
+Promise.all([getJSON("data/prix.json"),getJSON("audio/manifest.json")]).then(([d,m])=>{
+ if(d&&d.date&&d.fuel)Object.assign(D,d);
+ if(m&&m.langs)MAN=m;
+ if(d||m){if(state==="idle")render();else ui()}});
 }
 </script>
 </body>
