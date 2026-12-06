@@ -12,7 +12,14 @@
     "الصرف: الأورو ب 10 درهم و 74 سنتيم، و الدولار ب 9 درهم و 28 سنتيم.",
     "نهاركم مبروك، و نتلاقاو غدا مع ثمن."
    ],
-   "files": []
+   "files": [
+    "audio/ary/01.mp3",
+    "audio/ary/02.mp3",
+    "audio/ary/03.mp3",
+    "audio/ary/04.mp3",
+    "audio/ary/05.mp3",
+    "audio/ary/06.mp3"
+   ]
   },
   "fr": {
    "voice": "Henri",
@@ -24,7 +31,14 @@
     "Change : un euro vaut 10 dirhams 74, un dollar 9 dirhams 28.",
     "Bonne journée, et à demain sur Taman."
    ],
-   "files": []
+   "files": [
+    "audio/fr/01.mp3",
+    "audio/fr/02.mp3",
+    "audio/fr/03.mp3",
+    "audio/fr/04.mp3",
+    "audio/fr/05.mp3",
+    "audio/fr/06.mp3"
+   ]
   },
   "ar": {
    "voice": "Mouna (Maroc)",
@@ -36,7 +50,14 @@
     "الصرف: الأورو يساوي 10 درهم و74 سنتيما، والدولار 9 درهم و28 سنتيما.",
     "يوما سعيدا، وإلى الغد مع ثمن."
    ],
-   "files": []
+   "files": [
+    "audio/ar/01.mp3",
+    "audio/ar/02.mp3",
+    "audio/ar/03.mp3",
+    "audio/ar/04.mp3",
+    "audio/ar/05.mp3",
+    "audio/ar/06.mp3"
+   ]
   },
   "en": {
    "voice": "Ryan",
@@ -48,7 +69,14 @@
     "Exchange: one euro is worth 10 dirhams 74, one dollar 9 dirhams 28.",
     "Have a good day, see you tomorrow on Taman."
    ],
-   "files": []
+   "files": [
+    "audio/en/01.mp3",
+    "audio/en/02.mp3",
+    "audio/en/03.mp3",
+    "audio/en/04.mp3",
+    "audio/en/05.mp3",
+    "audio/en/06.mp3"
+   ]
   },
   "es": {
    "voice": "Álvaro",
@@ -60,7 +88,14 @@
     "Cambio: un euro vale 10 dírhams con 74, un dólar 9 dírhams con 28.",
     "Que tengas un buen día, hasta mañana en Taman."
    ],
-   "files": []
+   "files": [
+    "audio/es/01.mp3",
+    "audio/es/02.mp3",
+    "audio/es/03.mp3",
+    "audio/es/04.mp3",
+    "audio/es/05.mp3",
+    "audio/es/06.mp3"
+   ]
   }
  }
 }
