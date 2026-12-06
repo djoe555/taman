@@ -146,7 +146,7 @@ const D={date:"2026-12-06",fuel:{gasoil:{p:14.52,d:-1.00},essence:{p:14.13,d:-0.
 const L={
  fr:{name:"Français",loc:"fr-MA",tts:"fr",dir:"ltr",
   sample:"Prototype · chiffres d'exemple",bulletin:"Le bulletin du jour",listen:"Écouter le bulletin",pause:"Mettre en pause",resume:"Reprendre",stop:"Arrêter",speed:"Vitesse",voice:"Voix",noVoice:"Aucune voix française sur cet appareil. Ajoutez-en une dans Réglages › Accessibilité › Contenu énoncé › Voix.",noTTS:"La lecture vocale n'est pas disponible dans ce navigateur.",
-  vnote:"Lecture par la voix de votre téléphone.",fuel:"Carburant",gasoil:"Gasoil",essence:"Essence",perL:"DH / L",since:"depuis la dernière révision",fc:"Prévision pour le",proba:"probabilité de baisse",range:"fourchette",
+  vnote:"Lecture par la voix de votre téléphone. Pas de son ? Désactivez le mode silencieux de l'iPhone.",fuel:"Carburant",gasoil:"Gasoil",essence:"Essence",perL:"DH / L",since:"depuis la dernière révision",fc:"Prévision pour le",proba:"probabilité de baisse",range:"fourchette",
   method:"Modèle d'exemple : cours internationaux du gasoil et de l'essence, et taux dollar/dirham des deux dernières semaines. Prix indicatifs, variables selon le distributeur.",hist:"Prix du gasoil à chaque révision",fcShort:"prévision",
   gold:"Or",gram:"le gramme",gnote:"Cours théorique calculé à partir du cours mondial et du change. Le prix en bijouterie ajoute la façon.",gcalc:"Combien vaut mon or ?",grams:"Grammes",carat:"Carats",approx:"environ",
   fx:"Change",fxl:{EUR:"Euro",USD:"Dollar",GBP:"Livre sterling",SAR:"Riyal saoudien"},conv:"Convertisseur",amount:"Montant",cur:"Devise",gives:"donne",
@@ -155,7 +155,7 @@ const L={
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
  ary:{name:"الدارجة",loc:"ar-MA",tts:"ar",dir:"rtl",
   sample:"نموذج أولي · أرقام للتجربة",bulletin:"نشرة اليوم",listen:"سمع النشرة",pause:"وقف شوية",resume:"كمل",stop:"حبس",speed:"السرعة",voice:"الصوت",noVoice:"ما كاينش صوت عربي فهاد التيليفون. زيدو من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة بالصوت ما خدامةش فهاد المتصفح.",
-  vnote:"دابا كيقرا بالصوت العربي ديال التيليفون. النسخة النهائية غادي تكون بصوت مغربي مسجل.",fuel:"المحروقات",gasoil:"المازوط",essence:"ليصانص",perL:"درهم / لتر",since:"من آخر تغيير",fc:"التوقعات ديال",proba:"احتمال النقصان",range:"بين",
+  vnote:"دابا كيقرا بالصوت العربي ديال التيليفون. النسخة النهائية غادي تكون بصوت مغربي مسجل. ما كتسمع والو؟ حيد الوضع الصامت.",fuel:"المحروقات",gasoil:"المازوط",essence:"ليصانص",perL:"درهم / لتر",since:"من آخر تغيير",fc:"التوقعات ديال",proba:"احتمال النقصان",range:"بين",
   method:"نموذج للتجربة: الأسعار العالمية ديال المازوط و ليصانص، و الدولار مقابل الدرهم فآخر جوج سيمانات. الأثمنة تقريبية و كتختالف من محطة لمحطة.",hist:"ثمن المازوط فكل تغيير",fcShort:"توقع",
   gold:"الذهب",gram:"الغرام",gnote:"ثمن نظري محسوب من السعر العالمي و الصرف. عند الصايغ كتزاد الصنعة.",gcalc:"شحال كيسوى الذهب ديالي؟",grams:"الغرامات",carat:"القيراط",approx:"تقريبا",
   fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه الإسترليني",SAR:"الريال السعودي"},conv:"حول الفلوس",amount:"المبلغ",cur:"العملة",gives:"كيعطي",
@@ -164,7 +164,7 @@ const L={
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و ${+c} سنتيم`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيم`},
  ar:{name:"العربية",loc:"ar-MA",tts:"ar",dir:"rtl",
   sample:"نموذج أولي · أرقام توضيحية",bulletin:"نشرة اليوم",listen:"استمع إلى النشرة",pause:"إيقاف مؤقت",resume:"متابعة",stop:"إيقاف",speed:"السرعة",voice:"الصوت",noVoice:"لا يوجد صوت عربي على هذا الجهاز. أضفه من الإعدادات › تسهيلات الاستخدام › المحتوى المنطوق › الأصوات.",noTTS:"القراءة الصوتية غير متاحة في هذا المتصفح.",
-  vnote:"القراءة بصوت هاتفك.",fuel:"المحروقات",gasoil:"الغازوال",essence:"البنزين",perL:"درهم / لتر",since:"منذ آخر مراجعة",fc:"توقعات يوم",proba:"احتمال الانخفاض",range:"المجال",
+  vnote:"القراءة بصوت هاتفك. لا تسمع شيئا؟ ألغ الوضع الصامت.",fuel:"المحروقات",gasoil:"الغازوال",essence:"البنزين",perL:"درهم / لتر",since:"منذ آخر مراجعة",fc:"توقعات يوم",proba:"احتمال الانخفاض",range:"المجال",
   method:"نموذج توضيحي: الأسعار الدولية للغازوال والبنزين وسعر صرف الدولار مقابل الدرهم خلال الأسبوعين الأخيرين. الأسعار تقريبية وتختلف حسب الموزع.",hist:"سعر الغازوال عند كل مراجعة",fcShort:"توقع",
   gold:"الذهب",gram:"الغرام",gnote:"سعر نظري محسوب من السعر العالمي وسعر الصرف. يضاف إليه ثمن الصنعة عند الصائغ.",gcalc:"كم يساوي ذهبي؟",grams:"الغرامات",carat:"العيار",approx:"حوالي",
   fx:"الصرف",fxl:{EUR:"الأورو",USD:"الدولار",GBP:"الجنيه الإسترليني",SAR:"الريال السعودي"},conv:"محول العملات",amount:"المبلغ",cur:"العملة",gives:"يساوي",
@@ -173,7 +173,7 @@ const L={
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} درهم`:`${i} درهم و${+c} سنتيما`},ct:v=>`${Math.round(Math.abs(v)*100)} سنتيما`},
  en:{name:"English",loc:"en-GB",tts:"en",dir:"ltr",
   sample:"Prototype · sample figures",bulletin:"Today's bulletin",listen:"Play the bulletin",pause:"Pause",resume:"Resume",stop:"Stop",speed:"Speed",voice:"Voice",noVoice:"No English voice on this device. Add one in Settings › Accessibility › Spoken Content › Voices.",noTTS:"Speech is not available in this browser.",
-  vnote:"Read aloud by your phone's voice.",fuel:"Fuel",gasoil:"Diesel",essence:"Petrol",perL:"MAD / L",since:"since the last revision",fc:"Forecast for",proba:"chance of a drop",range:"range",
+  vnote:"Read aloud by your phone's voice. No sound? Turn off the iPhone's silent mode.",fuel:"Fuel",gasoil:"Diesel",essence:"Petrol",perL:"MAD / L",since:"since the last revision",fc:"Forecast for",proba:"chance of a drop",range:"range",
   method:"Sample model: international diesel and petrol prices and the dollar/dirham rate over the last two weeks. Indicative prices; they vary by distributor.",hist:"Diesel price at each revision",fcShort:"forecast",
   gold:"Gold",gram:"per gram",gnote:"Theoretical price from the world gold price and the exchange rate. Jewellers add a making charge.",gcalc:"What is my gold worth?",grams:"Grams",carat:"Carat",approx:"about",
   fx:"Exchange",fxl:{EUR:"Euro",USD:"US dollar",GBP:"Pound sterling",SAR:"Saudi riyal"},conv:"Converter",amount:"Amount",cur:"Currency",gives:"gives",
@@ -182,7 +182,7 @@ const L={
   dh:v=>{const[i,c]=v.toFixed(2).split(".");return c==="00"?`${i} dirhams`:`${i} dirhams ${+c}`},ct:v=>`${Math.round(Math.abs(v)*100)} centimes`},
  es:{name:"Español",loc:"es-ES",tts:"es",dir:"ltr",
   sample:"Prototipo · cifras de ejemplo",bulletin:"El boletín del día",listen:"Escuchar el boletín",pause:"Pausa",resume:"Reanudar",stop:"Detener",speed:"Velocidad",voice:"Voz",noVoice:"No hay voz en español en este dispositivo. Añádela en Ajustes › Accesibilidad › Contenido leído › Voces.",noTTS:"La lectura en voz alta no está disponible en este navegador.",
-  vnote:"Leído con la voz de tu teléfono.",fuel:"Carburante",gasoil:"Gasóleo",essence:"Gasolina",perL:"DH / L",since:"desde la última revisión",fc:"Previsión para el",proba:"probabilidad de bajada",range:"horquilla",
+  vnote:"Leído con la voz de tu teléfono. ¿Sin sonido? Desactiva el modo silencio del iPhone.",fuel:"Carburante",gasoil:"Gasóleo",essence:"Gasolina",perL:"DH / L",since:"desde la última revisión",fc:"Previsión para el",proba:"probabilidad de bajada",range:"horquilla",
   method:"Modelo de ejemplo: cotizaciones internacionales del gasóleo y la gasolina y tipo dólar/dírham de las dos últimas semanas. Precios orientativos según el distribuidor.",hist:"Precio del gasóleo en cada revisión",fcShort:"previsión",
   gold:"Oro",gram:"el gramo",gnote:"Precio teórico calculado con la cotización mundial y el cambio. En joyería se añade la hechura.",gcalc:"¿Cuánto vale mi oro?",grams:"Gramos",carat:"Quilates",approx:"unos",
   fx:"Cambio",fxl:{EUR:"Euro",USD:"Dólar",GBP:"Libra esterlina",SAR:"Riyal saudí"},conv:"Conversor",amount:"Importe",cur:"Divisa",gives:"son",
@@ -216,14 +216,14 @@ function ui(){
 }
 function speak(from){
  if(!("speechSynthesis" in window))return ui();
- const my=++sess,ls=lines(),v=pickVoice();speechSynthesis.cancel();
+ const my=++sess,ls=lines(),v=pickVoice();if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel();speechSynthesis.resume();
  ls.slice(from).forEach((txt,k)=>{const u=new SpeechSynthesisUtterance(txt);u.lang=v?v.lang:t().tts;if(v)u.voice=v;u.rate=rate;
   u.onstart=()=>{if(my===sess){cur=from+k;ui()}};
   u.onend=()=>{if(my===sess&&from+k===ls.length-1){state="idle";cur=-1;ui()}};
   u.onerror=()=>{if(my===sess&&from+k===ls.length-1){state="idle";ui()}};
   speechSynthesis.speak(u)});
  state="playing";cur=from;ui()}
-function stop(){sess++;try{speechSynthesis.cancel()}catch(e){}state="idle";cur=-1;ui()}
+function stop(){sess++;try{if(speechSynthesis.speaking||speechSynthesis.pending)speechSynthesis.cancel()}catch(e){}state="idle";cur=-1;ui()}
 $("play").onclick=()=>{
  if(state==="playing"){try{speechSynthesis.pause()}catch(e){}state="paused";return ui()}
  if(state==="paused"){try{speechSynthesis.resume()}catch(e){}state="playing";return ui()}
