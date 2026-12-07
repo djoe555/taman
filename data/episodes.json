@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-07",
+  "lang": "ary",
+  "pub": "2026-12-07T06:53:04+00:00",
+  "title": "نشرة 7 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-07/ary.mp3",
+  "bytes": 418212,
+  "secs": 34.8
+ },
+ {
+  "date": "2026-12-07",
+  "lang": "fr",
+  "pub": "2026-12-07T06:53:04+00:00",
+  "title": "Édition du 7 décembre 2026",
+  "desc": "Botola D2 - J11 : Khémisset leader, le WAF s’invite sur le podium · Météo au Maroc : fortes pluies dans le Nord, jusqu’à −6 °C dans l’Atlas · Calendrier Botola Pro : programme et horaires de la semaine (9 décembre 2026)",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-07/fr.mp3",
+  "bytes": 712559,
+  "secs": 59.3
+ },
+ {
+  "date": "2026-12-07",
+  "lang": "ar",
+  "pub": "2026-12-07T06:53:04+00:00",
+  "title": "نشرة 7 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-07/ar.mp3",
+  "bytes": 434199,
+  "secs": 36.1
+ },
+ {
+  "date": "2026-12-07",
+  "lang": "en",
+  "pub": "2026-12-07T06:53:04+00:00",
+  "title": "Edition of 7 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-07/en.mp3",
+  "bytes": 341098,
+  "secs": 28.3
+ },
+ {
+  "date": "2026-12-07",
+  "lang": "es",
+  "pub": "2026-12-07T06:53:04+00:00",
+  "title": "Edición del 7 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-07/es.mp3",
+  "bytes": 341725,
+  "secs": 28.4
+ },
+ {
   "date": "2026-12-06",
   "lang": "ary",
   "pub": "2026-12-06T19:47:10+00:00",
