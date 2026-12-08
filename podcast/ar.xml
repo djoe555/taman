@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>نشرة 8 دجنبر 2026</title>
+   <description>كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.</description>
+   <pubDate>Tue, 08 Dec 2026 06:29:56 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-08-ar</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-08/ar.mp3" length="431377" type="audio/mpeg"/>
+   <itunes:duration>35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>نشرة 7 دجنبر 2026</title>
    <description>كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.</description>
    <pubDate>Mon, 07 Dec 2026 06:53:04 +0000</pubDate>

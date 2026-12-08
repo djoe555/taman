@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-08",
+  "lang": "ary",
+  "pub": "2026-12-08T06:29:56+00:00",
+  "title": "نشرة 8 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-08/ary.mp3",
+  "bytes": 415390,
+  "secs": 34.6
+ },
+ {
+  "date": "2026-12-08",
+  "lang": "fr",
+  "pub": "2026-12-08T06:29:56+00:00",
+  "title": "Édition du 8 décembre 2026",
+  "desc": "Le temps qu'il fera ce mardi 8 décembre 2026 · -JIDAR : « KUTINA », un voyage artistique entre l’Équateur et le Maroc à Rabat · Cruz Azul vs Chivas Guadalajara",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-08/fr.mp3",
+  "bytes": 643910,
+  "secs": 53.6
+ },
+ {
+  "date": "2026-12-08",
+  "lang": "ar",
+  "pub": "2026-12-08T06:29:56+00:00",
+  "title": "نشرة 8 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-08/ar.mp3",
+  "bytes": 431377,
+  "secs": 35.9
+ },
+ {
+  "date": "2026-12-08",
+  "lang": "en",
+  "pub": "2026-12-08T06:29:56+00:00",
+  "title": "Edition of 8 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-08/en.mp3",
+  "bytes": 338590,
+  "secs": 28.2
+ },
+ {
+  "date": "2026-12-08",
+  "lang": "es",
+  "pub": "2026-12-08T06:29:56+00:00",
+  "title": "Edición del 8 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-08/es.mp3",
+  "bytes": 337337,
+  "secs": 28.0
+ },
+ {
   "date": "2026-12-07",
   "lang": "ary",
   "pub": "2026-12-07T06:53:04+00:00",
