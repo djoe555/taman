@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-09",
+  "lang": "ary",
+  "pub": "2026-12-09T07:13:27+00:00",
+  "title": "نشرة 9 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-09/ary.mp3",
+  "bytes": 422600,
+  "secs": 35.2
+ },
+ {
+  "date": "2026-12-09",
+  "lang": "fr",
+  "pub": "2026-12-09T07:13:27+00:00",
+  "title": "Édition du 9 décembre 2026",
+  "desc": "Les banques marocaines sous surveillance · Le temps qu'il fera ce mercredi 9 décembre 2026 · Épidémies : le Maroc surveille encore avec un décret de 1967",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-09/fr.mp3",
+  "bytes": 669928,
+  "secs": 55.8
+ },
+ {
+  "date": "2026-12-09",
+  "lang": "ar",
+  "pub": "2026-12-09T07:13:27+00:00",
+  "title": "نشرة 9 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-09/ar.mp3",
+  "bytes": 437960,
+  "secs": 36.4
+ },
+ {
+  "date": "2026-12-09",
+  "lang": "en",
+  "pub": "2026-12-09T07:13:27+00:00",
+  "title": "Edition of 9 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-09/en.mp3",
+  "bytes": 342666,
+  "secs": 28.5
+ },
+ {
+  "date": "2026-12-09",
+  "lang": "es",
+  "pub": "2026-12-09T07:13:27+00:00",
+  "title": "Edición del 9 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-09/es.mp3",
+  "bytes": 344233,
+  "secs": 28.6
+ },
+ {
   "date": "2026-12-08",
   "lang": "ary",
   "pub": "2026-12-08T06:29:56+00:00",
