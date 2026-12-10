@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>Edición del 10 de diciembre de 2026</title>
+   <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
+   <pubDate>Thu, 10 Dec 2026 07:17:48 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-10-es</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-10/es.mp3" length="342352" type="audio/mpeg"/>
+   <itunes:duration>28</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Edición del 9 de diciembre de 2026</title>
    <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
    <pubDate>Wed, 09 Dec 2026 07:13:27 +0000</pubDate>
