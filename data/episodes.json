@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-12",
+  "lang": "ary",
+  "pub": "2026-12-12T06:56:01+00:00",
+  "title": "نشرة 12 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-12/ary.mp3",
+  "bytes": 418525,
+  "secs": 34.8
+ },
+ {
+  "date": "2026-12-12",
+  "lang": "fr",
+  "pub": "2026-12-12T06:56:01+00:00",
+  "title": "Édition du 12 décembre 2026",
+  "desc": "Le temps qu'il fera ce samedi 12 décembre 2026 · Epidémie de rougeole aux Etats-Unis : chez les amish, les ravages du virus et des antivax · Immatriculation : la NARSA rappelle le délai du 31 décembre pour se conformer au nouveau modèle unifié",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-12/fr.mp3",
+  "bytes": 696886,
+  "secs": 58.0
+ },
+ {
+  "date": "2026-12-12",
+  "lang": "ar",
+  "pub": "2026-12-12T06:56:01+00:00",
+  "title": "نشرة 12 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-12/ar.mp3",
+  "bytes": 436706,
+  "secs": 36.3
+ },
+ {
+  "date": "2026-12-12",
+  "lang": "en",
+  "pub": "2026-12-12T06:56:01+00:00",
+  "title": "Edition of 12 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-12/en.mp3",
+  "bytes": 341098,
+  "secs": 28.3
+ },
+ {
+  "date": "2026-12-12",
+  "lang": "es",
+  "pub": "2026-12-12T06:56:01+00:00",
+  "title": "Edición del 12 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-12/es.mp3",
+  "bytes": 339844,
+  "secs": 28.2
+ },
+ {
   "date": "2026-12-11",
   "lang": "ary",
   "pub": "2026-12-11T07:12:15+00:00",
