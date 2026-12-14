@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-14",
+  "lang": "ary",
+  "pub": "2026-12-14T07:35:12+00:00",
+  "title": "نشرة 14 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-14/ary.mp3",
+  "bytes": 422914,
+  "secs": 35.2
+ },
+ {
+  "date": "2026-12-14",
+  "lang": "fr",
+  "pub": "2026-12-14T07:35:12+00:00",
+  "title": "Édition du 14 décembre 2026",
+  "desc": "Covid : le nouveau variant Perijove en progression en France va-t-il gâcher les fêtes de fin d’année · Marcelona, le restaurant espagnol du Mövenpick Marrakech · Le temps qu'il fera ce lundi 14 décembre 2026",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-14/fr.mp3",
+  "bytes": 693751,
+  "secs": 57.7
+ },
+ {
+  "date": "2026-12-14",
+  "lang": "ar",
+  "pub": "2026-12-14T07:35:12+00:00",
+  "title": "نشرة 14 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-14/ar.mp3",
+  "bytes": 438587,
+  "secs": 36.5
+ },
+ {
+  "date": "2026-12-14",
+  "lang": "en",
+  "pub": "2026-12-14T07:35:12+00:00",
+  "title": "Edition of 14 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-14/en.mp3",
+  "bytes": 334515,
+  "secs": 27.8
+ },
+ {
+  "date": "2026-12-14",
+  "lang": "es",
+  "pub": "2026-12-14T07:35:12+00:00",
+  "title": "Edición del 14 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-14/es.mp3",
+  "bytes": 342039,
+  "secs": 28.4
+ },
+ {
   "date": "2026-12-13",
   "lang": "ary",
   "pub": "2026-12-13T07:26:48+00:00",
