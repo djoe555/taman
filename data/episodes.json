@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-15",
+  "lang": "ary",
+  "pub": "2026-12-15T07:15:30+00:00",
+  "title": "نشرة 15 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-15/ary.mp3",
+  "bytes": 422600,
+  "secs": 35.2
+ },
+ {
+  "date": "2026-12-15",
+  "lang": "fr",
+  "pub": "2026-12-15T07:15:30+00:00",
+  "title": "Édition du 15 décembre 2026",
+  "desc": "Le temps qu'il fera ce mardi 15 décembre 2026 · L’IA s’immisce dans les concours littéraires · Le patron d’Anthropic alerte sur l’opacité des modèles d’IA et leurs risques potentiels",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-15/fr.mp3",
+  "bytes": 629177,
+  "secs": 52.4
+ },
+ {
+  "date": "2026-12-15",
+  "lang": "ar",
+  "pub": "2026-12-15T07:15:30+00:00",
+  "title": "نشرة 15 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-15/ar.mp3",
+  "bytes": 440468,
+  "secs": 36.6
+ },
+ {
+  "date": "2026-12-15",
+  "lang": "en",
+  "pub": "2026-12-15T07:15:30+00:00",
+  "title": "Edition of 15 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-15/en.mp3",
+  "bytes": 339844,
+  "secs": 28.2
+ },
+ {
+  "date": "2026-12-15",
+  "lang": "es",
+  "pub": "2026-12-15T07:15:30+00:00",
+  "title": "Edición del 15 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-15/es.mp3",
+  "bytes": 340158,
+  "secs": 28.3
+ },
+ {
   "date": "2026-12-14",
   "lang": "ary",
   "pub": "2026-12-14T07:35:12+00:00",
