@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-16",
+  "lang": "ary",
+  "pub": "2026-12-16T06:13:39+00:00",
+  "title": "نشرة 16 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-16/ary.mp3",
+  "bytes": 433885,
+  "secs": 36.1
+ },
+ {
+  "date": "2026-12-16",
+  "lang": "fr",
+  "pub": "2026-12-16T06:13:39+00:00",
+  "title": "Édition du 16 décembre 2026",
+  "desc": "Le temps qu'il fera ce mercredi 16 décembre 2026 · New York : collision entre deux avions au sol à l’aéroport JFK, trois personnes blessées · Le patron de l'ONDA Adil El Fakir, un spécialiste du marketing au service du rayonnement de la FRMF",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-16/fr.mp3",
+  "bytes": 712873,
+  "secs": 59.3
+ },
+ {
+  "date": "2026-12-16",
+  "lang": "ar",
+  "pub": "2026-12-16T06:13:39+00:00",
+  "title": "نشرة 16 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-16/ar.mp3",
+  "bytes": 447678,
+  "secs": 37.2
+ },
+ {
+  "date": "2026-12-16",
+  "lang": "en",
+  "pub": "2026-12-16T06:13:39+00:00",
+  "title": "Edition of 16 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-16/en.mp3",
+  "bytes": 342666,
+  "secs": 28.5
+ },
+ {
+  "date": "2026-12-16",
+  "lang": "es",
+  "pub": "2026-12-16T06:13:39+00:00",
+  "title": "Edición del 16 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-16/es.mp3",
+  "bytes": 346427,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-15",
   "lang": "ary",
   "pub": "2026-12-15T07:15:30+00:00",
