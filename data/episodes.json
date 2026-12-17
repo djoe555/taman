@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-17",
+  "lang": "ary",
+  "pub": "2026-12-17T06:15:18+00:00",
+  "title": "نشرة 17 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-17/ary.mp3",
+  "bytes": 419152,
+  "secs": 34.8
+ },
+ {
+  "date": "2026-12-17",
+  "lang": "fr",
+  "pub": "2026-12-17T06:15:18+00:00",
+  "title": "Édition du 17 décembre 2026",
+  "desc": "Derby Raja-Wydad : une formule réservée aux supporters du club hôte à l'étude ? · Calendrier Botola Pro : programme et horaires du week-end (18-20 décembre 2026) · Le temps qu'il fera ce jeudi 17 décembre 2026",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-17/fr.mp3",
+  "bytes": 721023,
+  "secs": 60.0
+ },
+ {
+  "date": "2026-12-17",
+  "lang": "ar",
+  "pub": "2026-12-17T06:15:18+00:00",
+  "title": "نشرة 17 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-17/ar.mp3",
+  "bytes": 435766,
+  "secs": 36.2
+ },
+ {
+  "date": "2026-12-17",
+  "lang": "en",
+  "pub": "2026-12-17T06:15:18+00:00",
+  "title": "Edition of 17 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-17/en.mp3",
+  "bytes": 333575,
+  "secs": 27.7
+ },
+ {
+  "date": "2026-12-17",
+  "lang": "es",
+  "pub": "2026-12-17T06:15:18+00:00",
+  "title": "Edición del 17 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-17/es.mp3",
+  "bytes": 342979,
+  "secs": 28.5
+ },
+ {
   "date": "2026-12-16",
   "lang": "ary",
   "pub": "2026-12-16T06:13:39+00:00",

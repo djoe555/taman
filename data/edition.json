@@ -1,6 +1,6 @@
 {
- "date": "2026-12-16",
- "generated_at": "2026-12-16T06:13:39+00:00",
+ "date": "2026-12-17",
+ "generated_at": "2026-12-17T06:15:18+00:00",
  "prices": {
   "sample": true,
   "date": "2026-12-06",
@@ -72,23 +72,23 @@
   "fx": [
    [
     "EUR",
-    11.04,
-    0.03
+    11.02,
+    -0.02
    ],
    [
     "USD",
-    10.26,
-    0.02
+    10.3,
+    0.04
    ],
    [
     "GBP",
-    13.18,
-    0.0
+    13.15,
+    -0.03
    ],
    [
     "SAR",
-    2.73,
-    0.0
+    2.74,
+    0.01
    ]
   ]
  },
@@ -98,25 +98,25 @@
    "ar": "الدار البيضاء",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 23,
-     "tmin": 8,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 80,
-     "tmax": 19,
+     "tmax": 18,
      "tmin": 14,
-     "rain": 90
+     "rain": 85
     },
     {
      "date": "2026-12-18",
-     "code": 61,
+     "code": 3,
      "tmax": 19,
+     "tmin": 11,
+     "rain": 25
+    },
+    {
+     "date": "2026-12-19",
+     "code": 3,
+     "tmax": 21,
      "tmin": 12,
-     "rain": 23
+     "rain": 52
     }
    ]
   },
@@ -125,25 +125,25 @@
    "ar": "الرباط",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 21,
-     "tmin": 6,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
-     "code": 95,
+     "code": 80,
      "tmax": 18,
      "tmin": 14,
-     "rain": 93
+     "rain": 98
     },
     {
      "date": "2026-12-18",
      "code": 61,
      "tmax": 18,
      "tmin": 12,
-     "rain": 63
+     "rain": 45
+    },
+    {
+     "date": "2026-12-19",
+     "code": 80,
+     "tmax": 20,
+     "tmin": 12,
+     "rain": 88
     }
    ]
   },
@@ -152,25 +152,25 @@
    "ar": "مراكش",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 23,
-     "tmin": 6,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 80,
      "tmax": 19,
-     "tmin": 6,
-     "rain": 55
+     "tmin": 7,
+     "rain": 80
     },
     {
      "date": "2026-12-18",
      "code": 45,
      "tmax": 18,
-     "tmin": 10,
-     "rain": 30
+     "tmin": 8,
+     "rain": 35
+    },
+    {
+     "date": "2026-12-19",
+     "code": 45,
+     "tmax": 20,
+     "tmin": 6,
+     "rain": 0
     }
    ]
   },
@@ -179,24 +179,24 @@
    "ar": "فاس",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 21,
-     "tmin": 6,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
-     "code": 80,
+     "code": 61,
      "tmax": 14,
-     "tmin": 10,
-     "rain": 53
+     "tmin": 11,
+     "rain": 80
     },
     {
      "date": "2026-12-18",
      "code": 61,
      "tmax": 17,
-     "tmin": 10,
+     "tmin": 8,
+     "rain": 10
+    },
+    {
+     "date": "2026-12-19",
+     "code": 80,
+     "tmax": 19,
+     "tmin": 8,
      "rain": 54
     }
    ]
@@ -206,25 +206,25 @@
    "ar": "طنجة",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 20,
-     "tmin": 10,
-     "rain": 18
-    },
-    {
      "date": "2026-12-17",
      "code": 95,
-     "tmax": 17,
+     "tmax": 16,
      "tmin": 13,
      "rain": 95
     },
     {
      "date": "2026-12-18",
-     "code": 80,
-     "tmax": 15,
+     "code": 3,
+     "tmax": 17,
      "tmin": 12,
-     "rain": 78
+     "rain": 30
+    },
+    {
+     "date": "2026-12-19",
+     "code": 95,
+     "tmax": 18,
+     "tmin": 14,
+     "rain": 98
     }
    ]
   },
@@ -233,24 +233,24 @@
    "ar": "أكادير",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 22,
-     "tmin": 12,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 3,
      "tmax": 20,
      "tmin": 11,
-     "rain": 8
+     "rain": 5
     },
     {
      "date": "2026-12-18",
      "code": 3,
      "tmax": 20,
-     "tmin": 13,
+     "tmin": 11,
+     "rain": 3
+    },
+    {
+     "date": "2026-12-19",
+     "code": 1,
+     "tmax": 20,
+     "tmin": 11,
      "rain": 0
     }
    ]
@@ -260,25 +260,25 @@
    "ar": "وجدة",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 2,
-     "tmax": 20,
-     "tmin": 4,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 3,
-     "tmax": 17,
-     "tmin": 7,
+     "tmax": 18,
+     "tmin": 8,
      "rain": 8
     },
     {
      "date": "2026-12-18",
      "code": 3,
      "tmax": 17,
-     "tmin": 8,
-     "rain": 20
+     "tmin": 7,
+     "rain": 3
+    },
+    {
+     "date": "2026-12-19",
+     "code": 2,
+     "tmax": 20,
+     "tmin": 7,
+     "rain": 22
     }
    ]
   },
@@ -287,25 +287,25 @@
    "ar": "الرشيدية",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 3,
-     "tmax": 16,
-     "tmin": 6,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 3,
      "tmax": 15,
-     "tmin": 4,
-     "rain": 3
+     "tmin": 5,
+     "rain": 0
     },
     {
      "date": "2026-12-18",
      "code": 3,
-     "tmax": 14,
+     "tmax": 15,
      "tmin": 6,
-     "rain": 36
+     "rain": 5
+    },
+    {
+     "date": "2026-12-19",
+     "code": 0,
+     "tmax": 16,
+     "tmin": 5,
+     "rain": 0
     }
    ]
   },
@@ -314,24 +314,24 @@
    "ar": "العيون",
    "days": [
     {
-     "date": "2026-12-16",
-     "code": 2,
-     "tmax": 26,
-     "tmin": 14,
-     "rain": 0
-    },
-    {
      "date": "2026-12-17",
      "code": 3,
-     "tmax": 24,
-     "tmin": 13,
-     "rain": 0
+     "tmax": 23,
+     "tmin": 14,
+     "rain": 5
     },
     {
      "date": "2026-12-18",
      "code": 3,
      "tmax": 22,
      "tmin": 15,
+     "rain": 5
+    },
+    {
+     "date": "2026-12-19",
+     "code": 1,
+     "tmax": 23,
+     "tmin": 14,
      "rain": 0
     }
    ]
@@ -340,30 +340,30 @@
  "prayer": {
   "Casablanca": {
    "Fajr": "05:54",
-   "Sunrise": "07:28",
-   "Dhuhr": "12:31",
-   "Asr": "15:06",
-   "Maghrib": "17:29",
-   "Isha": "18:48"
+   "Sunrise": "07:29",
+   "Dhuhr": "12:32",
+   "Asr": "15:07",
+   "Maghrib": "17:30",
+   "Isha": "18:49"
   },
   "Rabat": {
-   "Fajr": "05:51",
-   "Sunrise": "07:26",
+   "Fajr": "05:52",
+   "Sunrise": "07:27",
    "Dhuhr": "12:28",
    "Asr": "15:02",
    "Maghrib": "17:25",
-   "Isha": "18:44"
+   "Isha": "18:45"
   },
   "Marrakech": {
    "Fajr": "05:53",
    "Sunrise": "07:25",
    "Dhuhr": "12:33",
-   "Asr": "15:12",
+   "Asr": "15:13",
    "Maghrib": "17:36",
    "Isha": "18:53"
   },
   "Fès": {
-   "Fajr": "05:44",
+   "Fajr": "05:45",
    "Sunrise": "07:19",
    "Dhuhr": "12:21",
    "Asr": "14:55",
@@ -372,38 +372,38 @@
   },
   "Tanger": {
    "Fajr": "05:50",
-   "Sunrise": "07:26",
+   "Sunrise": "07:27",
    "Dhuhr": "12:24",
-   "Asr": "14:53",
-   "Maghrib": "17:16",
+   "Asr": "14:54",
+   "Maghrib": "17:17",
    "Isha": "18:38"
   },
   "Agadir": {
    "Fajr": "05:58",
-   "Sunrise": "07:28",
-   "Dhuhr": "12:39",
-   "Asr": "15:21",
+   "Sunrise": "07:29",
+   "Dhuhr": "12:40",
+   "Asr": "15:22",
    "Maghrib": "17:45",
    "Isha": "19:01"
   },
   "Oujda": {
    "Fajr": "05:33",
-   "Sunrise": "07:08",
-   "Dhuhr": "12:08",
+   "Sunrise": "07:09",
+   "Dhuhr": "12:09",
    "Asr": "14:41",
    "Maghrib": "17:04",
    "Isha": "18:24"
   },
   "Errachidia": {
    "Fajr": "05:39",
-   "Sunrise": "07:11",
-   "Dhuhr": "12:18",
-   "Asr": "14:57",
+   "Sunrise": "07:12",
+   "Dhuhr": "12:19",
+   "Asr": "14:58",
    "Maghrib": "17:21",
    "Isha": "18:38"
   },
   "Laâyoune": {
-   "Fajr": "05:53",
+   "Fajr": "05:54",
    "Sunrise": "07:25",
    "Dhuhr": "12:33",
    "Asr": "15:13",
@@ -415,116 +415,116 @@
   "ary": [],
   "fr": [
    {
-    "title": "Le temps qu'il fera ce mercredi 16 décembre 2026",
+    "title": "Derby Raja-Wydad : une formule réservée aux supporters du club hôte à l'étude ?",
     "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500591-le-temps-quil-fera-ce-mercredi-16-decembre-2026.html",
-    "cat": "maroc",
-    "time": "2026-12-16T05:59:47+00:00"
-   },
-   {
-    "title": "New York : collision entre deux avions au sol à l’aéroport JFK, trois personnes blessées",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500547-new-york-collision-entre-deux-avions-au-sol-a-laeroport-jfk-trois-personnes-blessees.html",
-    "cat": "maroc",
-    "time": "2026-12-16T04:22:53+00:00"
-   },
-   {
-    "title": "Le patron de l'ONDA Adil El Fakir, un spécialiste du marketing au service du rayonnement de la FRMF",
-    "summary": "",
-    "src": "Atlasinfo",
-    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZUxZUnVUZ0dfbzlGZVZyZUVvTGZTR2JsWkxhRVUyUjVZZUdPZU15RnMxdmFNcE5MVGpkNE80QWZVdE9YZkFJX2c4Vk5lTU9IT1NJajFGVi1KU3k4YUo2YmtFZ0tuczhiZC16R2FRRXZMeVFVRXIzZUQtSm1Ebjc4N0dKSEowaVZ4NWJDa2pRVVRJdXdvemJjMWJOWEx4WHZLWUExLUhqWFJ4OFZNY0FYU2J4WVk2MGtPZGc?oc=5",
+    "src": "lopinion.ma",
+    "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOSGJxZVhQdTZuRllwSWZ0Z1VRRlFFTlBjOWFmVDRVQXJLX1dBOF9XYlBUQjdqVjZGQkR2WExvZTNacVI1V0htQjNNRC1uelVWbzdnaEZiTjctdldhOVgxMkdoTWpTTk50YkF4NDI5TWZKWkhNcUtJTFNFS0NzcTdQMmoyQTd1d0V1ZU8tWTktaUh5WHc0QjVJck5WUVBrb2k0OHEzNmlJUnVvQ05VRkxpc0loRXVZQ0tmdWNUTHhsUkpsYzYwNU02YUpESXB4MGN5WkVQaTNDcEdFNWdKWmhNMkJjcV9udjFKRFhEZXpsZTh4akdrYnpOUg?oc=5",
     "cat": "sport",
-    "time": "2026-12-16T04:07:30+00:00"
+    "time": "2026-12-17T06:08:27+00:00"
    },
    {
-    "title": "VIDEO. Mohamed Bachiri: «Le Maroc a une opportunité extraordinaire à saisir»",
+    "title": "Calendrier Botola Pro : programme et horaires du week-end (18-20 décembre 2026)",
     "summary": "",
-    "src": "LesEco.ma",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOTzF6TkxudHkxUWdYa0RvazgzTWx6UlhHRkU0c0NUZ2Z1U0htblNxel9BQXptaEVsbFczbTBtOFpvb2lVV2Q5TUVKOUtiSVQ5Vmd0cUNnREdOOE5XVEM1eHpHYmxzNnp3ZVE0ZVNQUzdhMzh3V0hoaUp4dTlXOXdlTGkzZzBvN3kzQ1A0WlE0U2NSXzk1WXJLVnZtRDdiajZRZHY5c1RVaElsYzFrZEdUX0xVOFNKbVRWeHlDVFFPbnh3SkQ4em9tMnVuTDJkMEppVXg2WnlQZGJrWFUxRU1R?oc=5",
-    "cat": "eco",
-    "time": "2026-12-16T03:04:56+00:00"
+    "src": "Sport News Africa",
+    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQanJBMzV1cmo3bVo5eGZrZXN1MkdlQTJlV2Y2RzJwRnRUUUNiM0lFY1A2elh5QW9jbTFrWFAwZUx2MlJSUzhOSUhrTnFnVUpjTkpUbEhRQ3VIV19ZR194QkJFbTlDX196Zk9wNmlqOGY1T0pDakpxVnBXclhWc0Y0RGlWZkszbnpKMUZDcjM2NDFad0N5UlRSLU95NnZIM2pfM21XRW1LdzhsRldyZWxDcFZQV2ZZdw?oc=5",
+    "cat": "sport",
+    "time": "2026-12-17T06:00:05+00:00"
    },
    {
-    "title": "Agadir: hausse de 9% des nuitées dans les EHTC à fin octobre",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500332-agadir-hausse-de-9-des-nuitees-dans-les-ehtc-a-fin-octobre.html",
-    "cat": "maroc",
-    "time": "2026-12-16T02:54:54+00:00"
-   },
-   {
-    "title": "G20: Trump estime que Poutine veut un accord, mais accuse Zelensky de ne pas être prêt",
+    "title": "Le temps qu'il fera ce jeudi 17 décembre 2026",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500587-g20-trump-estime-que-poutine-veut-un-accord-mais-accuse-zelensky-de-ne-pas-etre-pret.html",
+    "url": "https://fr.hespress.com/500730-le-temps-quil-fera-ce-jeudi-17-decembre-2026.html",
     "cat": "maroc",
-    "time": "2026-12-16T01:23:41+00:00"
+    "time": "2026-12-17T05:59:07+00:00"
    },
    {
-    "title": "Lekjaa promet aux entreprises de corriger les dysfonctionnements fiscaux et d’encourager le réinvestissement des bénéfices",
+    "title": "Raja : Zakaria Aboub nommé directeur sportif",
+    "summary": "",
+    "src": "L'Opinion",
+    "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdHJEeFdRZmRTMy1LeVMwSmt4ZXZzRlRCcmNqTkFTNUo2UlJacVBCSF9PMWJDV2xhWkluZ2x0RlNKcm1FSDE2SklfSTMtaGZSbFJSQ3FDY05vMEptT1VfVVNrMHZ2anVfdTVob0QyUF9GZ0xCTV82N2hJUmltbS1GUThEc01KZzhpM3J1YURIUHNSV3lFYm4zOElrVHN0TnZoUHpGekIxNFZ3dko1aTZNWmRIdnpLZTNESjZFaGx2S1lacTlmWUhweW5lMENna0Nw?oc=5",
+    "cat": "sport",
+    "time": "2026-12-17T05:33:11+00:00"
+   },
+   {
+    "title": "USA : Google accepte de verser un milliard de dollars pour régler un litige sur l'IA à l'école",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500595-lekjaa-promet-aux-entreprises-de-corriger-les-dysfonctionnements-fiscaux-et-dencourager-le-reinvestissement-des-benefices.html",
+    "url": "https://fr.hespress.com/500735-usa-google-accepte-de-verser-un-milliard-de-dollars-pour-regler-un-litige-sur-lia-a-lecole.html",
     "cat": "maroc",
-    "time": "2026-12-16T00:19:34+00:00"
+    "time": "2026-12-17T04:22:27+00:00"
    },
    {
-    "title": "Maroc: Hicham Zouanat prend les commandes de l’OFPPT",
-    "summary": "",
-    "src": "Financial Afrik",
-    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPT0pCZWdjdVlqUWNNSDRLMHBnY005TjJhWDFPVGJMZ19acTFHVWdxVkJucngwZFpCWTFUVVIyY2xQVGxJRU5aWS1mUkxkeGs4d2xnOWdYT0xvWkxPdDNKWDB3c0wzeEhWTUw1aDgwU19EWnQ4clhGWE12Y0Q4SFYxU1J5TDFqRWxyRzZpY1JTdmdkMG9rLTEyUw?oc=5",
-    "cat": "eco",
-    "time": "2026-12-16T00:17:37+00:00"
-   },
-   {
-    "title": "Bjijou réunit les acteurs du système de santé autour des priorités de réforme",
+    "title": "FIFA : 30 millions de dollars pour soutenir les clubs africains et de nouvelles mesures pour le développement du football",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500579-bjijou-reunit-les-acteurs-du-systeme-de-sante-autour-des-priorites-de-reforme.html",
+    "url": "https://fr.hespress.com/500700-fifa-30-millions-de-dollars-pour-soutenir-les-clubs-africains-et-de-nouvelles-mesures-pour-le-developpement-du-football.html",
     "cat": "maroc",
-    "time": "2026-12-15T23:58:44+00:00"
+    "time": "2026-12-17T02:54:10+00:00"
    },
    {
-    "title": "Miami – G20 : les grandes puissances jouent l’avenir du commerce mondial",
+    "title": "Sebta : L’UE débloque 82,7 millions d’euros pour l’accueil des migrants",
     "summary": "",
-    "src": "EcoActu",
-    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNlNjT0VrSzdEYjNTYmU5cG9GNnF2MXlpWWxHbGNNVTlsTTJSM1l2VE1PbDkwbElfSGJhQlVxNFJpSlp2U2hWdFRCX0xtLWF4LThpblBjNS1kWGk1ZGFUSG1fRlpHcTVvZ09KZGpJUTY5TTR5ekI4b0JLTXc2a05fNzBESGdOMlFEakxrR0xNNkk?oc=5",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/500601-sebta-lue-debloque-827-millions-deuros-pour-laccueil-des-migrants.html",
     "cat": "maroc",
-    "time": "2026-12-15T23:54:31+00:00"
+    "time": "2026-12-17T01:23:01+00:00"
    },
    {
-    "title": "Le Raja présente Zakaria Aboub aux médias en tant que nouveau directeur sportif",
+    "title": "Derby Raja-Wydad : date confirmée, les supporters du Raja seuls autorisés à l’aller",
+    "summary": "",
+    "src": "RADIOMARS",
+    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBLcjV6RF9pSDlVUi1IOFJwOHVtU2E1b1NOM01IS2pHZVhabWZUZ2VJQm9OOGtzUHJqWmNvaF9fRjhqa2thLUE?oc=5",
+    "cat": "sport",
+    "time": "2026-12-17T00:59:57+00:00"
+   },
+   {
+    "title": "Stabilité financière : Jouahri appelle à mieux anticiper les risques et à renforcer la coopération",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/500733-stabilite-financiere-jouahri-appelle-a-mieux-anticiper-les-risques-et-a-renforcer-la-cooperation.html",
+    "cat": "maroc",
+    "time": "2026-12-17T00:20:45+00:00"
+   },
+   {
+    "title": "Israël : Meïr Cohen, d’origine marocaine, pressenti pour devenir ambassadeur à Rabat",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/500671-israel-meir-cohen-dorigine-marocaine-pressenti-pour-devenir-ambassadeur-a-rabat.html",
+    "cat": "maroc",
+    "time": "2026-12-16T23:58:00+00:00"
+   },
+   {
+    "title": "Parmi lesquels le Paris Saint-Germain et l'Ajax : 4 clubs",
     "summary": "",
     "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1vOGxVQ1hSOVEwWUFGNkV3XzlzVXhiZnlnRno4czdkZ05WdkNuTnhqOVlxX1phUHNrdDhndlVNM3Bya083dVBxRmJJeE5oMnJpOXlFYWNaX3lUbXg0ejJzYzNQcV92NV8tSVMzR0hn?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8xZ3RJd28xcFU2Xzh1bTZON2VfbFBjeXJMOE5YMmE5Y1I5SXdwZHduMnJmdWRNTm1lZW5aQkJaS2IySFRqZk5tU01JaHd6NndxWEJCV3ptVlROSnBPVUlFRkdBREJiNW5PbUROS3ZB?oc=5",
     "cat": "sport",
-    "time": "2026-12-15T23:33:00+00:00"
+    "time": "2026-12-16T23:23:00+00:00"
    },
    {
-    "title": "Le Raja de retour du Caire ce lundi, à trois jours du derby",
+    "title": "Laâyoune : J-2 avant la 3e Conférence internationale sur les maladies respiratoires !",
+    "summary": "",
+    "src": "L'Opinion",
+    "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPRS1mZTBFOVQySjNWX1BWaFNUU01NQm1QV1BRakFtZjlCZEkxS1dmbmthNDFTbWV2N21rNTVTTjYxdmdvYTM1Rjl1Y1BSbmI0cDlUbV9pbFJULVJKczdpdzdLQ25WaGk5MTR5a2RyRU1HODFHRGxGVHpQcHlZRTVZb2xyV3Bza2V0OXJ6NnFIek1SeVREakNKcmtvR2oxdXR6OVRGY2stRHUwOVEtQU04VUdoaUNtQjRPbHhZc0FtT0g2dWdaMEpIM2ZodnRBZVN4NWZNQ1FUNDVrX2lZY1RrVnFnSGlZbU5FMDVMWkVvanhJR1BKVDhJaEw4ZnMxeDE0MFdHUXN3?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-16T23:21:30+00:00"
+   },
+   {
+    "title": "Violent accrochage lors du match entre Naples et la",
     "summary": "",
     "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iazVmSmp5OXgyakNlaGl2c0lRZWxkMWViS2lpcTV0M2JaQVZnbG5nRlVTbkJnRHhTSmFLUkZZQWZZdXdKVHNvSFhzcHg2VUNOZ1VJUzluNGZuaGtJMHZuWXFCNjlyU2tud3RCSWpR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5xaFdvejFYRjh2NXJRMDZSMDRaWHRBTE93QWJMclk5dGp2bnN2dFUyRVJqdldWX2pHb0x2R3RPcVJ5ZEM5NmZIMThGTXB2QnlBZVk2YkhCR0QxUmRrT3FtYXlqX1NfUGVEUF9ieGt3?oc=5",
     "cat": "sport",
-    "time": "2026-12-15T23:26:00+00:00"
+    "time": "2026-12-16T23:01:00+00:00"
    },
    {
-    "title": "Carburants : le gasoil baisse de 52 centimes au Maroc à partir de mercredi",
+    "title": "Mondial 2030 : le Maroc met trois stades supplémentaires dans la balance, l’Espagne confrontée aux incertitudes",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500573-carburants-le-gasoil-baisse-de-52-centimes-au-maroc-a-partir-de-mercredi.html",
+    "url": "https://fr.hespress.com/500727-mondial-2030-le-maroc-met-trois-stades-supplementaires-dans-la-balance-lespagne-confrontee-aux-incertitudes.html",
     "cat": "maroc",
-    "time": "2026-12-15T23:01:09+00:00"
-   },
-   {
-    "title": "ONCF : 51 millions de voyageurs transportés à fin novembre 2026",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/500598-oncf-51-millions-de-voyageurs-transportes-a-fin-novembre-2026.html",
-    "cat": "maroc",
-    "time": "2026-12-15T22:46:01+00:00"
+    "time": "2026-12-16T22:33:30+00:00"
    }
   ],
   "ar": [],
@@ -532,45 +532,45 @@
   "es": []
  },
  "scripts": {
-  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 16 دجنبر 2026.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 11 درهم و 4 سنتيم.\n\nالطقس: 23 درجة فالدار البيضاء، و 23 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:29.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
-  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 16 décembre 2026.\n\nSelon Hespress FR : Le temps qu'il fera ce mercredi 16 décembre 2026.\n\nSelon Hespress FR : New York : collision entre deux avions au sol à l’aéroport JFK, trois personnes blessées.\n\nSelon LesEco.ma : VIDEO. Mohamed Bachiri: «Le Maroc a une opportunité extraordinaire à saisir».\n\nSelon Hespress FR : Agadir: hausse de 9% des nuitées dans les EHTC à fin octobre.\n\nSelon Hespress FR : G20: Trump estime que Poutine veut un accord, mais accuse Zelensky de ne pas être prêt.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 11 dirhams 4.\n\nMétéo : 23 degrés à Casablanca, 23 à Marrakech.\n\nLe maghreb est à 17:29 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
-  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 16 دجنبر 2026.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 11 درهم و4 سنتيما.\n\nالطقس: 23 درجة في الدار البيضاء، و23 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:29.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
-  "en": "Good morning and welcome to Taman. It is 16 December 2026.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 11 dirhams 4.\n\nWeather: 23 degrees in Casablanca, 23 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:29.\n\nHave a good day, see you tomorrow on Taman.",
-  "es": "Buenos días y bienvenidos a Taman. Hoy es 16 de diciembre de 2026.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 11 dírhams con 4.\n\nEl tiempo: 23 grados en Casablanca, 23 en Marrakech.\n\nEl magrib en Casablanca es a las 17:29.\n\nQue tengas un buen día, hasta mañana en Taman."
+  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 17 دجنبر 2026.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 11 درهم و 2 سنتيم.\n\nالطقس: 18 درجة فالدار البيضاء، و 19 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:30.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
+  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 17 décembre 2026.\n\nSelon Hespress FR : Le temps qu'il fera ce jeudi 17 décembre 2026.\n\nSelon Hespress FR : USA : Google accepte de verser un milliard de dollars pour régler un litige sur l'IA à l'école.\n\nSelon Hespress FR : FIFA : 30 millions de dollars pour soutenir les clubs africains et de nouvelles mesures pour le développement du football.\n\nSelon Hespress FR : Sebta : L’UE débloque 82,7 millions d’euros pour l’accueil des migrants.\n\nSelon Hespress FR : Stabilité financière : Jouahri appelle à mieux anticiper les risques et à renforcer la coopération.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 11 dirhams 2.\n\nMétéo : 18 degrés à Casablanca, 19 à Marrakech.\n\nLe maghreb est à 17:30 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
+  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 17 دجنبر 2026.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 11 درهم و2 سنتيما.\n\nالطقس: 18 درجة في الدار البيضاء، و19 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:30.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
+  "en": "Good morning and welcome to Taman. It is 17 December 2026.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 11 dirhams 2.\n\nWeather: 18 degrees in Casablanca, 19 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:30.\n\nHave a good day, see you tomorrow on Taman.",
+  "es": "Buenos días y bienvenidos a Taman. Hoy es 17 de diciembre de 2026.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 11 dírhams con 2.\n\nEl tiempo: 18 grados en Casablanca, 19 en Marrakech.\n\nEl magrib en Casablanca es a las 17:30.\n\nQue tengas un buen día, hasta mañana en Taman."
  },
  "audio": {
   "ary": {
    "file": "audio/ary.mp3",
-   "secs": 36.1,
-   "bytes": 433885,
+   "secs": 34.8,
+   "bytes": 419152,
    "engine": "edge",
    "voice": "Jamal"
   },
   "fr": {
    "file": "audio/fr.mp3",
-   "secs": 59.3,
-   "bytes": 712873,
+   "secs": 60.0,
+   "bytes": 721023,
    "engine": "edge",
    "voice": "Henri"
   },
   "ar": {
    "file": "audio/ar.mp3",
-   "secs": 37.2,
-   "bytes": 447678,
+   "secs": 36.2,
+   "bytes": 435766,
    "engine": "edge",
    "voice": "Mouna"
   },
   "en": {
    "file": "audio/en.mp3",
-   "secs": 28.5,
-   "bytes": 342666,
+   "secs": 27.7,
+   "bytes": 333575,
    "engine": "edge",
    "voice": "Ryan"
   },
   "es": {
    "file": "audio/es.mp3",
-   "secs": 28.8,
-   "bytes": 346427,
+   "secs": 28.5,
+   "bytes": 342979,
    "engine": "edge",
    "voice": "Álvaro"
   }
