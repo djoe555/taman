@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>Edition of 18 December 2026</title>
+   <description>Every morning: Morocco's news, sport, prices and weather in a few minutes.</description>
+   <pubDate>Fri, 18 Dec 2026 06:13:03 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-18-en</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-18/en.mp3" length="331381" type="audio/mpeg"/>
+   <itunes:duration>27</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Edition of 17 December 2026</title>
    <description>Every morning: Morocco's news, sport, prices and weather in a few minutes.</description>
    <pubDate>Thu, 17 Dec 2026 06:15:18 +0000</pubDate>

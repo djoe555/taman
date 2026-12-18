@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-18",
+  "lang": "ary",
+  "pub": "2026-12-18T06:13:03+00:00",
+  "title": "نشرة 18 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-18/ary.mp3",
+  "bytes": 419152,
+  "secs": 34.9
+ },
+ {
+  "date": "2026-12-18",
+  "lang": "fr",
+  "pub": "2026-12-18T06:13:03+00:00",
+  "title": "Édition du 18 décembre 2026",
+  "desc": "Le temps qu'il fera ce vendredi 18 décembre 2026 · Maroc Le plan de Tanger Med et Ports du Maroc pour les nouveaux chantiers navals de Casablanca · Ligue 1: sanctionné, l'OM de Harit et Aguerd perd un point au classement",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-18/fr.mp3",
+  "bytes": 655822,
+  "secs": 54.6
+ },
+ {
+  "date": "2026-12-18",
+  "lang": "ar",
+  "pub": "2026-12-18T06:13:03+00:00",
+  "title": "نشرة 18 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-18/ar.mp3",
+  "bytes": 436079,
+  "secs": 36.3
+ },
+ {
+  "date": "2026-12-18",
+  "lang": "en",
+  "pub": "2026-12-18T06:13:03+00:00",
+  "title": "Edition of 18 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-18/en.mp3",
+  "bytes": 331381,
+  "secs": 27.6
+ },
+ {
+  "date": "2026-12-18",
+  "lang": "es",
+  "pub": "2026-12-18T06:13:03+00:00",
+  "title": "Edición del 18 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-18/es.mp3",
+  "bytes": 341098,
+  "secs": 28.4
+ },
+ {
   "date": "2026-12-17",
   "lang": "ary",
   "pub": "2026-12-17T06:15:18+00:00",

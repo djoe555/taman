@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>نشرة 18 دجنبر 2026</title>
+   <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
+   <pubDate>Fri, 18 Dec 2026 06:13:03 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-18-ary</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-18/ary.mp3" length="419152" type="audio/mpeg"/>
+   <itunes:duration>34</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>نشرة 17 دجنبر 2026</title>
    <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
    <pubDate>Thu, 17 Dec 2026 06:15:18 +0000</pubDate>
