@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-19",
+  "lang": "ary",
+  "pub": "2026-12-19T06:04:16+00:00",
+  "title": "نشرة 19 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-19/ary.mp3",
+  "bytes": 413823,
+  "secs": 34.4
+ },
+ {
+  "date": "2026-12-19",
+  "lang": "fr",
+  "pub": "2026-12-19T06:04:16+00:00",
+  "title": "Édition du 19 décembre 2026",
+  "desc": "Le temps qu'il fera ce samedi 19 décembre 2026 · Botola D1 - J11 : L’IRT en quête de relance , l’ UTS de sauvetage · Anthropic mobilise 100 M$ pour faire tester ses découvertes scientifiques par des chercheurs",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-19/fr.mp3",
+  "bytes": 710365,
+  "secs": 59.1
+ },
+ {
+  "date": "2026-12-19",
+  "lang": "ar",
+  "pub": "2026-12-19T06:04:16+00:00",
+  "title": "نشرة 19 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-19/ar.mp3",
+  "bytes": 429810,
+  "secs": 35.7
+ },
+ {
+  "date": "2026-12-19",
+  "lang": "en",
+  "pub": "2026-12-19T06:04:16+00:00",
+  "title": "Edition of 19 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-19/en.mp3",
+  "bytes": 331067,
+  "secs": 27.5
+ },
+ {
+  "date": "2026-12-19",
+  "lang": "es",
+  "pub": "2026-12-19T06:04:16+00:00",
+  "title": "Edición del 19 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-19/es.mp3",
+  "bytes": 338590,
+  "secs": 28.2
+ },
+ {
   "date": "2026-12-18",
   "lang": "ary",
   "pub": "2026-12-18T06:13:03+00:00",
