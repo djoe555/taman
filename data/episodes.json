@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-20",
+  "lang": "ary",
+  "pub": "2026-12-20T06:04:21+00:00",
+  "title": "نشرة 20 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-20/ary.mp3",
+  "bytes": 424168,
+  "secs": 35.3
+ },
+ {
+  "date": "2026-12-20",
+  "lang": "fr",
+  "pub": "2026-12-20T06:04:21+00:00",
+  "title": "Édition du 20 décembre 2026",
+  "desc": "Diego Simeone honoré pour son record de victoires en Liga · Les jeunes médecins biologistes réclament une simplification des procédures d’autorisation · La Présidence du ministère public lance la plateforme numérique \"KHADAMAT\"",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-20/fr.mp3",
+  "bytes": 674003,
+  "secs": 56.1
+ },
+ {
+  "date": "2026-12-20",
+  "lang": "ar",
+  "pub": "2026-12-20T06:04:21+00:00",
+  "title": "نشرة 20 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-20/ar.mp3",
+  "bytes": 437960,
+  "secs": 36.4
+ },
+ {
+  "date": "2026-12-20",
+  "lang": "en",
+  "pub": "2026-12-20T06:04:21+00:00",
+  "title": "Edition of 20 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-20/en.mp3",
+  "bytes": 336396,
+  "secs": 28.0
+ },
+ {
+  "date": "2026-12-20",
+  "lang": "es",
+  "pub": "2026-12-20T06:04:21+00:00",
+  "title": "Edición del 20 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-20/es.mp3",
+  "bytes": 344860,
+  "secs": 28.7
+ },
+ {
   "date": "2026-12-19",
   "lang": "ary",
   "pub": "2026-12-19T06:04:16+00:00",
