@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-21",
+  "lang": "ary",
+  "pub": "2026-12-21T06:29:04+00:00",
+  "title": "نشرة 21 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-21/ary.mp3",
+  "bytes": 428870,
+  "secs": 35.7
+ },
+ {
+  "date": "2026-12-21",
+  "lang": "fr",
+  "pub": "2026-12-21T06:29:04+00:00",
+  "title": "Édition du 21 décembre 2026",
+  "desc": "Le temps qu'il fera ce lundi 21 décembre 2026 · Botola D1 INWI / RCAZ 0 – KACM 0 : Le cadeau d’Agadir gâché à Zemamra : le KACM manque le coche · Botola D1 - J11 : Le Hassania fait tomber le CODM",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-21/fr.mp3",
+  "bytes": 672435,
+  "secs": 56.0
+ },
+ {
+  "date": "2026-12-21",
+  "lang": "ar",
+  "pub": "2026-12-21T06:29:04+00:00",
+  "title": "نشرة 21 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-21/ar.mp3",
+  "bytes": 442976,
+  "secs": 36.8
+ },
+ {
+  "date": "2026-12-21",
+  "lang": "en",
+  "pub": "2026-12-21T06:29:04+00:00",
+  "title": "Edition of 21 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-21/en.mp3",
+  "bytes": 339531,
+  "secs": 28.2
+ },
+ {
+  "date": "2026-12-21",
+  "lang": "es",
+  "pub": "2026-12-21T06:29:04+00:00",
+  "title": "Edición del 21 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-21/es.mp3",
+  "bytes": 346741,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-20",
   "lang": "ary",
   "pub": "2026-12-20T06:04:21+00:00",

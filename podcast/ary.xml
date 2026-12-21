@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>نشرة 21 دجنبر 2026</title>
+   <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
+   <pubDate>Mon, 21 Dec 2026 06:29:04 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-21-ary</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-21/ary.mp3" length="428870" type="audio/mpeg"/>
+   <itunes:duration>35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>نشرة 20 دجنبر 2026</title>
    <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
    <pubDate>Sun, 20 Dec 2026 06:04:21 +0000</pubDate>
