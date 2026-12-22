@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-22",
+  "lang": "ary",
+  "pub": "2026-12-22T06:20:19+00:00",
+  "title": "نشرة 22 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-22/ary.mp3",
+  "bytes": 426989,
+  "secs": 35.5
+ },
+ {
+  "date": "2026-12-22",
+  "lang": "fr",
+  "pub": "2026-12-22T06:20:19+00:00",
+  "title": "Édition du 22 décembre 2026",
+  "desc": "Dislog Basketball League - J11 : Le Wydad tombe pour la première fois, le FUS revient à hauteur · PSG : Kvaratskhelia proche d'une prolongation, Vitinha sollicité jusqu'en 2032 · Israël : une heure de grève contre les violences visant les médecins arabes",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-22/fr.mp3",
+  "bytes": 701275,
+  "secs": 58.4
+ },
+ {
+  "date": "2026-12-22",
+  "lang": "ar",
+  "pub": "2026-12-22T06:20:19+00:00",
+  "title": "نشرة 22 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-22/ar.mp3",
+  "bytes": 445484,
+  "secs": 37.1
+ },
+ {
+  "date": "2026-12-22",
+  "lang": "en",
+  "pub": "2026-12-22T06:20:19+00:00",
+  "title": "Edition of 22 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-22/en.mp3",
+  "bytes": 339531,
+  "secs": 28.2
+ },
+ {
+  "date": "2026-12-22",
+  "lang": "es",
+  "pub": "2026-12-22T06:20:19+00:00",
+  "title": "Edición del 22 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-22/es.mp3",
+  "bytes": 346741,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-21",
   "lang": "ary",
   "pub": "2026-12-21T06:29:04+00:00",
