@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-23",
+  "lang": "ary",
+  "pub": "2026-12-23T06:20:46+00:00",
+  "title": "نشرة 23 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-23/ary.mp3",
+  "bytes": 432945,
+  "secs": 36.0
+ },
+ {
+  "date": "2026-12-23",
+  "lang": "fr",
+  "pub": "2026-12-23T06:20:46+00:00",
+  "title": "Édition du 23 décembre 2026",
+  "desc": "Derby Raja-Wydad : ''ils m'ont tuer'' !!!! · Italie : près de 385.000 Marocains recensés parmi les résidents étrangers · KACM–FUS : Les « Crazy Boys », vingt ans de passion et de fidélité au Kawkab",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-23/fr.mp3",
+  "bytes": 698767,
+  "secs": 58.2
+ },
+ {
+  "date": "2026-12-23",
+  "lang": "ar",
+  "pub": "2026-12-23T06:20:46+00:00",
+  "title": "نشرة 23 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-23/ar.mp3",
+  "bytes": 449559,
+  "secs": 37.4
+ },
+ {
+  "date": "2026-12-23",
+  "lang": "en",
+  "pub": "2026-12-23T06:20:46+00:00",
+  "title": "Edition of 23 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-23/en.mp3",
+  "bytes": 343606,
+  "secs": 28.6
+ },
+ {
+  "date": "2026-12-23",
+  "lang": "es",
+  "pub": "2026-12-23T06:20:46+00:00",
+  "title": "Edición del 23 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-23/es.mp3",
+  "bytes": 347995,
+  "secs": 28.9
+ },
+ {
   "date": "2026-12-22",
   "lang": "ary",
   "pub": "2026-12-22T06:20:19+00:00",
