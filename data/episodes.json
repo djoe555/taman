@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-24",
+  "lang": "ary",
+  "pub": "2026-12-24T06:21:28+00:00",
+  "title": "نشرة 24 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-24/ary.mp3",
+  "bytes": 433258,
+  "secs": 36.0
+ },
+ {
+  "date": "2026-12-24",
+  "lang": "fr",
+  "pub": "2026-12-24T06:21:28+00:00",
+  "title": "Édition du 24 décembre 2026",
+  "desc": "Covid-19 : l’OMS assure que les vaccins actuels continuent de protéger contre les formes graves · Reconstitution du cheptel : 14.661 éleveurs accompagnés dans la région de Guelmim-Oued Noun · Fonctionnaires de l’Habitat : Le dialogue social s’ouvre sur les salaires et les conditions de travail",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-24/fr.mp3",
+  "bytes": 735129,
+  "secs": 61.2
+ },
+ {
+  "date": "2026-12-24",
+  "lang": "ar",
+  "pub": "2026-12-24T06:21:28+00:00",
+  "title": "نشرة 24 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-24/ar.mp3",
+  "bytes": 450499,
+  "secs": 37.5
+ },
+ {
+  "date": "2026-12-24",
+  "lang": "en",
+  "pub": "2026-12-24T06:21:28+00:00",
+  "title": "Edition of 24 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-24/en.mp3",
+  "bytes": 341098,
+  "secs": 28.3
+ },
+ {
+  "date": "2026-12-24",
+  "lang": "es",
+  "pub": "2026-12-24T06:21:28+00:00",
+  "title": "Edición del 24 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-24/es.mp3",
+  "bytes": 346741,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-23",
   "lang": "ary",
   "pub": "2026-12-23T06:20:46+00:00",
