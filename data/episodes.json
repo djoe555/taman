@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-25",
+  "lang": "ary",
+  "pub": "2026-12-25T06:36:15+00:00",
+  "title": "نشرة 25 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-25/ary.mp3",
+  "bytes": 427616,
+  "secs": 35.6
+ },
+ {
+  "date": "2026-12-25",
+  "lang": "fr",
+  "pub": "2026-12-25T06:36:15+00:00",
+  "title": "Édition du 25 décembre 2026",
+  "desc": "Le temps qu'il fera ce vendredi 25 décembre 2026 · ONDA : plus de 129.000 passagers à l'aéroport de Ouarzazate à fin novembre · Dakhla : interdiction de la récolte des produits conchylicoles dans la zone de Tiniguir 1",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-25/fr.mp3",
+  "bytes": 716948,
+  "secs": 59.7
+ },
+ {
+  "date": "2026-12-25",
+  "lang": "ar",
+  "pub": "2026-12-25T06:36:15+00:00",
+  "title": "نشرة 25 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-25/ar.mp3",
+  "bytes": 445484,
+  "secs": 37.1
+ },
+ {
+  "date": "2026-12-25",
+  "lang": "en",
+  "pub": "2026-12-25T06:36:15+00:00",
+  "title": "Edition of 25 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-25/en.mp3",
+  "bytes": 341098,
+  "secs": 28.3
+ },
+ {
+  "date": "2026-12-25",
+  "lang": "es",
+  "pub": "2026-12-25T06:36:15+00:00",
+  "title": "Edición del 25 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-25/es.mp3",
+  "bytes": 343919,
+  "secs": 28.6
+ },
+ {
   "date": "2026-12-24",
   "lang": "ary",
   "pub": "2026-12-24T06:21:28+00:00",

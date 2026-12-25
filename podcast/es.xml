@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>Edición del 25 de diciembre de 2026</title>
+   <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
+   <pubDate>Fri, 25 Dec 2026 06:36:15 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-25-es</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-25/es.mp3" length="343919" type="audio/mpeg"/>
+   <itunes:duration>28</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Edición del 24 de diciembre de 2026</title>
    <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
    <pubDate>Thu, 24 Dec 2026 06:21:28 +0000</pubDate>

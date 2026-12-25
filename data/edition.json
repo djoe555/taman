@@ -1,6 +1,6 @@
 {
- "date": "2026-12-24",
- "generated_at": "2026-12-24T06:21:28+00:00",
+ "date": "2026-12-25",
+ "generated_at": "2026-12-25T06:36:15+00:00",
  "prices": {
   "sample": true,
   "date": "2026-12-06",
@@ -73,22 +73,22 @@
    [
     "EUR",
     11.01,
-    -0.04
+    0.0
    ],
    [
     "USD",
-    10.32,
-    -0.01
+    10.29,
+    -0.03
    ],
    [
     "GBP",
     13.16,
-    -0.04
+    0.0
    ],
    [
     "SAR",
-    2.75,
-    0.0
+    2.74,
+    -0.01
    ]
   ]
  },
@@ -98,17 +98,10 @@
    "ar": "الدار البيضاء",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 0,
-     "tmax": 18,
-     "tmin": 9,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
      "code": 1,
-     "tmax": 21,
-     "tmin": 10,
+     "tmax": 20,
+     "tmin": 9,
      "rain": 0
     },
     {
@@ -116,6 +109,13 @@
      "code": 45,
      "tmax": 19,
      "tmin": 8,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 45,
+     "tmax": 18,
+     "tmin": 9,
      "rain": 0
     }
    ]
@@ -125,21 +125,21 @@
    "ar": "الرباط",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 0,
-     "tmax": 19,
-     "tmin": 9,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
-     "code": 1,
-     "tmax": 20,
+     "code": 45,
+     "tmax": 19,
      "tmin": 8,
      "rain": 0
     },
     {
      "date": "2026-12-26",
+     "code": 45,
+     "tmax": 18,
+     "tmin": 8,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
      "code": 45,
      "tmax": 18,
      "tmin": 7,
@@ -152,22 +152,22 @@
    "ar": "مراكش",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 45,
-     "tmax": 22,
-     "tmin": 7,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
      "code": 1,
      "tmax": 21,
-     "tmin": 8,
+     "tmin": 7,
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "code": 45,
+     "tmax": 20,
+     "tmin": 4,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 1,
      "tmax": 20,
      "tmin": 5,
      "rain": 0
@@ -179,15 +179,8 @@
    "ar": "فاس",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 0,
-     "tmax": 16,
-     "tmin": 6,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
-     "code": 45,
+     "code": 1,
      "tmax": 17,
      "tmin": 5,
      "rain": 0
@@ -195,7 +188,14 @@
     {
      "date": "2026-12-26",
      "code": 45,
-     "tmax": 17,
+     "tmax": 18,
+     "tmin": 3,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 1,
+     "tmax": 18,
      "tmin": 4,
      "rain": 0
     }
@@ -206,15 +206,8 @@
    "ar": "طنجة",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 2,
-     "tmax": 17,
-     "tmin": 14,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
-     "code": 1,
+     "code": 2,
      "tmax": 18,
      "tmin": 13,
      "rain": 0
@@ -222,8 +215,15 @@
     {
      "date": "2026-12-26",
      "code": 1,
-     "tmax": 19,
+     "tmax": 18,
      "tmin": 9,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 2,
+     "tmax": 17,
+     "tmin": 8,
      "rain": 0
     }
    ]
@@ -233,24 +233,24 @@
    "ar": "أكادير",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 2,
-     "tmax": 25,
+     "date": "2026-12-25",
+     "code": 0,
+     "tmax": 24,
      "tmin": 14,
      "rain": 0
     },
     {
-     "date": "2026-12-25",
+     "date": "2026-12-26",
      "code": 0,
-     "tmax": 24,
-     "tmin": 13,
+     "tmax": 20,
+     "tmin": 10,
      "rain": 0
     },
     {
-     "date": "2026-12-26",
-     "code": 1,
-     "tmax": 20,
-     "tmin": 10,
+     "date": "2026-12-27",
+     "code": 2,
+     "tmax": 19,
+     "tmin": 9,
      "rain": 0
     }
    ]
@@ -260,23 +260,23 @@
    "ar": "وجدة",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 2,
-     "tmax": 14,
-     "tmin": 2,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
-     "code": 0,
-     "tmax": 15,
-     "tmin": 3,
+     "code": 1,
+     "tmax": 16,
+     "tmin": 2,
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "code": 0,
-     "tmax": 19,
+     "tmax": 20,
+     "tmin": 3,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 2,
+     "tmax": 20,
      "tmin": 4,
      "rain": 0
     }
@@ -287,24 +287,24 @@
    "ar": "الرشيدية",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 3,
-     "tmax": 13,
-     "tmin": 5,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
      "code": 0,
      "tmax": 14,
-     "tmin": 4,
+     "tmin": 3,
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "code": 0,
-     "tmax": 18,
+     "tmax": 20,
      "tmin": 4,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 0,
+     "tmax": 20,
+     "tmin": 8,
      "rain": 0
     }
    ]
@@ -314,24 +314,24 @@
    "ar": "العيون",
    "days": [
     {
-     "date": "2026-12-24",
-     "code": 3,
-     "tmax": 26,
-     "tmin": 14,
-     "rain": 0
-    },
-    {
      "date": "2026-12-25",
      "code": 0,
-     "tmax": 22,
+     "tmax": 23,
      "tmin": 14,
      "rain": 0
     },
     {
      "date": "2026-12-26",
      "code": 0,
-     "tmax": 21,
-     "tmin": 11,
+     "tmax": 22,
+     "tmin": 12,
+     "rain": 0
+    },
+    {
+     "date": "2026-12-27",
+     "code": 2,
+     "tmax": 22,
+     "tmin": 13,
      "rain": 0
     }
    ]
@@ -339,35 +339,35 @@
  ],
  "prayer": {
   "Casablanca": {
-   "Fajr": "05:58",
-   "Sunrise": "07:32",
-   "Dhuhr": "12:35",
+   "Fajr": "05:59",
+   "Sunrise": "07:33",
+   "Dhuhr": "12:36",
    "Asr": "15:10",
    "Maghrib": "17:33",
-   "Isha": "18:52"
+   "Isha": "18:53"
   },
   "Rabat": {
    "Fajr": "05:56",
-   "Sunrise": "07:30",
+   "Sunrise": "07:31",
    "Dhuhr": "12:32",
    "Asr": "15:06",
    "Maghrib": "17:29",
-   "Isha": "18:48"
+   "Isha": "18:49"
   },
   "Marrakech": {
    "Fajr": "05:57",
    "Sunrise": "07:29",
    "Dhuhr": "12:37",
    "Asr": "15:16",
-   "Maghrib": "17:39",
-   "Isha": "18:56"
+   "Maghrib": "17:40",
+   "Isha": "18:57"
   },
   "Fès": {
-   "Fajr": "05:48",
+   "Fajr": "05:49",
    "Sunrise": "07:23",
    "Dhuhr": "12:25",
-   "Asr": "14:58",
-   "Maghrib": "17:21",
+   "Asr": "14:59",
+   "Maghrib": "17:22",
    "Isha": "18:41"
   },
   "Tanger": {
@@ -376,38 +376,38 @@
    "Dhuhr": "12:28",
    "Asr": "14:57",
    "Maghrib": "17:20",
-   "Isha": "18:41"
+   "Isha": "18:42"
   },
   "Agadir": {
    "Fajr": "06:02",
-   "Sunrise": "07:32",
+   "Sunrise": "07:33",
    "Dhuhr": "12:43",
-   "Asr": "15:25",
+   "Asr": "15:26",
    "Maghrib": "17:49",
    "Isha": "19:05"
   },
   "Oujda": {
    "Fajr": "05:37",
-   "Sunrise": "07:12",
-   "Dhuhr": "12:12",
-   "Asr": "14:44",
-   "Maghrib": "17:07",
+   "Sunrise": "07:13",
+   "Dhuhr": "12:13",
+   "Asr": "14:45",
+   "Maghrib": "17:08",
    "Isha": "18:28"
   },
   "Errachidia": {
-   "Fajr": "05:43",
-   "Sunrise": "07:15",
-   "Dhuhr": "12:22",
+   "Fajr": "05:44",
+   "Sunrise": "07:16",
+   "Dhuhr": "12:23",
    "Asr": "15:01",
-   "Maghrib": "17:24",
+   "Maghrib": "17:25",
    "Isha": "18:42"
   },
   "Laâyoune": {
-   "Fajr": "05:57",
-   "Sunrise": "07:29",
+   "Fajr": "05:58",
+   "Sunrise": "07:30",
    "Dhuhr": "12:37",
-   "Asr": "15:16",
-   "Maghrib": "17:39",
+   "Asr": "15:17",
+   "Maghrib": "17:40",
    "Isha": "18:57"
   }
  },
@@ -415,116 +415,116 @@
   "ary": [],
   "fr": [
    {
-    "title": "Covid-19 : l’OMS assure que les vaccins actuels continuent de protéger contre les formes graves",
+    "title": "Le temps qu'il fera ce vendredi 25 décembre 2026",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/501674-covid-19-loms-assure-que-les-vaccins-actuels-continuent-de-proteger-contre-les-formes-graves.html",
+    "url": "https://fr.hespress.com/501095-__trashed-97.html",
     "cat": "maroc",
-    "time": "2026-12-24T04:11:13+00:00"
+    "time": "2026-12-25T06:18:39+00:00"
    },
    {
-    "title": "Reconstitution du cheptel : 14.661 éleveurs accompagnés dans la région de Guelmim-Oued Noun",
+    "title": "ONDA : plus de 129.000 passagers à l'aéroport de Ouarzazate à fin novembre",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/501673-reconstitution-du-cheptel-14-661-eleveurs-accompagnes-dans-la-region-de-guelmim-oued-noun.html",
+    "url": "https://fr.hespress.com/501787-onda-plus-de-129-000-passagers-a-laeroport-de-ouarzazate-a-fin-novembre.html",
     "cat": "maroc",
-    "time": "2026-12-24T02:54:59+00:00"
+    "time": "2026-12-25T04:11:16+00:00"
    },
    {
-    "title": "Fonctionnaires de l’Habitat : Le dialogue social s’ouvre sur les salaires et les conditions de travail",
+    "title": "Dakhla : interdiction de la récolte des produits conchylicoles dans la zone de Tiniguir 1",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/501631-fonctionnaires-de-lhabitat-le-dialogue-social-souvre-sur-les-salaires-et-les-conditions-de-travail.html",
+    "url": "https://fr.hespress.com/501774-dakhla-interdiction-de-la-recolte-des-produits-conchylicoles-dans-la-zone-de-tiniguir-1.html",
     "cat": "maroc",
-    "time": "2026-12-24T01:08:39+00:00"
+    "time": "2026-12-25T02:54:18+00:00"
    },
    {
-    "title": "Transformation numérique : Le gouvernement dévoile sa stratégie pour sécuriser les données des Marocains",
+    "title": "TGR : les collectivités territoriales affichent un excédent global de 7,52 MMDH",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/501593-transformation-numerique-le-gouvernement-devoile-sa-strategie-pour-securiser-les-donnees-des-marocains.html",
+    "url": "https://fr.hespress.com/501763-tgr-les-collectivites-territoriales-affichent-un-excedent-global-de-752-mmdh.html",
     "cat": "maroc",
-    "time": "2026-12-24T00:12:06+00:00"
+    "time": "2026-12-25T01:08:36+00:00"
    },
    {
-    "title": "AMO : l’avance de frais à l’hôpital public pourrait disparaître",
-    "summary": "",
-    "src": "Le Desk",
-    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUEEtcGc4WTJ5Z0ExNzFaSGh6SkEwQTJ4TXRveHMzSVJ5OGVRd3UxaDBiN00yQjhmUzBabVRpcGpjZVpDSmQ5SlR3YzZqcjdmUWhZbG5Uamp0N3NoOG5OeEpmSGJWVFlIWlhOeFFkVk1rMGpvSWFpRUk2dnB0cFJUTGc0RHA5dC02Y1hJZHk1YzhUMzQ?oc=5",
-    "cat": "maroc",
-    "time": "2026-12-24T00:04:00+00:00"
-   },
-   {
-    "title": "Droits de douane: les Etats-Unis et la Chine prolongent la trêve jusqu'à juillet prochain",
+    "title": "Blé : la récolte attendue en hausse de 114%, les importations en baisse de 44%",
     "summary": "",
     "src": "Hespress FR",
-    "url": "https://fr.hespress.com/501663-droits-de-douane-les-etats-unis-et-la-chine-prolongent-la-treve-jusqua-juillet-prochain.html",
+    "url": "https://fr.hespress.com/500498-ble-la-recolte-attendue-en-hausse-de-114-les-importations-en-baisse-de-44.html",
     "cat": "maroc",
-    "time": "2026-12-23T23:52:24+00:00"
+    "time": "2026-12-25T00:30:11+00:00"
    },
    {
-    "title": "Les pronos hippiques du samedi 26 décembre 2026",
+    "title": "ONP : baisse de 14% des débarquements de pêche au port de Nador",
     "summary": "",
-    "src": "RMC Sport",
-    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeENvQzlmQ09wc1d0akFLTkl6bGMyTXN0U05YN25XX1I3NUpXM2h1TG9IRk9QeUFmUEdselRmQUMwSGlkd2tWOFlYU0RtZHgyb1NlVi1wNEN5MU5pVk9xSF9uWDBMc0xqMmM1N1M3SjVGZEdvV1k3N3RiQXhMUkNuUUNvVlVjdmJ0cjdwSXlKRFBRUV81WklmNWoyMlgtODlUUU4zU3hYNlR2aWhPN3Nn?oc=5",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/501756-onp-baisse-de-14-des-debarquements-de-peche-au-port-de-nador-2.html",
     "cat": "maroc",
-    "time": "2026-12-23T23:27:46+00:00"
+    "time": "2026-12-24T23:50:04+00:00"
    },
    {
-    "title": "Raja-Wydad : dans la tête des joueurs, la bataille avant la bataille",
-    "summary": "",
-    "src": "SNRTnews",
-    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPenJBVVFRZmF4a250a0FfTUFJRFhzSXBjdU1xT1dmbENxUzlCUVI5NjJzZFd0YTByd0tMYVA0TmNIQ0t6V19XNzZzV29DR0hOV3hmQy13N182Q1h2RXdVR09Da1gzb0ptM3NBSG5xLUhEMFVJS2lLTjNHb0J0SXFwRTNjUUROTmN4MVFNeFo3emdGSDVkZnhNMk5sbnljU2owOUNtb09OUQ?oc=5",
-    "cat": "sport",
-    "time": "2026-12-23T23:01:00+00:00"
-   },
-   {
-    "title": "Luis Enrique, à propos des critiques de Mourinho sur",
+    "title": "El Harrar : « Le décès de Hilal El Firdoussi est tombé sur",
     "summary": "",
     "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE13TmZWbzlKODZlczBHWlFzN3VyYW9BdTAxOW41SFFJaW9Xb19EdnJCYWhFc3ZsUDBDMktsd1BzeXB0eUJKaC1jTVZpeWRabWt1WHV0VzRORXJkUk5KLVhlOHhkUFRBelpKa0I4N21R?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5RbGJZZmU1UExGTTFoSVViUDBGVU9MdERla2ItdXZZRWNtR3RVd3RoODRsOUVvRFk5YjN3UENqMW5HOWd2dk5VanlSY20ydnJ3cl82SHpOcHZoRE1SZHJURUlCLVk5ZmhHVFYtV2hR?oc=5",
     "cat": "sport",
-    "time": "2026-12-23T22:52:00+00:00"
+    "time": "2026-12-24T23:48:00+00:00"
    },
    {
-    "title": "Botola Pro D1 « Inwi »: Résultats et suite du programme de la 11e journée",
+    "title": "\"Jeudis des Andalousies\" à Rabat: Le patrimoine musical andalou mis à l’honneur",
     "summary": "",
-    "src": "mapsport.ma",
-    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTkdrYTlQN3dNRW1NUW1uQVlGT1AxLWZJUkRqeHhNd3JFd1lnZ3NTaXRPajFHWXhVN2t2YW5Qa2RJOXJJaWRZay1udDExUGpYSFU0YjZVSEFBNk5vdWtYT20xNEMtYURieUlray15dFZ5VlpzWlVTamtRdVlZMTF6RVpmX1Q3c2Q4d2xtS05CRXJ2VmZ1YU5BZVJ6eExLRVY5T0dOLQ?oc=5",
-    "cat": "sport",
-    "time": "2026-12-23T22:51:44+00:00"
+    "src": "MAP Express",
+    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNZnE0UVBZZ05WMmxpUWZjbnlKck9VZ01jVVMwSno2dVYwNzVkMFNrVHNpcjdfOV9mSFBzUGJZT1NsVjY3cG9LRUk1enp3bkJWaHF5U2M3YzZLLXBtUVlycWtzYmxwd1Zxc192cjRxV0N4aWM2bmRFV3dEUzJhTUpOVjV6QnRJbGpyckFFekl1Q1pjMkJmUDBFNUZHeVJEVWZJSmFNbU9fMmdoLVhTSk1qblV6cDl4MDQ1ODJN?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-24T23:43:10+00:00"
    },
    {
-    "title": "Botola Pro D1 « Inwi » (11e journée): Classement provisoire",
+    "title": "Trump n'opposera pas son veto à la loi de restriction des exportations de puces",
     "summary": "",
-    "src": "mapsport.ma",
-    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORTJVbHBWb2dpbFRYVUx2LU9jUkExbmlfU2lYMEFRblpON3dleTJiV2k0SWNCT1NRN1pfUHpHZFcxeDFjcU5BTFA3Sm1lSHRqT2xfRzZLbno5RDBFRmhPdkE2Qml4blpEUVZGWllLREd1V2RwLTRBdnFFY1dzZXBGa2puazBCb3NXNDVleQ?oc=5",
-    "cat": "sport",
-    "time": "2026-12-23T22:51:43+00:00"
+    "src": "France 24",
+    "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQUlZ3cjdpMHl6U1ItNTJOX2VlN284NFlaSEVqdWUxU01adXl4QmU3dUtvNkV5MEZhTEsySnY5bnBXZTJ0d2FlUER4SGRSVnJfb0JYR3F3LUFCcXd4SWxnWmw1Q3hXSVFrUENaMDByZ29Gci1mVVZTNUxRM2lQRElPeW9XNGVrYWhyREtHcEZaMVVlaGpZMDUyNDE4VFZ1VS1LZ0RJaGtobTJ4UWdsSktwRnFNNFVqNDc0UEdGclhJYWU5TGctWGlFalFkU0F2UEttcmV3?oc=5",
+    "cat": "maroc",
+    "time": "2026-12-24T23:39:00+00:00"
    },
    {
-    "title": "El Karma après la victoire face au MCO : « Concilier",
+    "title": "El Erqi : « Le Raja tombe malade mais ne meurt pas, et j'espère que cette victoire sera le point de départ »",
     "summary": "",
     "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9TdnF0NE55eVR6cFhRaURNbHJQdi1CcnlISTB4UFlUMllMQ2xuM3NrZXRIeEtyV3huSEc3Qm5Nb2pGN29oUnBzVlhOU2xYenRfeGZBc0lwbFBSR1E2UG5OZzNEODNSeFV1MlpDLWVR?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSlByVUxENU15b21BZFQ0Wmd3SkhXRVV1RV92TGlmRmZHTlpFVFpPSUlrMTNyNUZQTnZtU05oaE5DTWdmczhrQ3pzTFpfOEtxbHYyY3g1UzBlUERibHQzZFpoQzB6aUJHakVycUN3?oc=5",
     "cat": "sport",
-    "time": "2026-12-23T22:45:00+00:00"
+    "time": "2026-12-24T23:32:00+00:00"
    },
    {
-    "title": "Hilal Ferdaoussi décède dans un accident de la route",
+    "title": "Raphinha : « Je rêve de remporter la Ligue des champions et",
     "summary": "",
-    "src": "RADIOMARS",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5dzNFQUUwS1M4dV8xTmkwZm05S240R0tyMFBIem0zQThLMGtucF9jM081MUVFRHVyX19yTElmZ19yNC12RFE?oc=5",
-    "cat": "maroc",
-    "time": "2026-12-23T22:44:56+00:00"
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5QQWdFdGRkZHRvM3lBMEVmNHRNSkZib2c2WVNoVnd6ckZ4QmN0VVMzMU80UHU3Tnhpd2VzY2o0c3RKOEJMOTlCV2ZVRkUyMGo1bFpyX3JXaHlURXhDMzFoSjhHcHFiRkZBVUdFSUFn?oc=5",
+    "cat": "sport",
+    "time": "2026-12-24T23:31:00+00:00"
    },
    {
-    "title": "Botola Pro Inwi : l’AS FAR s’impose à dix contre Amal Tiznit",
+    "title": "Canada : de fortes rafales de vent privent plus de 55.000 foyers d’électricité au Québec",
     "summary": "",
-    "src": "RADIOMARS",
-    "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE5MbFpGUkhpYU5jRzl2LXcwYmREN2g0RzYwSXhJeGdIYURqeGRDb1lmZWI3c01JcXlQckpzaUdzekQ5a1Rxcnc?oc=5",
+    "src": "La Releve.ma",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFBwek9lR1FKekNMc1NPQWRTcmNBOTlIU01IaXZUX0h6OW5DRzVjX01OUEpZb0Izc2JTUUgxWl9YRlE?oc=5",
     "cat": "maroc",
-    "time": "2026-12-23T22:39:24+00:00"
+    "time": "2026-12-24T23:30:52+00:00"
+   },
+   {
+    "title": "Benjenane : « Ce que nous avons vécu la nuit du derby a été",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1GSm9wV2RlenhsM1Z5R2VNQWRoQWNFbi1hMnpNR3BTTjM4bnRkVF9xbTlHTTJ1V2prRmlNajFUcUFfeVZ2Y0VtWHdZckUxVG0zYUFXTkQ0VVFMRUh1a3FsOS1nLTRuYzRnM2lDRFhB?oc=5",
+    "cat": "sport",
+    "time": "2026-12-24T22:45:00+00:00"
+   },
+   {
+    "title": "BTP, agroalimentaire, machines : Rome lorgne le Royaume",
+    "summary": "",
+    "src": "Hespress FR",
+    "url": "https://fr.hespress.com/501771-btp-agroalimentaire-machines-rome-lorgne-le-royaume.html",
+    "cat": "maroc",
+    "time": "2026-12-24T22:32:59+00:00"
    }
   ],
   "ar": [],
@@ -532,31 +532,31 @@
   "es": []
  },
  "scripts": {
-  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 24 دجنبر 2026.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 11 درهم و 1 سنتيم.\n\nالطقس: 18 درجة فالدار البيضاء، و 22 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:33.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
-  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 24 décembre 2026.\n\nSelon Hespress FR : Covid-19 : l’OMS assure que les vaccins actuels continuent de protéger contre les formes graves.\n\nSelon Hespress FR : Reconstitution du cheptel : 14.661 éleveurs accompagnés dans la région de Guelmim-Oued Noun.\n\nSelon Hespress FR : Fonctionnaires de l’Habitat : Le dialogue social s’ouvre sur les salaires et les conditions de travail.\n\nSelon Hespress FR : Transformation numérique : Le gouvernement dévoile sa stratégie pour sécuriser les données des Marocains.\n\nSelon Le Desk : AMO : l’avance de frais à l’hôpital public pourrait disparaître.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 11 dirhams 1.\n\nMétéo : 18 degrés à Casablanca, 22 à Marrakech.\n\nLe maghreb est à 17:33 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
-  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 24 دجنبر 2026.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 11 درهم و1 سنتيما.\n\nالطقس: 18 درجة في الدار البيضاء، و22 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:33.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
-  "en": "Good morning and welcome to Taman. It is 24 December 2026.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 11 dirhams 1.\n\nWeather: 18 degrees in Casablanca, 22 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:33.\n\nHave a good day, see you tomorrow on Taman.",
-  "es": "Buenos días y bienvenidos a Taman. Hoy es 24 de diciembre de 2026.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 11 dírhams con 1.\n\nEl tiempo: 18 grados en Casablanca, 22 en Marrakech.\n\nEl magrib en Casablanca es a las 17:33.\n\nQue tengas un buen día, hasta mañana en Taman."
+  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 25 دجنبر 2026.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 11 درهم و 1 سنتيم.\n\nالطقس: 20 درجة فالدار البيضاء، و 21 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:33.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
+  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 25 décembre 2026.\n\nSelon Hespress FR : Le temps qu'il fera ce vendredi 25 décembre 2026.\n\nSelon Hespress FR : ONDA : plus de 129.000 passagers à l'aéroport de Ouarzazate à fin novembre.\n\nSelon Hespress FR : Dakhla : interdiction de la récolte des produits conchylicoles dans la zone de Tiniguir 1.\n\nSelon Hespress FR : TGR : les collectivités territoriales affichent un excédent global de 7,52 MMDH.\n\nSelon Hespress FR : Blé : la récolte attendue en hausse de 114%, les importations en baisse de 44%.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 11 dirhams 1.\n\nMétéo : 20 degrés à Casablanca, 21 à Marrakech.\n\nLe maghreb est à 17:33 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
+  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 25 دجنبر 2026.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 11 درهم و1 سنتيما.\n\nالطقس: 20 درجة في الدار البيضاء، و21 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:33.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
+  "en": "Good morning and welcome to Taman. It is 25 December 2026.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 11 dirhams 1.\n\nWeather: 20 degrees in Casablanca, 21 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:33.\n\nHave a good day, see you tomorrow on Taman.",
+  "es": "Buenos días y bienvenidos a Taman. Hoy es 25 de diciembre de 2026.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 11 dírhams con 1.\n\nEl tiempo: 20 grados en Casablanca, 21 en Marrakech.\n\nEl magrib en Casablanca es a las 17:33.\n\nQue tengas un buen día, hasta mañana en Taman."
  },
  "audio": {
   "ary": {
    "file": "audio/ary.mp3",
-   "secs": 36.0,
-   "bytes": 433258,
+   "secs": 35.6,
+   "bytes": 427616,
    "engine": "edge",
    "voice": "Jamal"
   },
   "fr": {
    "file": "audio/fr.mp3",
-   "secs": 61.2,
-   "bytes": 735129,
+   "secs": 59.7,
+   "bytes": 716948,
    "engine": "edge",
    "voice": "Henri"
   },
   "ar": {
    "file": "audio/ar.mp3",
-   "secs": 37.5,
-   "bytes": 450499,
+   "secs": 37.1,
+   "bytes": 445484,
    "engine": "edge",
    "voice": "Mouna"
   },
@@ -569,8 +569,8 @@
   },
   "es": {
    "file": "audio/es.mp3",
-   "secs": 28.8,
-   "bytes": 346741,
+   "secs": 28.6,
+   "bytes": 343919,
    "engine": "edge",
    "voice": "Álvaro"
   }
