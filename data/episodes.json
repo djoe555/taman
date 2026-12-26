@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-26",
+  "lang": "ary",
+  "pub": "2026-12-26T06:11:33+00:00",
+  "title": "نشرة 26 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-26/ary.mp3",
+  "bytes": 423541,
+  "secs": 35.2
+ },
+ {
+  "date": "2026-12-26",
+  "lang": "fr",
+  "pub": "2026-12-26T06:11:33+00:00",
+  "title": "Édition du 26 décembre 2026",
+  "desc": "Les Russes voyagent moins pour affaires à l’étranger, mais beaucoup plus au Maroc · Bourse de Casablanca : une semaine en baisse · Mercato hivernal : la LNFP autorise 6 clubs à recruter sans restriction et en interdit 4 autres",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-26/fr.mp3",
+  "bytes": 678078,
+  "secs": 56.4
+ },
+ {
+  "date": "2026-12-26",
+  "lang": "ar",
+  "pub": "2026-12-26T06:11:33+00:00",
+  "title": "نشرة 26 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-26/ar.mp3",
+  "bytes": 440468,
+  "secs": 36.6
+ },
+ {
+  "date": "2026-12-26",
+  "lang": "en",
+  "pub": "2026-12-26T06:11:33+00:00",
+  "title": "Edition of 26 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-26/en.mp3",
+  "bytes": 337023,
+  "secs": 28.0
+ },
+ {
+  "date": "2026-12-26",
+  "lang": "es",
+  "pub": "2026-12-26T06:11:33+00:00",
+  "title": "Edición del 26 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-26/es.mp3",
+  "bytes": 343919,
+  "secs": 28.6
+ },
+ {
   "date": "2026-12-25",
   "lang": "ary",
   "pub": "2026-12-25T06:36:15+00:00",
