@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-27",
+  "lang": "ary",
+  "pub": "2026-12-27T06:12:51+00:00",
+  "title": "نشرة 27 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-27/ary.mp3",
+  "bytes": 424481,
+  "secs": 35.3
+ },
+ {
+  "date": "2026-12-27",
+  "lang": "fr",
+  "pub": "2026-12-27T06:12:51+00:00",
+  "title": "Édition du 27 décembre 2026",
+  "desc": "Un coiffeur se fait saisir 18 000 euros avant son départ pour le Maroc et n'a plus cinq euros pour le tram · Le temps qu'il fera ce dimanche 27 décembre 2026 · De nombreux avions militaires américains déployés près de Cuba",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-27/fr.mp3",
+  "bytes": 692497,
+  "secs": 57.6
+ },
+ {
+  "date": "2026-12-27",
+  "lang": "ar",
+  "pub": "2026-12-27T06:12:51+00:00",
+  "title": "نشرة 27 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-27/ar.mp3",
+  "bytes": 442349,
+  "secs": 36.8
+ },
+ {
+  "date": "2026-12-27",
+  "lang": "en",
+  "pub": "2026-12-27T06:12:51+00:00",
+  "title": "Edition of 27 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-27/en.mp3",
+  "bytes": 339531,
+  "secs": 28.2
+ },
+ {
+  "date": "2026-12-27",
+  "lang": "es",
+  "pub": "2026-12-27T06:12:51+00:00",
+  "title": "Edición del 27 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-27/es.mp3",
+  "bytes": 343293,
+  "secs": 28.5
+ },
+ {
   "date": "2026-12-26",
   "lang": "ary",
   "pub": "2026-12-26T06:11:33+00:00",
