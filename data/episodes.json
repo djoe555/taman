@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-28",
+  "lang": "ary",
+  "pub": "2026-12-28T06:27:19+00:00",
+  "title": "نشرة 28 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-28/ary.mp3",
+  "bytes": 435453,
+  "secs": 36.2
+ },
+ {
+  "date": "2026-12-28",
+  "lang": "fr",
+  "pub": "2026-12-28T06:27:19+00:00",
+  "title": "Édition du 28 décembre 2026",
+  "desc": "Le temps qu'il fera ce lundi 28 décembre 2026 · Une synagogue à l’aéroport de Marrakech ? · Tourisme : les voyageurs font davantage confiance à leurs pairs qu'à la promotion officielle",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-28/fr.mp3",
+  "bytes": 662718,
+  "secs": 55.2
+ },
+ {
+  "date": "2026-12-28",
+  "lang": "ar",
+  "pub": "2026-12-28T06:27:19+00:00",
+  "title": "نشرة 28 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-28/ar.mp3",
+  "bytes": 448932,
+  "secs": 37.3
+ },
+ {
+  "date": "2026-12-28",
+  "lang": "en",
+  "pub": "2026-12-28T06:27:19+00:00",
+  "title": "Edition of 28 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-28/en.mp3",
+  "bytes": 342039,
+  "secs": 28.4
+ },
+ {
+  "date": "2026-12-28",
+  "lang": "es",
+  "pub": "2026-12-28T06:27:19+00:00",
+  "title": "Edición del 28 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-28/es.mp3",
+  "bytes": 346427,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-27",
   "lang": "ary",
   "pub": "2026-12-27T06:12:51+00:00",
