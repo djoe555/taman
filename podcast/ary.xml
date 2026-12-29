@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>نشرة 29 دجنبر 2026</title>
+   <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
+   <pubDate>Tue, 29 Dec 2026 06:51:16 +0000</pubDate>
+   <guid isPermaLink="false">taman-2026-12-29-ary</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2026-12-29/ary.mp3" length="429810" type="audio/mpeg"/>
+   <itunes:duration>35</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>نشرة 28 دجنبر 2026</title>
    <description>كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.</description>
    <pubDate>Mon, 28 Dec 2026 06:27:19 +0000</pubDate>

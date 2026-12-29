@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-29",
+  "lang": "ary",
+  "pub": "2026-12-29T06:51:16+00:00",
+  "title": "نشرة 29 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-29/ary.mp3",
+  "bytes": 429810,
+  "secs": 35.8
+ },
+ {
+  "date": "2026-12-29",
+  "lang": "fr",
+  "pub": "2026-12-29T06:51:16+00:00",
+  "title": "Édition du 29 décembre 2026",
+  "desc": "Le temps qu'il fera ce mardi 29 décembre 2026 · CAN 2027 : Motsepe reste confiant malgré les retards de travaux au Kenya, en Ouganda et en Tanzanie · Belgique : la Wallonie-Bruxelles touchée par un \"incident majeur\" de cybersécurité",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-29/fr.mp3",
+  "bytes": 735129,
+  "secs": 61.2
+ },
+ {
+  "date": "2026-12-29",
+  "lang": "ar",
+  "pub": "2026-12-29T06:51:16+00:00",
+  "title": "نشرة 29 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-29/ar.mp3",
+  "bytes": 445170,
+  "secs": 37.0
+ },
+ {
+  "date": "2026-12-29",
+  "lang": "en",
+  "pub": "2026-12-29T06:51:16+00:00",
+  "title": "Edition of 29 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-29/en.mp3",
+  "bytes": 341098,
+  "secs": 28.4
+ },
+ {
+  "date": "2026-12-29",
+  "lang": "es",
+  "pub": "2026-12-29T06:51:16+00:00",
+  "title": "Edición del 29 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-29/es.mp3",
+  "bytes": 349248,
+  "secs": 29.0
+ },
+ {
   "date": "2026-12-28",
   "lang": "ary",
   "pub": "2026-12-28T06:27:19+00:00",
