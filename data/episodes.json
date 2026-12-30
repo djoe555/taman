@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-30",
+  "lang": "ary",
+  "pub": "2026-12-30T06:21:20+00:00",
+  "title": "نشرة 30 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-30/ary.mp3",
+  "bytes": 423227,
+  "secs": 35.2
+ },
+ {
+  "date": "2026-12-30",
+  "lang": "fr",
+  "pub": "2026-12-30T06:21:20+00:00",
+  "title": "Édition du 30 décembre 2026",
+  "desc": "Le temps qu'il fera ce mercredi 30 décembre 2026 · En Belgique, une prime de 100 euros promise à un Marocain pour qu'il accepte de partir, selon une députée · Chambre des conseillers : Approbation de deux projets de loi relatifs au domaine militaire",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-30/fr.mp3",
+  "bytes": 727919,
+  "secs": 60.6
+ },
+ {
+  "date": "2026-12-30",
+  "lang": "ar",
+  "pub": "2026-12-30T06:21:20+00:00",
+  "title": "نشرة 30 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-30/ar.mp3",
+  "bytes": 438901,
+  "secs": 36.5
+ },
+ {
+  "date": "2026-12-30",
+  "lang": "en",
+  "pub": "2026-12-30T06:21:20+00:00",
+  "title": "Edition of 30 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-30/en.mp3",
+  "bytes": 342039,
+  "secs": 28.4
+ },
+ {
+  "date": "2026-12-30",
+  "lang": "es",
+  "pub": "2026-12-30T06:21:20+00:00",
+  "title": "Edición del 30 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-30/es.mp3",
+  "bytes": 347995,
+  "secs": 28.9
+ },
+ {
   "date": "2026-12-29",
   "lang": "ary",
   "pub": "2026-12-29T06:51:16+00:00",
