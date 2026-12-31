@@ -1,5 +1,55 @@
 [
  {
+  "date": "2026-12-31",
+  "lang": "ary",
+  "pub": "2026-12-31T06:23:45+00:00",
+  "title": "نشرة 31 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-31/ary.mp3",
+  "bytes": 433572,
+  "secs": 36.1
+ },
+ {
+  "date": "2026-12-31",
+  "lang": "fr",
+  "pub": "2026-12-31T06:23:45+00:00",
+  "title": "Édition du 31 décembre 2026",
+  "desc": "Le temps qu'il fera ce jeudi 31 décembre 2026 · En 2026, le commerce mondial a continué de progresser tout en mutant · Israël : Netanyahou refuse de quitter la résidence du Premier ministre",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-31/fr.mp3",
+  "bytes": 722277,
+  "secs": 60.1
+ },
+ {
+  "date": "2026-12-31",
+  "lang": "ar",
+  "pub": "2026-12-31T06:23:45+00:00",
+  "title": "نشرة 31 دجنبر 2026",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-31/ar.mp3",
+  "bytes": 448305,
+  "secs": 37.3
+ },
+ {
+  "date": "2026-12-31",
+  "lang": "en",
+  "pub": "2026-12-31T06:23:45+00:00",
+  "title": "Edition of 31 December 2026",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-31/en.mp3",
+  "bytes": 342979,
+  "secs": 28.5
+ },
+ {
+  "date": "2026-12-31",
+  "lang": "es",
+  "pub": "2026-12-31T06:23:45+00:00",
+  "title": "Edición del 31 de diciembre de 2026",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2026-12-31/es.mp3",
+  "bytes": 352383,
+  "secs": 29.3
+ },
+ {
   "date": "2026-12-30",
   "lang": "ary",
   "pub": "2026-12-30T06:21:20+00:00",
