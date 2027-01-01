@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>Edición del 1 de enero de 2027</title>
+   <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
+   <pubDate>Fri, 01 Jan 2027 06:24:02 +0000</pubDate>
+   <guid isPermaLink="false">taman-2027-01-01-es</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2027-01-01/es.mp3" length="346427" type="audio/mpeg"/>
+   <itunes:duration>28</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Edición del 31 de diciembre de 2026</title>
    <description>Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.</description>
    <pubDate>Thu, 31 Dec 2026 06:23:45 +0000</pubDate>

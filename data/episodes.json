@@ -1,5 +1,55 @@
 [
  {
+  "date": "2027-01-01",
+  "lang": "ary",
+  "pub": "2027-01-01T06:24:02+00:00",
+  "title": "نشرة 1 يناير 2027",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-01/ary.mp3",
+  "bytes": 432004,
+  "secs": 35.9
+ },
+ {
+  "date": "2027-01-01",
+  "lang": "fr",
+  "pub": "2027-01-01T06:24:02+00:00",
+  "title": "Édition du 1 janvier 2027",
+  "desc": "Le temps qu'il fera ce vendredi 1er janvier 2027 · Maroc : un déficit commercial de 413,41 MMDH à fin novembre · Semaine dans le vert pour la Bourse de Casablanca",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-01/fr.mp3",
+  "bytes": 694378,
+  "secs": 57.8
+ },
+ {
+  "date": "2027-01-01",
+  "lang": "ar",
+  "pub": "2027-01-01T06:24:02+00:00",
+  "title": "نشرة 1 يناير 2027",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-01/ar.mp3",
+  "bytes": 451439,
+  "secs": 37.6
+ },
+ {
+  "date": "2027-01-01",
+  "lang": "en",
+  "pub": "2027-01-01T06:24:02+00:00",
+  "title": "Edition of 1 January 2027",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-01/en.mp3",
+  "bytes": 337023,
+  "secs": 28.0
+ },
+ {
+  "date": "2027-01-01",
+  "lang": "es",
+  "pub": "2027-01-01T06:24:02+00:00",
+  "title": "Edición del 1 de enero de 2027",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-01/es.mp3",
+  "bytes": 346427,
+  "secs": 28.8
+ },
+ {
   "date": "2026-12-31",
   "lang": "ary",
   "pub": "2026-12-31T06:23:45+00:00",

@@ -14,6 +14,15 @@
   <itunes:type>episodic</itunes:type>
   
   <item>
+   <title>Édition du 1 janvier 2027</title>
+   <description>Le temps qu'il fera ce vendredi 1er janvier 2027 · Maroc : un déficit commercial de 413,41 MMDH à fin novembre · Semaine dans le vert pour la Bourse de Casablanca</description>
+   <pubDate>Fri, 01 Jan 2027 06:24:02 +0000</pubDate>
+   <guid isPermaLink="false">taman-2027-01-01-fr</guid>
+   <enclosure url="https://github.com/djoe555/taman/releases/download/edition-2027-01-01/fr.mp3" length="694378" type="audio/mpeg"/>
+   <itunes:duration>57</itunes:duration>
+   <itunes:explicit>false</itunes:explicit>
+  </item>
+  <item>
    <title>Édition du 31 décembre 2026</title>
    <description>Le temps qu'il fera ce jeudi 31 décembre 2026 · En 2026, le commerce mondial a continué de progresser tout en mutant · Israël : Netanyahou refuse de quitter la résidence du Premier ministre</description>
    <pubDate>Thu, 31 Dec 2026 06:23:45 +0000</pubDate>
