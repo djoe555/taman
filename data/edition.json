@@ -1,6 +1,6 @@
 {
- "date": "2027-01-01",
- "generated_at": "2027-01-01T06:24:02+00:00",
+ "date": "2027-01-02",
+ "generated_at": "2027-01-02T06:12:35+00:00",
  "prices": {
   "sample": true,
   "date": "2026-12-06",
@@ -73,7 +73,7 @@
    [
     "EUR",
     10.89,
-    -0.03
+    0.0
    ],
    [
     "USD",
@@ -82,13 +82,13 @@
    ],
    [
     "GBP",
-    13.08,
+    13.07,
     -0.01
    ],
    [
     "SAR",
     2.75,
-    0.01
+    0.0
    ]
   ]
  },
@@ -98,13 +98,6 @@
    "ar": "الدار البيضاء",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 2,
-     "tmax": 17,
-     "tmin": 9,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
      "code": 3,
      "tmax": 17,
@@ -115,8 +108,15 @@
      "date": "2027-01-03",
      "code": 3,
      "tmax": 20,
-     "tmin": 10,
-     "rain": 5
+     "tmin": 9,
+     "rain": 3
+    },
+    {
+     "date": "2027-01-04",
+     "code": 80,
+     "tmax": 19,
+     "tmin": 13,
+     "rain": 3
     }
    ]
   },
@@ -125,13 +125,6 @@
    "ar": "الرباط",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 2,
-     "tmax": 17,
-     "tmin": 7,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
      "code": 45,
      "tmax": 17,
@@ -141,9 +134,16 @@
     {
      "date": "2027-01-03",
      "code": 3,
+     "tmax": 18,
+     "tmin": 11,
+     "rain": 3
+    },
+    {
+     "date": "2027-01-04",
+     "code": 80,
      "tmax": 19,
-     "tmin": 10,
-     "rain": 20
+     "tmin": 14,
+     "rain": 10
     }
    ]
   },
@@ -152,24 +152,24 @@
    "ar": "مراكش",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 45,
-     "tmax": 18,
-     "tmin": 7,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
-     "code": 3,
+     "code": 1,
      "tmax": 20,
      "tmin": 4,
      "rain": 0
     },
     {
      "date": "2027-01-03",
-     "code": 0,
+     "code": 1,
      "tmax": 20,
      "tmin": 5,
+     "rain": 0
+    },
+    {
+     "date": "2027-01-04",
+     "code": 1,
+     "tmax": 21,
+     "tmin": 6,
      "rain": 0
     }
    ]
@@ -179,25 +179,25 @@
    "ar": "فاس",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 45,
-     "tmax": 14,
-     "tmin": 4,
-     "rain": 3
-    },
-    {
      "date": "2027-01-02",
      "code": 45,
-     "tmax": 14,
-     "tmin": 2,
+     "tmax": 15,
+     "tmin": 3,
      "rain": 0
     },
     {
      "date": "2027-01-03",
+     "code": 61,
+     "tmax": 15,
+     "tmin": 9,
+     "rain": 13
+    },
+    {
+     "date": "2027-01-04",
      "code": 3,
      "tmax": 16,
-     "tmin": 8,
-     "rain": 16
+     "tmin": 13,
+     "rain": 3
     }
    ]
   },
@@ -206,25 +206,25 @@
    "ar": "طنجة",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 2,
-     "tmax": 15,
-     "tmin": 8,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
-     "code": 80,
+     "code": 3,
      "tmax": 16,
      "tmin": 12,
-     "rain": 25
+     "rain": 28
     },
     {
      "date": "2027-01-03",
      "code": 80,
+     "tmax": 18,
+     "tmin": 16,
+     "rain": 85
+    },
+    {
+     "date": "2027-01-04",
+     "code": 80,
      "tmax": 17,
      "tmin": 16,
-     "rain": 80
+     "rain": 33
     }
    ]
   },
@@ -233,22 +233,22 @@
    "ar": "أكادير",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 1,
-     "tmax": 19,
-     "tmin": 9,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
-     "code": 0,
+     "code": 1,
      "tmax": 20,
      "tmin": 10,
      "rain": 0
     },
     {
      "date": "2027-01-03",
-     "code": 3,
+     "code": 2,
+     "tmax": 18,
+     "tmin": 10,
+     "rain": 0
+    },
+    {
+     "date": "2027-01-04",
+     "code": 2,
      "tmax": 18,
      "tmin": 9,
      "rain": 0
@@ -260,13 +260,6 @@
    "ar": "وجدة",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 3,
-     "tmax": 14,
-     "tmin": 4,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
      "code": 3,
      "tmax": 16,
@@ -276,9 +269,16 @@
     {
      "date": "2027-01-03",
      "code": 3,
-     "tmax": 18,
+     "tmax": 17,
      "tmin": 8,
-     "rain": 8
+     "rain": 13
+    },
+    {
+     "date": "2027-01-04",
+     "code": 3,
+     "tmax": 16,
+     "tmin": 12,
+     "rain": 5
     }
    ]
   },
@@ -287,23 +287,23 @@
    "ar": "الرشيدية",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 1,
-     "tmax": 16,
-     "tmin": 5,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
-     "code": 2,
+     "code": 0,
      "tmax": 19,
-     "tmin": 5,
+     "tmin": 4,
      "rain": 0
     },
     {
      "date": "2027-01-03",
      "code": 0,
      "tmax": 20,
+     "tmin": 8,
+     "rain": 0
+    },
+    {
+     "date": "2027-01-04",
+     "code": 1,
+     "tmax": 21,
      "tmin": 8,
      "rain": 0
     }
@@ -314,15 +314,8 @@
    "ar": "العيون",
    "days": [
     {
-     "date": "2027-01-01",
-     "code": 2,
-     "tmax": 21,
-     "tmin": 15,
-     "rain": 0
-    },
-    {
      "date": "2027-01-02",
-     "code": 1,
+     "code": 2,
      "tmax": 24,
      "tmin": 13,
      "rain": 0
@@ -333,6 +326,13 @@
      "tmax": 22,
      "tmin": 14,
      "rain": 0
+    },
+    {
+     "date": "2027-01-04",
+     "code": 2,
+     "tmax": 22,
+     "tmin": 15,
+     "rain": 0
     }
    ]
   }
@@ -342,40 +342,40 @@
    "Fajr": "06:01",
    "Sunrise": "07:35",
    "Dhuhr": "12:39",
-   "Asr": "15:14",
-   "Maghrib": "17:38",
-   "Isha": "18:57"
+   "Asr": "15:15",
+   "Maghrib": "17:39",
+   "Isha": "18:58"
   },
   "Rabat": {
-   "Fajr": "05:58",
+   "Fajr": "05:59",
    "Sunrise": "07:33",
    "Dhuhr": "12:36",
-   "Asr": "15:10",
-   "Maghrib": "17:34",
-   "Isha": "18:53"
+   "Asr": "15:11",
+   "Maghrib": "17:35",
+   "Isha": "18:54"
   },
   "Marrakech": {
    "Fajr": "06:00",
    "Sunrise": "07:32",
-   "Dhuhr": "12:40",
+   "Dhuhr": "12:41",
    "Asr": "15:21",
-   "Maghrib": "17:44",
-   "Isha": "19:01"
+   "Maghrib": "17:45",
+   "Isha": "19:02"
   },
   "Fès": {
    "Fajr": "05:51",
-   "Sunrise": "07:25",
-   "Dhuhr": "12:28",
-   "Asr": "15:03",
+   "Sunrise": "07:26",
+   "Dhuhr": "12:29",
+   "Asr": "15:04",
    "Maghrib": "17:27",
-   "Isha": "18:46"
+   "Isha": "18:47"
   },
   "Tanger": {
    "Fajr": "05:57",
    "Sunrise": "07:33",
    "Dhuhr": "12:32",
    "Asr": "15:02",
-   "Maghrib": "17:25",
+   "Maghrib": "17:26",
    "Isha": "18:47"
   },
   "Agadir": {
@@ -384,20 +384,20 @@
    "Dhuhr": "12:47",
    "Asr": "15:30",
    "Maghrib": "17:54",
-   "Isha": "19:09"
+   "Isha": "19:10"
   },
   "Oujda": {
    "Fajr": "05:40",
    "Sunrise": "07:15",
-   "Dhuhr": "12:16",
-   "Asr": "14:49",
+   "Dhuhr": "12:17",
+   "Asr": "14:50",
    "Maghrib": "17:13",
    "Isha": "18:33"
   },
   "Errachidia": {
    "Fajr": "05:46",
    "Sunrise": "07:18",
-   "Dhuhr": "12:26",
+   "Dhuhr": "12:27",
    "Asr": "15:06",
    "Maghrib": "17:30",
    "Isha": "18:47"
@@ -415,116 +415,116 @@
   "ary": [],
   "fr": [
    {
-    "title": "Le temps qu'il fera ce vendredi 1er janvier 2027",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502476-le-temps-quil-fera-ce-vendredi-1er-janvier-2027.html",
-    "cat": "maroc",
-    "time": "2027-01-01T05:59:50+00:00"
-   },
-   {
-    "title": "Maroc : un déficit commercial de 413,41 MMDH à fin novembre",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502473-maroc-un-deficit-commercial-de-41341-mmdh-a-fin-novembre.html",
-    "cat": "maroc",
-    "time": "2027-01-01T04:22:02+00:00"
-   },
-   {
-    "title": "Semaine dans le vert pour la Bourse de Casablanca",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502461-semaine-dans-le-vert-pour-la-bourse-de-casablanca-4.html",
-    "cat": "maroc",
-    "time": "2027-01-01T02:54:59+00:00"
-   },
-   {
-    "title": "Nouvel An: le Roi échange des messages de félicitations avec des Chefs d’État et de gouvernement de pays frères et amis",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502481-nouvel-an-le-roi-echange-des-messages-de-felicitations-avec-des-chefs-detat-et-de-gouvernement-de-pays-freres-et-amis-3.html",
-    "cat": "maroc",
-    "time": "2027-01-01T01:23:35+00:00"
-   },
-   {
-    "title": "Tourisme : les recettes Voyages dépassent déjà le record annuel de 2025",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502468-tourisme-les-recettes-voyages-depassent-deja-le-record-annuel-de-2025.html",
-    "cat": "maroc",
-    "time": "2027-01-01T00:00:36+00:00"
-   },
-   {
-    "title": "Foot: L’AS FAR se sépare à l’amiable de son entraîneur Pedro Gonçalves",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502470-foot-las-far-se-separe-a-lamiable-de-son-entraineur-pedro-goncalves.html",
-    "cat": "maroc",
-    "time": "2026-12-31T23:58:38+00:00"
-   },
-   {
-    "title": "Officiel/ Le Real Mallorca annonce la signature du Marocain Omar Ouḥaddadi jusqu'en 2030",
-    "summary": "",
-    "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5BVFhfUTBielFHUU9mbi1NT0FsM0tyc2dzMmV5ZDdyb2h5ZEhTNDlBQlVjVE1qbFRlWkhQLWVaUjZ3TXBPRGhmMlhWNlpRNUQzWGFUdmpKRHBxaXVqVHZLbUFNMmo2MTRFbTV5dUxR?oc=5",
-    "cat": "sport",
-    "time": "2026-12-31T23:04:00+00:00"
-   },
-   {
-    "title": "Le Wydad récupère Koffi et Attiyat Allah face à la Renaissance de Berkane",
-    "summary": "",
-    "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9qemJzRXJiX3ByQlNlMUZxd0tpQXJrX25MLWhSd25GU1JVMVJXOUpHa3BCdmttSUZlQl9CS0N5Q0RfaTVOVHN2S0NsZV9fcGZ4TENENDNYc2VzME9teVE0TXNKZVVHdklLVlJtUXNB?oc=5",
-    "cat": "sport",
-    "time": "2026-12-31T22:51:00+00:00"
-   },
-   {
-    "title": "Lewandowski de retour à l'entraînement à Barcelone et le club accepte sa demande pour deux jours",
-    "summary": "",
-    "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5KZ0k4ZnVoNW1wU25jZ1l6dnBBTzZyZHR4djRlZ21raHViUjRYTENaUUFWcHoxbkx0cG14WGh1M3lXakNYWW5rbkZqZHl2bXlfQXpScHllMGJTZUFSYUZhVHFrYUNZTDl1WEZ2QmFn?oc=5",
-    "cat": "sport",
-    "time": "2026-12-31T22:40:00+00:00"
-   },
-   {
-    "title": "Affaire du président de Hassania : la direction du Raja",
-    "summary": "",
-    "src": "Elbotola",
-    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA5akVVSWhRSk5NbVJqUTNFYmpmeEhQbndHMEdDUEJJcnREa3pVOElwMHgwMXA0U3IyVFVRLWdfOGJuZW1fMVViNjZoU19mWkJDS3F5c24zbHA0VldibXR6X1ctSzVURWd4MDAyVW1B?oc=5",
-    "cat": "sport",
-    "time": "2026-12-31T22:16:00+00:00"
-   },
-   {
-    "title": "Sites suspendus, données volées : les services publics sous une vague de cyberattaques",
-    "summary": "",
-    "src": "France 24",
-    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOOElhWmFCcUhBMHg3S054RWxXdG5WZjRmODRhdXh6N2djbjFkelJfT25MQ29BRVZIblFUZGl0QmdVYmRTdUUxckxWa0lZWnR3UVYtVFNUWWowdGZUcmdWYlMtb3k3dktPV25PNGlnN29aUERKQXlWelVieldra1c3eFdDWUEzTU8tVms5TUlBQTJTcDhCTlNzVUY5Ymk1Tzd6RjZBdDZ2anpyUDBsZDV3VjZPT2lqY1I0TjRHcHJYczlLZEVqalFXSUd4YUxKck9pSUZqb21oczF5cW82c3pV?oc=5",
-    "cat": "maroc",
-    "time": "2026-12-31T22:12:13+00:00"
-   },
-   {
-    "title": "Aéronautique : les exportations grimpent de 16,2% à fin novembre",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502466-aeronautique-les-exportations-grimpent-de-162-a-fin-novembre.html",
-    "cat": "maroc",
-    "time": "2026-12-31T22:10:46+00:00"
-   },
-   {
-    "title": "Hespress FR vous souhaite une bonne et heureuse année 2027",
-    "summary": "",
-    "src": "Hespress FR",
-    "url": "https://fr.hespress.com/502463-hespress-fr-vous-souhaite-une-bonne-et-heureuse-annee-2027.html",
-    "cat": "maroc",
-    "time": "2026-12-31T22:00:52+00:00"
-   },
-   {
-    "title": "L’aéroport de Marrakech franchit le cap de 11 millions de passagers",
+    "title": "Botola D1-J13 : 2027 démarre ce samedi avec le derby du Souss et quatre affiches au programme",
     "summary": "",
     "src": "L'Opinion",
-    "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNR1BfVXR3bGwxc2hVaFU4eGtQTDlZRklZb2huQ1lvZVE1MXlNZ3B2NExUR2hfd0pjUXl1bV9BYlA5eFliWWtBTVlLY0pTTE1ZU2RTaXNhY180a0kwV1p6dnJxSHE3N0w3eUpmZHFhQzc5bTQyNVI1TVIzLVRINnp2cHhQZm5qYWlwM1dGem5KMmJiWEVvb2hoVEpFSnNESXZYWmh6UHc3dUF4TkotZmlLUTB3d1R2RFF2TmQyZUJJTmNWWlN5VmdBeldjTHdERmU2aDVxUEFNRHI4b3hmeDBldlA1alJVSUxWQVdN?oc=5",
+    "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxObnJ3ZmM2SDV6bllCRUs0MGZPOUlFdXZTY0wwZHhLckVQNFktckxkMDlSOUoybGQxcEZzOG1QZUpuYTR1a3JVTGY0cWZTSGxvbmJuUXJNSVNaTWVIcjhqN0d1VFVTMmVFbVBsRVRkRW1jZWgwdTdYTzdYSWlGNTJqZmlQblRXaVdWVFpLY1hXUTFNNjRTMnh6RzJFaEdaZ081NnBsSHVUN2h3cGVrNlpZVXNDT2FrLU0yX1RpS2R2d1daR3Fvd3dZOFNZQjRoc2lZV3lESFlYU2kzTHBWMDJ2ek4wcEs2TVM2ZEF5MzVUT2I0Z3RpNnVTRjFSaDFXQ3ItWXBpcU9sZHhISVp1TlVuanhR?oc=5",
+    "cat": "sport",
+    "time": "2027-01-02T05:05:59+00:00"
+   },
+   {
+    "title": "Les États-Unis et Israël frappent à nouveau l'Iran, hausses du pétrole attendues",
+    "summary": "",
+    "src": "Medias24",
+    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOLWE0VG0wdWFyTW5qUDdOcmR6WUY3ZEdfY2xrZkwxWldzeC1Lb2hnRkpJZFp0azVXTXFIdEIzTjlwTGx2c3R5cXhSUy05XzVYNmR4ZE81c1ZxM3I4Z0txMW9DX2RRTXR1UnNWRVFBSFdYV190V2ppY0JjekZMb0RfX2RfZnQzRm5uU1I1QXRGVlcxOEpLQ2plRERnR3hJM3BENUVYbFg0aDA0VUlLVlE5Mk9BUFE?oc=5",
     "cat": "maroc",
-    "time": "2026-12-31T21:33:38+00:00"
+    "time": "2027-01-02T04:59:00+00:00"
+   },
+   {
+    "title": "Un an après son arrivée en Italie, le Marocain Abdelkarim Ezzouhti se fait un nom dans la course à pied",
+    "summary": "",
+    "src": "Bladi.net",
+    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNjR0Ujl4NnEtbXVaZWYxTkZtZXNDcHVEbEVsU1Z1U3RwN0pyQXlfcXZlVWFRVGFUVnB3OXZIS0pySlBPSjNwNnFIdzJlVE9xOEp5dmxoMU43cHByd1pLZjNQYXdFazlTR1IxZmxLblFQZ3M2eTNrVkFrc0c5eS1UZU5iM2xwcTRjNFVoalJoc2pvcmY5UzNuMnFNMVQ?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-02T04:00:00+00:00"
+   },
+   {
+    "title": "L’agriculture porte la croissance marocaine à 4,3% au troisième trimestre",
+    "summary": "",
+    "src": "La Releve.ma",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5pdnVNUWdDY2xNXzdmUnYtaU1IVHB6MXBOQ3prWDFRekFLQml6VjFBNFp1d2IwbEZKOUlYbDJHT0s?oc=5",
+    "cat": "eco",
+    "time": "2027-01-02T03:00:36+00:00"
+   },
+   {
+    "title": "Saham Bank crée trois filiales, dont Dar Al Amane Finance",
+    "summary": "",
+    "src": "Le Desk",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZzFPTkhLOTFXcE42U0pyRHhlSWdzX1YtOVJOMDgta1hQbnZZZFY0NkY4RHRSV0V6bVFmTmJmRmJNRWdPUmVoVTYyTm9haVkzT0JNdzdZU3N3aFJYN2UzdnJYaTBScEJsdzVOSGd2MkpoM2JQdFRINmQ5Wk1VYmNSd0dvM3VMUDJtU2lIcHJlOA?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-02T03:00:00+00:00"
+   },
+   {
+    "title": "Van der Vaart : « À 18 ans, un joueur doit choisir entre les Pays-Bas ou opter directement pour le Maroc »",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBGcElSZ3cwX25zc2tqYWJESGtSSTRfM1AtQ09EX0VCeUsyaGpVejByeThGWExJNTlVTWhCWEIyNV8yaWhZdTRzX2RuUnNCVTQ2MnlCTTJlWGpjTk5xVDlCMGVhdlZGOURNOEtONg?oc=5",
+    "cat": "sport",
+    "time": "2027-01-01T23:32:00+00:00"
+   },
+   {
+    "title": "Marrakech-Safi: 25 nouveaux médecins généralistes pour renforcer les services des urgences",
+    "summary": "",
+    "src": "La Releve.ma",
+    "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE56S0tlMC1Na1ZzSXFCS3d4QVY3U21UWDFZTk5ISktobVZVZDZRZWFwTDZXZEtMc3FIeHBsWWJQTFo?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-01T23:00:05+00:00"
+   },
+   {
+    "title": "RMC : Rennes ne prévoit pas de recrues hivernales et le dossier Ben Seghir est lié à l'évolution du mercato",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5LalQzc0RnMS1MUFA4TnVQaGJ3SjhJdWJRRFJGQ3htTE1kUWZnUzRtMHEwRWVnaWxiVkN3T1FkX3VueHdhVTJpUjVucDFGNnFCUVBPNGRqREN6aG1WY1RUVmVGVk8temVjdEZwN1NR?oc=5",
+    "cat": "sport",
+    "time": "2027-01-01T22:52:00+00:00"
+   },
+   {
+    "title": "Entraîneur d'Al Ahly : « Benjdida a souffert d'un manque de",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBINy1jSklYVXJvWmVxeXcxOENQQlFUNnlqdmhDWG9EMDhvb0plMUpiX05SSkN4eTVJTWhEYVJnR0RYSXVuR3M0NVpUZi0tVllycHctX2hzWDg3ci14Y2ZaYUhlLXpKbUN1UHpjTzJ3?oc=5",
+    "cat": "sport",
+    "time": "2027-01-01T22:34:00+00:00"
+   },
+   {
+    "title": "Auxerre le plus proche d'engager Zakaria Aboukhlal en prêt avec l'intérêt de Rennes et Cagliari",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwZUVxaTdoWjdXem9QT2VEd1Z6N2hFTllNWG1oSW1kR0dkSFdobDF5aS1CT1AyRnd1NVpvMlVMek9wLVlDZ3FQSk5RbjdzWUZVQW81QjJjSUpwdGRpenhtdldYZGEzMzJzQVVqSVFn?oc=5",
+    "cat": "sport",
+    "time": "2027-01-01T22:17:00+00:00"
+   },
+   {
+    "title": "CDG Capital lève 200 MDH pour renforcer ses fonds propres réglementaires",
+    "summary": "",
+    "src": "Le Nouvelliste Maroc",
+    "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOE4wYnRBTE9aY1N3dW5BTmpmSzFYQWVFVHBON1FHUVU1SGd3TldYZlMzQWMzQTdJTGlFa2FpeGJrSnZfWHBteVhmekRVNTRCcndTNVlVQWJzdTc0S0szYXhIQUs4QXVnSUFJVjJLRVVTd1J3ZXlBdW8zQ2hMZXhCTmpnMDB4OHZIeExwcVZmVl8yWl9wVW9TSjA4c1FyQXg3eUwtcg?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-01T22:13:09+00:00"
+   },
+   {
+    "title": "Flick : « Ce que je souhaite pour 2027 ? La santé est le plus important »",
+    "summary": "",
+    "src": "Elbotola",
+    "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBaNk1qd2E0bGRfX24xOXFpZXhXQ2t3eGprTms5V1ozYXZWTUZiUkExYTd0T2MxSFY4ZF9ZaS1UZ1pXcUJETGlMeGx0aWdjSE04UUVDam1QUzY5SlFYX2pZd092WWNOWDlmbmo0TURB?oc=5",
+    "cat": "sport",
+    "time": "2027-01-01T22:13:00+00:00"
+   },
+   {
+    "title": "Le Maroc exporte en trois mois 95 000 tonnes de tomates sous contingent vers l’Union européenne et frôle le plafond fixé",
+    "summary": "",
+    "src": "برلمان.كوم",
+    "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOYUpjS3V5ZG0tZVNFdENRN0xlcU4tQ0E0WWxrYmhlRGNXdDNLRUdsLVNnbzRoV0JDd09uYVp2ZHR3YUVPVmR2aFFFR0NVYjFhX3hMWlRBQUs2SWN1RTJuTzNvVTUzclBabDNEZ0pNN1k4UUxpUi1OWnBDY0hLSzJ3LWNWVVpER3gzMC1BOW5XYm9IRVFmZmlMeTVEVTJYNFZJSHhQLXFvdDJJNEktcVI2blZrakxxN0J1VFlkTU0ySUxOUXpUMmt0UG9uVkZWODBWRDFBNy1ORjYwc3lMaFE?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-01T21:27:00+00:00"
+   },
+   {
+    "title": "Jours fériés et ponts : quels seront les week-ends prolongés en Nouvelle-Calédonie en 2027",
+    "summary": "",
+    "src": "Outre-mer La 1ère",
+    "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUkZSQ0EzLXhCSU54SVlYVmpMbm0xR09lOTJ6cHZ3NWdJbXBQRG9RQ3AzT1Flb2JrcXVtenpEWkNKNW9mZkJLTzdzckQwRGhpSmVHSVZkRGtIdjRwdmlBcGtEMGk5YVpDTEVOWHlyTTk3LVRIZWFVM29iV1R4Ukg3TDJabVJ5dk9qajlhQkJ1dXdXXzdkakEyUmZpeV9mMTR3R0NiZVc4SDFMWFN3cHV5Y3BwUHBvS0NHd2Q0ZF84aXVOdjlIcklXTUlBQ3RBOXVzMjNpNHl5bWxwaVFmNDlNbzJB?oc=5",
+    "cat": "maroc",
+    "time": "2027-01-01T21:22:56+00:00"
    }
   ],
   "ar": [],
@@ -532,45 +532,45 @@
   "es": []
  },
  "scripts": {
-  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 1 يناير 2027.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 10 درهم و 89 سنتيم.\n\nالطقس: 17 درجة فالدار البيضاء، و 18 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:38.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
-  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 1 janvier 2027.\n\nSelon Hespress FR : Le temps qu'il fera ce vendredi 1er janvier 2027.\n\nSelon Hespress FR : Maroc : un déficit commercial de 413,41 MMDH à fin novembre.\n\nSelon Hespress FR : Semaine dans le vert pour la Bourse de Casablanca.\n\nSelon Hespress FR : Nouvel An: le Roi échange des messages de félicitations avec des Chefs d’État et de gouvernement de pays frères et amis.\n\nSelon Hespress FR : Tourisme : les recettes Voyages dépassent déjà le record annuel de 2025.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 10 dirhams 89.\n\nMétéo : 17 degrés à Casablanca, 18 à Marrakech.\n\nLe maghreb est à 17:38 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
-  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 1 يناير 2027.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 10 درهم و89 سنتيما.\n\nالطقس: 17 درجة في الدار البيضاء، و18 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:38.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
-  "en": "Good morning and welcome to Taman. It is 1 January 2027.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 10 dirhams 89.\n\nWeather: 17 degrees in Casablanca, 18 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:38.\n\nHave a good day, see you tomorrow on Taman.",
-  "es": "Buenos días y bienvenidos a Taman. Hoy es 1 de enero de 2027.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 10 dírhams con 89.\n\nEl tiempo: 17 grados en Casablanca, 18 en Marrakech.\n\nEl magrib en Casablanca es a las 17:38.\n\nQue tengas un buen día, hasta mañana en Taman."
+  "ary": "صباح الخير و مرحبا بيكم فثمن. اليوم 2 يناير 2027.\n\nالمازوط ب 14 درهم و 52 سنتيم للتر، و ليصانص ب 14 درهم و 13 سنتيم.\n\nالأورو ب 10 درهم و 89 سنتيم.\n\nالطقس: 17 درجة فالدار البيضاء، و 20 فمراكش.\n\nالمغرب فالدار البيضاء مع 17:39.\n\nنهاركم مبروك، و نتلاقاو غدا مع ثمن.",
+  "fr": "Bonjour et bienvenue sur Taman. Nous sommes le 2 janvier 2027.\n\nSelon Medias24 : Les États-Unis et Israël frappent à nouveau l'Iran, hausses du pétrole attendues.\n\nSelon Bladi.net : Un an après son arrivée en Italie, le Marocain Abdelkarim Ezzouhti se fait un nom dans la course à pied.\n\nSelon La Releve.ma : L’agriculture porte la croissance marocaine à 4,3% au troisième trimestre.\n\nSelon Le Desk : Saham Bank crée trois filiales, dont Dar Al Amane Finance.\n\nSelon La Releve.ma : Marrakech-Safi: 25 nouveaux médecins généralistes pour renforcer les services des urgences.\n\nCarburant : le gasoil est à 14 dirhams 52 le litre, l'essence à 14 dirhams 13.\n\nUn euro vaut 10 dirhams 89.\n\nMétéo : 17 degrés à Casablanca, 20 à Marrakech.\n\nLe maghreb est à 17:39 à Casablanca.\n\nBonne journée, et à demain sur Taman.",
+  "ar": "صباح الخير ومرحبا بكم في ثمن. اليوم 2 يناير 2027.\n\nسعر لتر الغازوال 14 درهم و52 سنتيما، والبنزين 14 درهم و13 سنتيما.\n\nالأورو يساوي 10 درهم و89 سنتيما.\n\nالطقس: 17 درجة في الدار البيضاء، و20 في مراكش.\n\nأذان المغرب في الدار البيضاء على الساعة 17:39.\n\nيوما سعيدا، وإلى الغد مع ثمن.",
+  "en": "Good morning and welcome to Taman. It is 2 January 2027.\n\nFuel: diesel costs 14 dirhams 52 a litre, petrol 14 dirhams 13.\n\nOne euro is worth 10 dirhams 89.\n\nWeather: 17 degrees in Casablanca, 20 in Marrakech.\n\nMaghrib prayer in Casablanca is at 17:39.\n\nHave a good day, see you tomorrow on Taman.",
+  "es": "Buenos días y bienvenidos a Taman. Hoy es 2 de enero de 2027.\n\nCarburante: el gasóleo está a 14 dírhams con 52 el litro, la gasolina a 14 dírhams con 13.\n\nUn euro vale 10 dírhams con 89.\n\nEl tiempo: 17 grados en Casablanca, 20 en Marrakech.\n\nEl magrib en Casablanca es a las 17:39.\n\nQue tengas un buen día, hasta mañana en Taman."
  },
  "audio": {
   "ary": {
    "file": "audio/ary.mp3",
-   "secs": 35.9,
-   "bytes": 432004,
+   "secs": 35.6,
+   "bytes": 428556,
    "engine": "edge",
    "voice": "Jamal"
   },
   "fr": {
    "file": "audio/fr.mp3",
-   "secs": 57.8,
-   "bytes": 694378,
+   "secs": 58.0,
+   "bytes": 696573,
    "engine": "edge",
    "voice": "Henri"
   },
   "ar": {
    "file": "audio/ar.mp3",
-   "secs": 37.6,
-   "bytes": 451439,
+   "secs": 37.2,
+   "bytes": 447364,
    "engine": "edge",
    "voice": "Mouna"
   },
   "en": {
    "file": "audio/en.mp3",
-   "secs": 28.0,
-   "bytes": 337023,
+   "secs": 28.2,
+   "bytes": 338590,
    "engine": "edge",
    "voice": "Ryan"
   },
   "es": {
    "file": "audio/es.mp3",
-   "secs": 28.8,
-   "bytes": 346427,
+   "secs": 28.6,
+   "bytes": 344233,
    "engine": "edge",
    "voice": "Álvaro"
   }

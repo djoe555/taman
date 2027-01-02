@@ -1,5 +1,55 @@
 [
  {
+  "date": "2027-01-02",
+  "lang": "ary",
+  "pub": "2027-01-02T06:12:35+00:00",
+  "title": "نشرة 2 يناير 2027",
+  "desc": "كل صباح: أخبار المغرب، الرياضة، الأسعار و الطقس، فشي دقايق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-02/ary.mp3",
+  "bytes": 428556,
+  "secs": 35.6
+ },
+ {
+  "date": "2027-01-02",
+  "lang": "fr",
+  "pub": "2027-01-02T06:12:35+00:00",
+  "title": "Édition du 2 janvier 2027",
+  "desc": "Botola D1-J13 : 2027 démarre ce samedi avec le derby du Souss et quatre affiches au programme · Les États-Unis et Israël frappent à nouveau l'Iran, hausses du pétrole attendues · Un an après son arrivée en Italie, le Marocain Abdelkarim Ezzouhti se fait un nom dans la course à pied",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-02/fr.mp3",
+  "bytes": 696573,
+  "secs": 58.0
+ },
+ {
+  "date": "2027-01-02",
+  "lang": "ar",
+  "pub": "2027-01-02T06:12:35+00:00",
+  "title": "نشرة 2 يناير 2027",
+  "desc": "كل صباح: أخبار المغرب والرياضة والأسعار والطقس في دقائق.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-02/ar.mp3",
+  "bytes": 447364,
+  "secs": 37.2
+ },
+ {
+  "date": "2027-01-02",
+  "lang": "en",
+  "pub": "2027-01-02T06:12:35+00:00",
+  "title": "Edition of 2 January 2027",
+  "desc": "Every morning: Morocco's news, sport, prices and weather in a few minutes.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-02/en.mp3",
+  "bytes": 338590,
+  "secs": 28.2
+ },
+ {
+  "date": "2027-01-02",
+  "lang": "es",
+  "pub": "2027-01-02T06:12:35+00:00",
+  "title": "Edición del 2 de enero de 2027",
+  "desc": "Cada mañana: la actualidad de Marruecos, el deporte, los precios y el tiempo en pocos minutos.",
+  "url": "https://github.com/djoe555/taman/releases/download/edition-2027-01-02/es.mp3",
+  "bytes": 344233,
+  "secs": 28.6
+ },
+ {
   "date": "2027-01-01",
   "lang": "ary",
   "pub": "2027-01-01T06:24:02+00:00",
